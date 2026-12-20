@@ -138,7 +138,7 @@ def test_extraction_entities_provenance_language():
     # Malay/Arabic/Chinese language detection and matching
     malay = "Serangan siber menyasarkan Malaysia dan pengguna berkata keselamatan negara terjejas. Pengguna diminta berwaspada."
     arabic = "هذا تقرير عن حملة إلكترونية تستهدف المؤسسات المالية والقطاع الصحي في منطقة الشرق الأوسط."
-    chinese = "这是针对马来西亚医疗和金融行业的网络安全威胁报告"
+    chinese = "\u8fd9\u662f\u9488\u5bf9\u9a6c\u6765\u897f\u4e9a\u533b\u7597\u548c\u91d1\u878d\u884c\u4e1a\u7684\u7f51\u7edc\u5b89\u5168\u5a01\u80c1\u62a5\u544a"
     assert detect_language(malay) == "ms"
     assert detect_language(arabic) == "ar"
     assert detect_language(chinese) == "zh"

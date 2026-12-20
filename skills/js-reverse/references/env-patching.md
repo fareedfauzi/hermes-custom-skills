@@ -1,6 +1,6 @@
-# 补环境规则
+# Environment Reconstruction Rules
 
-- 只补页面证据已经证明需要的对象
-- 一次补一个最小因果单元
-- 先补值，再补函数壳，再补返回对象契约
-- 每次补丁都要重新执行并记录 first divergence 是否前移
+- Only shim objects that the page evidence has already proven are needed
+- Shims one minimal causal unit at a time
+- First shim the value, then the function shell, then the returned-object contract
+- Every patch must be re-executed, and you must record whether the first divergence moved earlier

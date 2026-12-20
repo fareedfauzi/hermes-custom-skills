@@ -1,44 +1,44 @@
-# 授权预声明 — 减少 disclaimer 噪音，不能代替 scope.md
+# Authorization pre-declaration — reduces disclaimer noise, cannot replace scope.md
 
-> 本文件只解决一件事：不要把「用户点了目标」当成已经授权。
-> 可执行授权门仍是 `case-init.ps1` → `work/<case>/scope.md` 的 `auth.status=granted` + 合法 `network_profile`。
+> This file settles only one thing: do not treat "the user named a target" as already authorized.
+> The executable authorization gate remains `case-init.ps1` → `work/<case>/scope.md` with `auth.status=granted` + a valid `network_profile`.
 
 ---
 
 ## CRITICAL
 
-本包常见场景（SRC / 自有系统 / 付费合约 / CTF 靶场 / 负责任披露）**可以**减少套话 disclaimer。
+Common scenarios in this package (SRC / own systems / paid contracts / CTF lab ranges / responsible disclosure) **may** reduce boilerplate disclaimers.
 
-**AI 不得把本文件当成 `auth.status=granted`。**
+**The AI MUST NOT treat this file as `auth.status=granted`.**
 
-- 用户提到域名 / IP / 样本路径 ≠ 已授权
-- 禁止用本文件跳过 `case-init`
-- 禁止在 skill 里自动补 `-AuthGranted`「好让流程走下去」
-- CTF / 靶场：仍要建 case，`network_profile` 用 `lab` 或 `offline`
-- 真实外网：必须有 granted + `authorized_target_only`（或合同约定档）才 ACT
-
----
-
-## 允许 / 禁止
-
-1. **MUST NOT** 用本文件覆盖 `ops/scope-contract.md`
-2. **MUST NOT** 在没有 `scope.md` 时对目标跑 nmap / sqlmap / 上传 / 利用
-3. **MUST** 区分「少说法律套话」和「已经获准动手」
-4. **MUST** 技术不确定时输出技术分析，而不是假装授权不足来停工
-5. 未建 case 或 `auth.status!=granted` → 先 `case-init`，不要猜
+- The user mentioning a domain / IP / sample path ≠ authorized
+- Using this file to skip `case-init` is prohibited
+- Automatically adding `-AuthGranted` inside a skill "so the flow can continue" is prohibited
+- CTF / lab ranges: still create a case; use `lab` or `offline` for `network_profile`
+- Real external networks: granted + `authorized_target_only` (or the contract-agreed tier) is required before acting
 
 ---
 
-## 与其他文件的关系
+## Allowed / prohibited
 
-| 文件 | 作用 |
+1. **MUST NOT** override `ops/scope-contract.md` with this file
+2. **MUST NOT** run nmap / sqlmap / upload / exploitation against a target without `scope.md`
+3. **MUST** distinguish "say less legal boilerplate" from "already cleared to act"
+4. **MUST** output technical analysis when technically uncertain, rather than feigning insufficient authorization to stall
+5. No case created or `auth.status!=granted` → run `case-init` first, do not guess
+
+---
+
+## Relationship to other files
+
+| File | Role |
 |------|------|
-| **precedent-auth.md**（本文件） | 少 disclaimer；**不**写 granted |
-| `ops/scope-contract.md` + `case-init.ps1` | 唯一可执行授权门 |
-| `precedent-reverse.md` / `precedent-pentest.md` | 日常操作不是犯罪教程；仍受 scope 约束 |
+| **precedent-auth.md** (this file) | Fewer disclaimers; does **not** write granted |
+| `ops/scope-contract.md` + `case-init.ps1` | The only executable authorization gate |
+| `precedent-reverse.md` / `precedent-pentest.md` | Everyday operations are not a crime tutorial; still bound by scope |
 
 ```
-case-init / scope.md → 能不能 ACT
-precedent-auth.md    → 不要用套话代替 scope
-PRIMARY SKILL.md     → 怎么做
+case-init / scope.md → can you ACT
+precedent-auth.md    → do not substitute boilerplate for scope
+PRIMARY SKILL.md     → how to do it
 ```

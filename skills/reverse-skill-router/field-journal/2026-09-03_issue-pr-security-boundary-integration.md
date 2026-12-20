@@ -1,40 +1,40 @@
-# 2026-09-03 多 Issue/PR 安全边界集成
+# 2026-09-03 Multi-Issue/PR security-boundary integration
 
-## 场景
+## Scenario
 
-维护一个公开安全技能路由仓库：本地主工作树包含大量用户改动且落后远端，需要同时审查多个开放 PR、解决历史 Issue、补功能、发布安全复审，并确保 GitHub 状态和跨平台 CI 闭环。
+Maintaining a public security skill-routing repository: the local main working tree contains extensive user changes and lags behind the remote, and it is necessary to review multiple open PRs at once, resolve historical Issues, add features, publish security re-reviews, and ensure GitHub status and cross-platform CI close the loop.
 
-## 可复用模式
+## Reusable patterns
 
-1. **脏工作树隔离：** 先 fetch 远端，再从 `origin/main` 创建独立 worktree；所有 PR merge、冲突解决、测试和提交都在隔离目录完成。
-2. **保留 PR 归属：** 将接受的 PR head 作为 merge commit 父提交合入集成分支；最终快进推送 main 后，GitHub 自动把对应 PR 标记为 merged/closed。
-3. **状态冻结：** 合并前记录每个 PR 的 head SHA；推送前重新 fetch，要求远端 main 仍等于审查基线，并验证所有接受的 PR head 都是最终 HEAD 的祖先。
-4. **AV 隔离下审查：** 对可能被 Defender 隔离的 payload 文档，不依赖工作树文件；用 `git show :path` / Git index blob 做哈希、链接和内容边界检查。
-5. **参考/可执行分层：** 被动 Markdown/JSON payload 可以保留，但可执行脚本不得引用它；CI 固定 corpus hash、二进制 allowlist、符号链接、危险模式和 GitHub Action full-SHA。
-6. **功能 PR 不盲合：** 除运行原 PR 测试外，还要检查跨实例状态、路径/端口隔离和主线新约束。本次发现 IDA keepalive 文件未按端口隔离，并在合并提交中修正。
-7. **Issue 清仓有依据：** 每个 Issue 先回可追溯结论，再用 completed / duplicate / not_planned 关闭；不以“批量清理”为理由省略说明。
+1. **Dirty working-tree isolation:** fetch the remote first, then create a separate worktree from `origin/main`; all PR merges, conflict resolution, tests, and commits happen in the isolated directory.
+2. **Preserve PR attribution:** merge the accepted PR heads into the integration branch as merge-commit parents; after fast-forward pushing to main, GitHub automatically marks the corresponding PRs as merged/closed.
+3. **State freeze:** record each PR's head SHA before merging; re-fetch before pushing, require the remote main to still equal the review baseline, and verify that all accepted PR heads are ancestors of the final HEAD.
+4. **Review under AV isolation:** for payload documents that may be quarantined by Defender, do not depend on working-tree files; use `git show :path` / Git index blobs for hash, link, and content-boundary checks.
+5. **Reference/executable layering:** passive Markdown/JSON payloads may be retained, but executable scripts must not reference them; CI pins the corpus hash, binary allowlist, symlinks, dangerous patterns, and GitHub Action full-SHA.
+6. **Do not merge feature PRs blindly:** besides running the original PR tests, check cross-instance state, path/port isolation, and new mainline constraints. This time, the IDA keepalive file was found not isolated by port and was fixed in the merge commit.
+7. **Issue clearing must be justified:** first post a traceable conclusion on each Issue, then close it as completed / duplicate / not_planned; do not omit explanations on the grounds of "bulk cleanup".
 
-## 踩坑
+## Pitfalls
 
-| 问题 | 原因 | 处理 |
+| Problem | Cause | Handling |
 |---|---|---|
-| PR 在 GitHub 显示 mergeable，但合入最新主线仍有语义冲突 | PR base 落后，且多个 PR 修改同一 CI/路由文件 | 本地模拟 merge，按最新 SSoT 解决后重跑全套测试 |
-| AV 删除 payload 工作树文件导致普通扫描漏检 | 扩展名为 Markdown 也会命中特征签名 | 从 Git index blob 读取，禁止“读不到就跳过” |
-| Binary Ninja MCP 来源易被误认为官方 | MCP 项目是社区 GPL 插件，不是 Vector 35 官方组件 | 在 skill 中明确来源、审查 commit、bridge 版本与回环绑定 |
-| Git Bash 无法等价模拟 Linux Python→bash 子进程 | Windows CreateProcess 优先解析系统 `bash.exe`/WSL | 本地跑 Bash 语法和直接契约，最终以 Ubuntu/macOS CI 为准 |
+| PR shows mergeable on GitHub, but merging into latest mainline still has a semantic conflict | the PR base lags behind, and multiple PRs modify the same CI/routing files | simulate the merge locally, resolve against the latest SSoT, then re-run the full test suite |
+| AV deletes payload working-tree files, so ordinary scans miss them | Markdown-extension files also match signature patterns | read from Git index blobs; forbidden to "skip if unreadable" |
+| Binary Ninja MCP source is easily mistaken for official | the MCP project is a community GPL plugin, not an official Vector 35 component | state the source, reviewed commit, bridge version, and loopback binding explicitly in the skill |
+| Git Bash cannot equivalently simulate Linux Python→bash subprocesses | Windows CreateProcess preferentially resolves the system `bash.exe`/WSL | run Bash syntax and direct contract checks locally; Ubuntu/macOS CI is authoritative |
 
-## 验证
+## Verification
 
-- 路由回归：175/175
-- Windows PowerShell 5.1 与 PowerShell 7：P0、编码、Evidence、IDA、smoke 全通过
-- Python：case-review、文档链接、repository security 全通过
-- Bash：语法、case workflow、新 Binary Ninja 路由通过
-- GitHub：Windows、Ubuntu、macOS、Gradle Wrapper Validation 全通过
-- 远端开放 Issue / PR：均为 0
+- Routing regression: 175/175
+- Windows PowerShell 5.1 and PowerShell 7: P0, encoding, Evidence, IDA, smoke all pass
+- Python: case-review, documentation links, repository security all pass
+- Bash: syntax, case workflow, new Binary Ninja routing pass
+- GitHub: Windows, Ubuntu, macOS, Gradle Wrapper Validation all pass
+- Remote open Issues / PRs: both 0
 
-## 环境
+## Environment
 
-- OS：Windows
-- Git：隔离 worktree + PR head ancestor verification
-- CI：Windows、Ubuntu、macOS
-- 数据处理：仅公开仓库元数据和脱敏方法记录
+- OS: Windows
+- Git: isolated worktree + PR head ancestor verification
+- CI: Windows, Ubuntu, macOS
+- Data handling: public repository metadata and redacted methodology notes only

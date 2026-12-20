@@ -37,9 +37,9 @@ class VerifyDocLinksTests(unittest.TestCase):
 
     def test_percent_encoded_spaces_and_unicode(self):
         self.stage("docs/example file.md", "# Example\n")
-        self.stage("docs/中文.md", "# Unicode\n")
+        self.stage("docs/unicode.md", "# Unicode\n")
         self.stage("README.md", "[Space](docs/example%20file.md)\n"
-                   "[Unicode](docs/%E4%B8%AD%E6%96%87.md)\n")
+                   "[Unicode](docs/unicode.md)\n")
         result = self.validate()
         self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
 

@@ -1,10 +1,10 @@
-# 扩展分析要点
+# Extension Analysis Key Points
 
-| 字段 | 风险信号 |
+| Field | Risk signal |
 |------|----------|
-| host_permissions `<all_urls>` | 可读写任意站 |
-| webRequestBlocking | 中间人式改写 |
-| nativeMessaging | 出浏览器到本机 |
-| externally_connectable | 网页驱动扩展 |
+| host_permissions `<all_urls>` | can read and write any site |
+| webRequestBlocking | man-in-the-middle style rewriting |
+| nativeMessaging | out of the browser to the local machine |
+| externally_connectable | web pages can drive the extension |
 
-MV3：关注 service_worker 生命周期与 declarativeNetRequest。
+MV3: pay attention to the service_worker lifecycle and declarativeNetRequest.
