@@ -1,0 +1,157 @@
+/* research-report-design — design system stylesheet
+   Engine: WeasyPrint (CSS paged media). Palette and typography are fixed design tokens.
+   Rendered from the skill root: url() paths resolve against the skill directory. */
+
+/* ---------- Fonts (embedded; OFL-licensed) ---------- */
+@font-face { font-family: "Plus Jakarta Sans"; src: url("assets/fonts/PlusJakartaSans-Regular.ttf"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "Plus Jakarta Sans"; src: url("assets/fonts/PlusJakartaSans-SemiBold.ttf"); font-weight: 600; font-style: normal; }
+@font-face { font-family: "Plus Jakarta Sans"; src: url("assets/fonts/PlusJakartaSans-Bold.ttf"); font-weight: 700; font-style: normal; }
+@font-face { font-family: "Plus Jakarta Sans"; src: url("assets/fonts/PlusJakartaSans-ExtraBold.ttf"); font-weight: 800; font-style: normal; }
+@font-face { font-family: "JetBrains Mono"; src: url("assets/fonts/JetBrainsMono-Regular.ttf"); font-weight: 400; font-style: normal; }
+@font-face { font-family: "JetBrains Mono"; src: url("assets/fonts/JetBrainsMono-Bold.ttf"); font-weight: 700; font-style: normal; }
+
+/* ---------- Page masters ---------- */
+@page cover { size: A4; margin: 0; }
+@page content {
+  size: A4; margin: 24mm 18mm 22mm 18mm;
+  @top-left  { content: string(doctitle); font-family: "Plus Jakarta Sans"; font-size: 7pt; font-weight: 600; color: #59686E; letter-spacing: 0.4pt; }
+  @top-right { content: string(category); font-family: "JetBrains Mono"; font-size: 7pt; color: #885700; letter-spacing: 0.6pt; text-transform: uppercase; }
+  @bottom-left { content: "Findings and Author: " string(author); font-family: "Plus Jakarta Sans"; font-size: 7pt; color: #59686E; }
+  @bottom-right { content: "Page " counter(page) " of " counter(pages); font-family: "JetBrains Mono"; font-size: 7pt; color: #59686E; }
+}
+@page landscape-content {
+  size: A4 landscape; margin: 20mm 16mm 18mm 16mm;
+  @top-left  { content: string(doctitle); font-family: "Plus Jakarta Sans"; font-size: 7pt; font-weight: 600; color: #59686E; letter-spacing: 0.4pt; }
+  @top-right { content: string(category); font-family: "JetBrains Mono"; font-size: 7pt; color: #885700; letter-spacing: 0.6pt; text-transform: uppercase; }
+  @bottom-left { content: "Findings and Author: " string(author); font-family: "Plus Jakarta Sans"; font-size: 7pt; color: #59686E; }
+  @bottom-right { content: "Page " counter(page) " of " counter(pages); font-family: "JetBrains Mono"; font-size: 7pt; color: #59686E; }
+}
+
+/* ---------- Base ---------- */
+html { font-size: 10pt; }
+body { font-family: "Plus Jakarta Sans", sans-serif; color: #19242C; line-height: 1.55; }
+p { margin: 0 0 2.6mm 0; text-align: justify; hyphens: auto; }
+strong { font-weight: 700; }
+em { font-style: italic; }
+a { color: #885700; text-decoration: none; }
+
+/* ---------- Cover ---------- */
+.cover { page: cover; width: 210mm; height: 297mm; background: #111B20; color: #FFFFFF; position: relative; }
+.cover-inner { padding: 26mm 20mm 20mm 20mm; }
+.cover-rule { width: 14mm; height: 1.1mm; background: #E0AC42; margin-bottom: 7mm; }
+.cover-category { font-family: "JetBrains Mono"; font-size: 8.5pt; letter-spacing: 2.2pt; text-transform: uppercase; color: #E0AC42; margin-bottom: 3mm; string-set: category content(); }
+.cover-classification { font-family: "JetBrains Mono"; font-size: 7.5pt; letter-spacing: 1.2pt; color: #E0AC42; border: 0.5pt solid rgba(224,172,66,0.55); border-radius: 2pt; display: inline-block; padding: 1.6mm 3.2mm; margin-bottom: 8mm; }
+.cover-title { font-weight: 800; font-size: 26pt; line-height: 1.22; color: #FFFFFF; margin: 0 0 5mm 0; string-set: doctitle content(); }
+.cover-subtitle { font-weight: 400; font-size: 12.5pt; line-height: 1.45; color: rgba(255,255,255,0.66); margin: 0 0 12mm 0; }
+.cover-stats { display: block; margin: 0 0 10mm 0; }
+.stat-card { display: inline-block; width: 52mm; background: #19262C; border-left: 1.2mm solid #E0AC42; padding: 4.5mm 5mm; margin: 0 3mm 3mm 0; vertical-align: top; }
+.stat-value { font-family: "JetBrains Mono"; font-weight: 700; font-size: 15pt; color: #E0AC42; }
+.stat-label { font-size: 7.5pt; font-weight: 600; letter-spacing: 0.6pt; text-transform: uppercase; color: rgba(255,255,255,0.55); margin-top: 1.6mm; }
+.cover-author { position: absolute; bottom: 22mm; left: 20mm; right: 20mm; border-top: 0.4pt solid rgba(255,255,255,0.18); padding-top: 5mm; }
+.cover-author .who { font-weight: 700; font-size: 10.5pt; color: #FFFFFF; }
+.cover-author .author-name { string-set: author content(); }
+.cover-author .when { font-family: "JetBrains Mono"; font-size: 8.5pt; color: rgba(255,255,255,0.55); margin-top: 1.2mm; }
+.cover-notice { font-size: 8pt; line-height: 1.5; color: rgba(255,255,255,0.40); margin-top: 3mm; }
+
+/* ---------- Content pages ---------- */
+.content { page: content; string-set: author attr(data-author); }
+.content-landscape { page: landscape-content; }
+
+/* Table of contents */
+.toc-page { page-break-after: always; }
+.toc-heading { font-weight: 800; font-size: 15pt; color: #19242C; margin: 0 0 5mm 0; padding-bottom: 2mm; border-bottom: 0.5pt solid #D9E1E1; }
+.toc ul { list-style: none; margin: 0; padding: 0; }
+.toc li { margin: 1.4mm 0; }
+.toc > ul > li { font-weight: 600; margin-top: 2.6mm; }
+.toc ul ul { padding-left: 6mm; }
+.toc ul ul li { font-weight: 400; color: #59686E; }
+.toc a { color: #19242C; }
+.toc a::after { content: leader(".") " " target-counter(attr(href), page); color: #59686E; font-family: "JetBrains Mono"; font-size: 8pt; }
+
+/* Headings */
+h2, h3, h4 { page-break-after: avoid; color: #19242C; }
+h2 { font-weight: 700; font-size: 14.5pt; margin: 8mm 0 3mm 0; padding: 0 0 1.6mm 0; border-bottom: 0.5pt solid #D9E1E1; position: relative; }
+h2::before { content: ""; position: absolute; left: 0; bottom: -0.5pt; width: 22mm; height: 1.1pt; background: #E0AC42; }
+h2, h3 { page-break-inside: avoid; }
+h3 { font-weight: 700; font-size: 11.5pt; margin: 5.5mm 0 2mm 0; color: #19242C; }
+h3::before { content: ""; display: inline-block; width: 2.6mm; height: 2.6mm; background: #E0AC42; margin-right: 2.2mm; vertical-align: baseline; }
+h4 { font-weight: 600; font-size: 10pt; margin: 4mm 0 1.6mm 0; color: #19242C; }
+
+/* Inline code and technical values */
+code { font-family: "JetBrains Mono"; font-size: 0.82em; background: #F3F6F5; border: 0.4pt solid #D9E1E1; border-radius: 1.5pt; padding: 0.2mm 1mm; color: #885700; overflow-wrap: anywhere; }
+
+/* Code blocks — dark evidence panels */
+pre { page-break-inside: avoid; }
+.codeblock { background: #19262C; border-radius: 2pt; padding: 4mm 4.5mm; margin: 2.5mm 0 3.5mm 0; }
+.codeblock pre { margin: 0; font-family: "JetBrains Mono"; font-size: 7.8pt; line-height: 1.5; color: #DCE3E6; white-space: pre-wrap; overflow-wrap: anywhere; }
+.codeblock code { background: none; border: none; color: #DCE3E6; padding: 0; font-size: 7.8pt; }
+.codeblock .lang { font-family: "JetBrains Mono"; font-size: 6.5pt; letter-spacing: 1.4pt; text-transform: uppercase; color: #E0AC42; margin-bottom: 1.8mm; }
+
+/* Syntax highlighting (pygments classes mapped to palette) */
+.codehilite .k, .codehilite .kn, .codehilite .ow { color: #E0AC42; }
+.codehilite .s, .codehilite .s1, .codehilite .s2, .codehilite .sd { color: #A8C69B; }
+.codehilite .mi, .codehilite .mf, .codehilite .mh { color: #8FB8CE; }
+.codehilite .c, .codehilite .c1, .codehilite .cm { color: #74807F; font-style: italic; }
+.codehilite .nf, .codehilite .nc, .codehilite .nd { color: #E0AC42; }
+.codehilite .nb, .codehilite .bp { color: #8FB8CE; }
+.codehilite .err { color: #E88E8E; }
+
+/* ---------- Tables ---------- */
+table { border-collapse: collapse; width: 100%; margin: 3mm 0 4.5mm 0; font-size: 8.6pt; page-break-inside: auto; }
+thead { display: table-header-group; }
+th { background: #19262C; color: #FFFFFF; font-weight: 600; font-size: 8.2pt; text-align: left; padding: 2.4mm 3mm; border-right: 0.4pt solid #213036; }
+th:first-child { border-left: none; }
+tbody tr { page-break-inside: avoid; }
+tbody tr:nth-child(even) { background: #F3F6F5; }
+td { padding: 2.2mm 3mm; border-bottom: 0.4pt solid #D9E1E1; vertical-align: top; overflow-wrap: break-word; }
+tbody tr:last-child td { border-bottom: 0.6pt solid #19262C; }
+td code { font-size: 7.8pt; }
+
+/* ---------- Callouts ---------- */
+.callout { border-left: 1.2mm solid #E0AC42; background: #FFF6DF; padding: 3mm 4mm; margin: 3mm 0 3.5mm 0; page-break-inside: avoid; border-radius: 0 2pt 2pt 0; }
+.callout p { margin: 0; text-align: left; font-size: 9.2pt; }
+.callout p + p { margin-top: 1.8mm; }
+.callout-label { font-family: "JetBrains Mono"; font-size: 7pt; font-weight: 700; letter-spacing: 1.4pt; text-transform: uppercase; color: #885700; display: block; margin-bottom: 1.4mm; }
+.callout-neutral { border-left-color: #59686E; background: #F3F6F5; }
+.callout-neutral .callout-label { color: #59686E; }
+
+/* ---------- Figures ---------- */
+figure { margin: 3.5mm 0 4.5mm 0; page-break-inside: avoid; text-align: center; }
+figure img { max-width: 100%; max-height: 175mm; object-fit: contain; }
+figcaption { font-size: 8.4pt; color: #59686E; margin-top: 1.8mm; text-align: center; }
+figcaption strong { color: #885700; }
+
+/* ---------- Charts (print-native HTML/CSS) ---------- */
+.chart-block { width: 100%; font-family: "Plus Jakarta Sans"; }
+.chart-title { font-size: 9.5pt; font-weight: 700; color: #19242C; margin: 0 0 2mm 0; text-align: left; }
+table.bar-chart { width: 100%; table-layout: fixed; border-collapse: separate; border-spacing: 0 1.6mm; margin: 0; }
+table.bar-chart tbody tr, table.bar-chart tbody tr:nth-child(even) { background: transparent; }
+table.bar-chart td { border: 0; padding: 0; vertical-align: middle; background: transparent; }
+table.bar-chart td.bar-label { width: 31%; padding-right: 3mm; text-align: right; font-family: "Plus Jakarta Sans"; font-size: 8pt; font-weight: 600; color: #19242C; }
+table.bar-chart td.bar-track { width: 51%; height: 5.2mm; background: #F3F6F5; }
+.bar-fill { height: 5.2mm; background: #19262C; }
+.bar-fill.bar-accent { background: #E0AC42; }
+table.bar-chart td.bar-value { width: 18%; padding-left: 2.5mm; text-align: left; font-family: "JetBrains Mono"; font-size: 7.5pt; color: #59686E; white-space: nowrap; }
+
+/* ---------- Appendix / misc ---------- */
+hr { border: none; border-top: 0.5pt solid #D9E1E1; margin: 4mm 0; }
+ul, ol { margin: 1.5mm 0 3mm 0; padding-left: 6mm; }
+li { margin-bottom: 1.2mm; }
+blockquote { margin: 2.5mm 0; padding: 2mm 4mm; color: #59686E; border-left: 0.8mm solid #D9E1E1; }
+.footnote { font-size: 8pt; color: #59686E; }
+#references { margin-top: 5mm; }
+#references + ol { margin-bottom: 0; column-count: 2; column-gap: 8mm; font-size: 8.5pt; }
+#references + ol li { margin-bottom: 0.5mm; break-inside: avoid; }
+
+/* Keep-with-next for lead-ins */
+.lead-table, .lead-figure { page-break-after: avoid; }
+
+/* Executive briefing variant: tighter, larger emphasis */
+.variant-briefing p { font-size: 10.5pt; }
+.variant-briefing h2 { font-size: 13pt; }
+.variant-briefing .callout { margin: 3.5mm 0; }
+
+/* Technical report variant: code-forward spacing */
+.variant-technical pre { page-break-inside: auto; }
+.variant-technical .codeblock pre { font-size: 7.4pt; line-height: 1.45; }
+.variant-technical table { font-size: 8.2pt; }

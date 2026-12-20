@@ -1,0 +1,76 @@
+# Extracted/dumped files
+
+**Knowledge ID:** ART-ORIG-078  
+**Category:** Memory  
+**Inventory status:** Original Phase 4A artifact; enriched in Phase 4E  
+**Applicability:** Version-scoped. Validate locations, schema and generation semantics against the acquired Windows/application build.
+
+## Location and required evidence
+
+- `Acquired RAM image, crash dump, virtual-machine memory, hiberfil.sys, pagefile.sys, or swapfile.sys`
+- `Analyst output generated from memory-resident file, process, module, or VAD objects`
+
+- Required input: Memory dump (raw/crash/VMware) or live process access
+- Acquisition prerequisite: Acquire memory image offline; live scanning requires authorization and admin
+- Analysis mode: Offline-capable (dump) (offline evidence preferred). Preserve parent set, sidecars/transactions and hashes.
+
+## Format and generation
+
+Snapshot or residual pages containing kernel and user-mode objects, process address spaces, caches, and freed data.
+
+## Important fields
+
+- PID
+- PPID
+- process name
+- image path
+- command line
+- SID
+- session
+- virtual address
+- object address
+- network endpoint
+- source PID/object
+- virtual/physical offset
+- dump path
+- hash
+- reconstruction status
+
+## Timestamp semantics
+
+- Process/thread creation and exit times, socket times where recoverable, and acquisition time
+- Dump time as provenance; embedded PE/file times require separate validation
+- Preserve raw values, epoch/timezone/precision, source clock and parser conversion before UTC normalization.
+
+## Forensic significance
+
+- Running or recently exited processes, command lines, modules, handles, connections, injected regions, and recoverable object hypotheses.
+- Static analysis and hashing of recoverable memory-resident objects.
+
+## What it cannot prove
+
+- Absence of malware when scans are negative.
+- Historical activity outside the captured memory window.
+- Byte-for-byte identity with the original disk file when reconstruction is partial.
+- This artifact alone cannot prove compromise, malicious intent, causal sequence, human attribution, or absence of activity.
+
+## Limitations and false positives
+
+- Acquisition changes live state and may omit pages; paging, corruption, symbols, build mismatch, anti-forensics, and object reuse affect results.
+- Executable or private memory can be legitimate JIT, packed, protected, or security-software activity.
+
+## Correlation and validation
+
+Correlate with: Prefetch, EVTX, SRUM, PCAP, service and task records, file hashes, disk-resident binaries, disk file hashes, YARA, network-extracted objects. Two parser outputs from the same raw artifact are not independent. Material findings require an independent mechanism or direct validated evidence, with contradictions and missing coverage recorded.
+
+## Relevant installed tools
+
+- Knowledge mapping: MemProcFS, Volatility 3, MemProcFS-Analyzer, HollowsHunter, PE-sieve, Moneta, YARA
+- Phase 4A primary: MemProcFS / PE-sieve
+- Alternative/complementary: HollowsHunter / bulk_extractor
+- Documented outputs: virtual FS, CSV/JSON/HTML/dumped files
+- Readiness: `NEEDS_COMMAND_DOCUMENTATION+NEEDS_OUTPUT_PARSER`; consult the exact Phase 4D tool card because documented capability is distinct from invocation or processing validation.
+
+## Sources and limitations
+
+Source IDs: SANS-MEMORY, SANS-BOOKLET, SANS-MEMORY-CHEATSHEET, SANS-DFIR-START, SANS-WINDOWS-FORENSICS, VOLATILITY3-DOCS. See `../../references/source-registry.md`. SANS posters are condensed; community definitions identify candidate locations; official/vendor documentation and the raw acquired schema govern version applicability.

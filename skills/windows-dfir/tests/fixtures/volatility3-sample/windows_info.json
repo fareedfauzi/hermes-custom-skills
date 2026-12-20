@@ -1,0 +1,103 @@
+
+[
+  {
+    "Value": "0xf8004b800000",
+    "Variable": "Kernel Base",
+    "__children": []
+  },
+  {
+    "Value": "0x1ad000",
+    "Variable": "DTB",
+    "__children": []
+  },
+  {
+    "Value": "file:///D:/DFIR-Tools/03-Memory-Analysis/symbols/windows/ntkrnlmp.pdb/CA8E2F01B822EDE6357898BFBF862997-1.json.xz",
+    "Variable": "Symbols",
+    "__children": []
+  },
+  {
+    "Value": "True",
+    "Variable": "Is64Bit",
+    "__children": []
+  },
+  {
+    "Value": "False",
+    "Variable": "IsPAE",
+    "__children": []
+  },
+  {
+    "Value": "0 WindowsIntel32e",
+    "Variable": "layer_name",
+    "__children": []
+  },
+  {
+    "Value": "1 FileLayer",
+    "Variable": "memory_layer",
+    "__children": []
+  },
+  {
+    "Value": "0xf8004c40f368",
+    "Variable": "KdVersionBlock",
+    "__children": []
+  },
+  {
+    "Value": "15.19041",
+    "Variable": "Major/Minor",
+    "__children": []
+  },
+  {
+    "Value": "34404",
+    "Variable": "MachineType",
+    "__children": []
+  },
+  {
+    "Value": "2",
+    "Variable": "KeNumberProcessors",
+    "__children": []
+  },
+  {
+    "Value": "2023-11-27 17:31:27+00:00",
+    "Variable": "SystemTime",
+    "__children": []
+  },
+  {
+    "Value": "C:\\Windows",
+    "Variable": "NtSystemRoot",
+    "__children": []
+  },
+  {
+    "Value": "NtProductWinNt",
+    "Variable": "NtProductType",
+    "__children": []
+  },
+  {
+    "Value": "10",
+    "Variable": "NtMajorVersion",
+    "__children": []
+  },
+  {
+    "Value": "0",
+    "Variable": "NtMinorVersion",
+    "__children": []
+  },
+  {
+    "Value": "10",
+    "Variable": "PE MajorOperatingSystemVersion",
+    "__children": []
+  },
+  {
+    "Value": "0",
+    "Variable": "PE MinorOperatingSystemVersion",
+    "__children": []
+  },
+  {
+    "Value": "34404",
+    "Variable": "PE Machine",
+    "__children": []
+  },
+  {
+    "Value": "Wed Jan  4 04:27:11 1995",
+    "Variable": "PE TimeDateStamp",
+    "__children": []
+  }
+]

@@ -1,0 +1,1857 @@
+
+[
+  {
+    "Driver Name": "CNG",
+    "Name": "\\Driver\\CNG",
+    "Offset": 223258857457664,
+    "Service Key": "CNG",
+    "Size": 765952,
+    "Start": 272680226979840,
+    "__children": []
+  },
+  {
+    "Driver Name": "SgrmAgent",
+    "Name": "\\Driver\\SgrmAgent",
+    "Offset": 223258857460576,
+    "Service Key": "SgrmAgent",
+    "Size": 106496,
+    "Start": 272680229535744,
+    "__children": []
+  },
+  {
+    "Driver Name": "lxss",
+    "Name": "\\Driver\\lxss",
+    "Offset": 223258857566304,
+    "Service Key": "lxss",
+    "Size": 40960,
+    "Start": 272680229666816,
+    "__children": []
+  },
+  {
+    "Driver Name": "MsSecFlt",
+    "Name": "\\Driver\\MsSecFlt",
+    "Offset": 223258857586208,
+    "Service Key": "MsSecFlt",
+    "Size": 311296,
+    "Start": 272680229208064,
+    "__children": []
+  },
+  {
+    "Driver Name": "ACPI",
+    "Name": "\\Driver\\ACPI",
+    "Offset": 223258858024480,
+    "Service Key": "ACPI",
+    "Size": 835584,
+    "Start": 272680230912000,
+    "__children": []
+  },
+  {
+    "Driver Name": "SoftwareDevice",
+    "Name": "\\Driver\\SoftwareDevice",
+    "Offset": 223258858286512,
+    "Service Key": "\\Driver\\SoftwareDevice",
+    "Size": 0,
+    "Start": 272680150368256,
+    "__children": []
+  },
+  {
+    "Driver Name": "DeviceApi",
+    "Name": "\\Driver\\DeviceApi",
+    "Offset": 223258858401152,
+    "Service Key": "\\Driver\\DeviceApi",
+    "Size": 0,
+    "Start": 272680150368256,
+    "__children": []
+  },
+  {
+    "Driver Name": "ACPI_HAL",
+    "Name": "\\Driver\\ACPI_HAL",
+    "Offset": 223258858461456,
+    "Service Key": "\\Driver\\ACPI_HAL",
+    "Size": 0,
+    "Start": 272680150368256,
+    "__children": []
+  },
+  {
+    "Driver Name": "WMIxWDM",
+    "Name": "\\Driver\\WMIxWDM",
+    "Offset": 223258858467440,
+    "Service Key": "\\Driver\\WMIxWDM",
+    "Size": 0,
+    "Start": 272680150368256,
+    "__children": []
+  },
+  {
+    "Driver Name": "Wdf01000",
+    "Name": "\\Driver\\Wdf01000",
+    "Offset": 223258858556496,
+    "Service Key": "Wdf01000",
+    "Size": 856064,
+    "Start": 272680227766272,
+    "__children": []
+  },
+  {
+    "Driver Name": "intelpep",
+    "Name": "\\Driver\\intelpep",
+    "Offset": 223258858565152,
+    "Service Key": "intelpep",
+    "Size": 438272,
+    "Start": 272680232157184,
+    "__children": []
+  },
+  {
+    "Driver Name": "WindowsTrustedRT",
+    "Name": "\\Driver\\WindowsTrustedRT",
+    "Offset": 223258858610208,
+    "Service Key": "WindowsTrustedRT",
+    "Size": 94208,
+    "Start": 272680231829504,
+    "__children": []
+  },
+  {
+    "Driver Name": "acpiex",
+    "Name": "\\Driver\\acpiex",
+    "Offset": 223258858626064,
+    "Service Key": "acpiex",
+    "Size": 155648,
+    "Start": 272680229011456,
+    "__children": []
+  },
+  {
+    "Driver Name": "Telemetry",
+    "Name": "\\Driver\\Telemetry",
+    "Offset": 223258858634784,
+    "Service Key": "Telemetry",
+    "Size": 45056,
+    "Start": 272680231960576,
+    "__children": []
+  },
+  {
+    "Driver Name": "WindowsTrustedRTProxy",
+    "Name": "\\Driver\\WindowsTrustedRTProxy",
+    "Offset": 223258858663456,
+    "Service Key": "WindowsTrustedRTProxy",
+    "Size": 45056,
+    "Start": 272680232026112,
+    "__children": []
+  },
+  {
+    "Driver Name": "PnpManager",
+    "Name": "\\Driver\\PnpManager",
+    "Offset": 223258858864176,
+    "Service Key": "\\Driver\\PnpManager",
+    "Size": 0,
+    "Start": 272680150368256,
+    "__children": []
+  },
+  {
+    "Driver Name": "00000070",
+    "Name": "\\Driver\\00000070",
+    "Offset": 223258864016912,
+    "Service Key": "\\Driver\\00000070",
+    "Size": 0,
+    "Start": 272680286748672,
+    "__children": []
+  },
+  {
+    "Driver Name": "vmbusr",
+    "Name": "\\Driver\\vmbusr",
+    "Offset": 223258864025104,
+    "Service Key": "vmbusr",
+    "Size": 294912,
+    "Start": 272680286420992,
+    "__children": []
+  },
+  {
+    "Driver Name": "msisadrv",
+    "Name": "\\Driver\\msisadrv",
+    "Offset": 223258866660528,
+    "Service Key": "msisadrv",
+    "Size": 45056,
+    "Start": 272680232091648,
+    "__children": []
+  },
+  {
+    "Driver Name": "RAW",
+    "Name": "\\FileSystem\\RAW",
+    "Offset": 223258866668176,
+    "Service Key": null,
+    "Size": 0,
+    "Start": 0,
+    "__children": []
+  },
+  {
+    "Driver Name": "00000069",
+    "Name": "\\Driver\\00000069",
+    "Offset": 223258866669264,
+    "Service Key": "\\Driver\\00000069",
+    "Size": 0,
+    "Start": 272680242970624,
+    "__children": []
+  },
+  {
+    "Driver Name": "pcw",
+    "Name": "\\Driver\\pcw",
+    "Offset": 223258866713968,
+    "Service Key": "pcw",
+    "Size": 81920,
+    "Start": 272680232615936,
+    "__children": []
+  },
+  {
+    "Driver Name": "isapnp",
+    "Name": "\\Driver\\isapnp",
+    "Offset": 223258866727536,
+    "Service Key": "isapnp",
+    "Size": 45056,
+    "Start": 272680232747008,
+    "__children": []
+  },
+  {
+    "Driver Name": "pci",
+    "Name": "\\Driver\\pci",
+    "Offset": 223258866728064,
+    "Service Key": "pci",
+    "Size": 487424,
+    "Start": 272680232812544,
+    "__children": []
+  },
+  {
+    "Driver Name": "vdrvroot",
+    "Name": "\\Driver\\vdrvroot",
+    "Offset": 223258866908688,
+    "Service Key": "vdrvroot",
+    "Size": 86016,
+    "Start": 272680233336832,
+    "__children": []
+  },
+  {
+    "Driver Name": "Ucx01000",
+    "Name": "\\Driver\\Ucx01000",
+    "Offset": 223258866949568,
+    "Service Key": "Ucx01000",
+    "Size": 278528,
+    "Start": 272680233467904,
+    "__children": []
+  },
+  {
+    "Driver Name": "pdc",
+    "Name": "\\Driver\\pdc",
+    "Offset": 223258866954336,
+    "Service Key": "pdc",
+    "Size": 192512,
+    "Start": 272680233795584,
+    "__children": []
+  },
+  {
+    "Driver Name": "partmgr",
+    "Name": "\\Driver\\partmgr",
+    "Offset": 223258866957248,
+    "Service Key": "partmgr",
+    "Size": 200704,
+    "Start": 272680234123264,
+    "__children": []
+  },
+  {
+    "Driver Name": "ebdrv",
+    "Name": "\\Driver\\ebdrv",
+    "Offset": 223258866957776,
+    "Service Key": "ebdrv",
+    "Size": 3596288,
+    "Start": 272680234385408,
+    "__children": []
+  },
+  {
+    "Driver Name": "intelide",
+    "Name": "\\Driver\\intelide",
+    "Offset": 223258866961008,
+    "Service Key": "intelide",
+    "Size": 45056,
+    "Start": 272680239104000,
+    "__children": []
+  },
+  {
+    "Driver Name": "volmgr",
+    "Name": "\\Driver\\volmgr",
+    "Offset": 223258866969072,
+    "Service Key": "volmgr",
+    "Size": 102400,
+    "Start": 272680239169536,
+    "__children": []
+  },
+  {
+    "Driver Name": "sdbus",
+    "Name": "\\Driver\\sdbus",
+    "Offset": 223258866970720,
+    "Service Key": "sdbus",
+    "Size": 323584,
+    "Start": 272680239300608,
+    "__children": []
+  },
+  {
+    "Driver Name": "volmgrx",
+    "Name": "\\Driver\\volmgrx",
+    "Offset": 223258866971248,
+    "Service Key": "volmgrx",
+    "Size": 405504,
+    "Start": 272680239628288,
+    "__children": []
+  },
+  {
+    "Driver Name": "vmbus",
+    "Name": "\\Driver\\vmbus",
+    "Offset": 223258866971776,
+    "Service Key": "vmbus",
+    "Size": 196608,
+    "Start": 272680240087040,
+    "__children": []
+  },
+  {
+    "Driver Name": "vpci",
+    "Name": "\\Driver\\vpci",
+    "Offset": 223258866974000,
+    "Service Key": "vpci",
+    "Size": 106496,
+    "Start": 272680243101696,
+    "__children": []
+  },
+  {
+    "Driver Name": "b06bdrv",
+    "Name": "\\Driver\\b06bdrv",
+    "Offset": 223258866975344,
+    "Service Key": "b06bdrv",
+    "Size": 561152,
+    "Start": 272680243232768,
+    "__children": []
+  },
+  {
+    "Driver Name": "vsock",
+    "Name": "\\Driver\\vsock",
+    "Offset": 223258866976400,
+    "Service Key": "vsock",
+    "Size": 98304,
+    "Start": 272680243822592,
+    "__children": []
+  },
+  {
+    "Driver Name": "nvraid",
+    "Name": "\\Driver\\nvraid",
+    "Offset": 223258866977664,
+    "Service Key": "nvraid",
+    "Size": 163840,
+    "Start": 272680243953664,
+    "__children": []
+  },
+  {
+    "Driver Name": "vmci",
+    "Name": "\\Driver\\vmci",
+    "Offset": 223258866978192,
+    "Service Key": "vmci",
+    "Size": 114688,
+    "Start": 272680244609024,
+    "__children": []
+  },
+  {
+    "Driver Name": "UrsCx01000",
+    "Name": "\\Driver\\UrsCx01000",
+    "Offset": 223258867005200,
+    "Service Key": "UrsCx01000",
+    "Size": 98304,
+    "Start": 272680244740096,
+    "__children": []
+  },
+  {
+    "Driver Name": "ADP80XX",
+    "Name": "\\Driver\\ADP80XX",
+    "Offset": 223258867220016,
+    "Service Key": "ADP80XX",
+    "Size": 2473984,
+    "Start": 272680253915136,
+    "__children": []
+  },
+  {
+    "Driver Name": "HpSAMD",
+    "Name": "\\Driver\\HpSAMD",
+    "Offset": 223258867289216,
+    "Service Key": "HpSAMD",
+    "Size": 77824,
+    "Start": 272680256405504,
+    "__children": []
+  },
+  {
+    "Driver Name": "spaceport",
+    "Name": "\\Driver\\spaceport",
+    "Offset": 223258867671200,
+    "Service Key": "spaceport",
+    "Size": 696320,
+    "Start": 272680238383104,
+    "__children": []
+  },
+  {
+    "Driver Name": "pcmcia",
+    "Name": "\\Driver\\pcmcia",
+    "Offset": 223258867726944,
+    "Service Key": "pcmcia",
+    "Size": 139264,
+    "Start": 272680237989888,
+    "__children": []
+  },
+  {
+    "Driver Name": "pciide",
+    "Name": "\\Driver\\pciide",
+    "Offset": 223258867727472,
+    "Service Key": "pciide",
+    "Size": 40960,
+    "Start": 272680238186496,
+    "__children": []
+  },
+  {
+    "Driver Name": "mountmgr",
+    "Name": "\\Driver\\mountmgr",
+    "Offset": 223258867729888,
+    "Service Key": "mountmgr",
+    "Size": 122880,
+    "Start": 272680244871168,
+    "__children": []
+  },
+  {
+    "Driver Name": "iaStorV",
+    "Name": "\\Driver\\iaStorV",
+    "Offset": 223258867731360,
+    "Service Key": "iaStorV",
+    "Size": 1171456,
+    "Start": 272680245002240,
+    "__children": []
+  },
+  {
+    "Driver Name": "vsmraid",
+    "Name": "\\Driver\\vsmraid",
+    "Offset": 223258867731888,
+    "Service Key": "vsmraid",
+    "Size": 176128,
+    "Start": 272680246181888,
+    "__children": []
+  },
+  {
+    "Driver Name": "3ware",
+    "Name": "\\Driver\\3ware",
+    "Offset": 223258867735152,
+    "Service Key": "3ware",
+    "Size": 122880,
+    "Start": 272680247164928,
+    "__children": []
+  },
+  {
+    "Driver Name": "amdsata",
+    "Name": "\\Driver\\amdsata",
+    "Offset": 223258867735680,
+    "Service Key": "amdsata",
+    "Size": 126976,
+    "Start": 272680247296000,
+    "__children": []
+  },
+  {
+    "Driver Name": "amdxata",
+    "Name": "\\Driver\\amdxata",
+    "Offset": 223258867736672,
+    "Service Key": "amdxata",
+    "Size": 49152,
+    "Start": 272680247427072,
+    "__children": []
+  },
+  {
+    "Driver Name": "amdsbs",
+    "Name": "\\Driver\\amdsbs",
+    "Offset": 223258867737200,
+    "Service Key": "amdsbs",
+    "Size": 421888,
+    "Start": 272680247492608,
+    "__children": []
+  },
+  {
+    "Driver Name": "arcsas",
+    "Name": "\\Driver\\arcsas",
+    "Offset": 223258867737728,
+    "Service Key": "arcsas",
+    "Size": 151552,
+    "Start": 272680247951360,
+    "__children": []
+  },
+  {
+    "Driver Name": "ItSas35i",
+    "Name": "\\Driver\\ItSas35i",
+    "Offset": 223258867738256,
+    "Service Key": "ItSas35i",
+    "Size": 188416,
+    "Start": 272680248147968,
+    "__children": []
+  },
+  {
+    "Driver Name": "LSI_SAS",
+    "Name": "\\Driver\\LSI_SAS",
+    "Offset": 223258867738784,
+    "Service Key": "LSI_SAS",
+    "Size": 126976,
+    "Start": 272680248344576,
+    "__children": []
+  },
+  {
+    "Driver Name": "LSI_SAS2i",
+    "Name": "\\Driver\\LSI_SAS2i",
+    "Offset": 223258867739312,
+    "Service Key": "LSI_SAS2i",
+    "Size": 135168,
+    "Start": 272680248475648,
+    "__children": []
+  },
+  {
+    "Driver Name": "LSI_SAS3i",
+    "Name": "\\Driver\\LSI_SAS3i",
+    "Offset": 223258867739840,
+    "Service Key": "LSI_SAS3i",
+    "Size": 143360,
+    "Start": 272680248672256,
+    "__children": []
+  },
+  {
+    "Driver Name": "LSI_SSS",
+    "Name": "\\Driver\\LSI_SSS",
+    "Offset": 223258867740768,
+    "Service Key": "LSI_SSS",
+    "Size": 94208,
+    "Start": 272680248868864,
+    "__children": []
+  },
+  {
+    "Driver Name": "megasas",
+    "Name": "\\Driver\\megasas",
+    "Offset": 223258867741296,
+    "Service Key": "megasas",
+    "Size": 77824,
+    "Start": 272680248999936,
+    "__children": []
+  },
+  {
+    "Driver Name": "megasas2i",
+    "Name": "\\Driver\\megasas2i",
+    "Offset": 223258867741824,
+    "Service Key": "megasas2i",
+    "Size": 94208,
+    "Start": 272680249131008,
+    "__children": []
+  },
+  {
+    "Driver Name": "megasas35i",
+    "Name": "\\Driver\\megasas35i",
+    "Offset": 223258867742352,
+    "Service Key": "megasas35i",
+    "Size": 114688,
+    "Start": 272680249262080,
+    "__children": []
+  },
+  {
+    "Driver Name": "megasr",
+    "Name": "\\Driver\\megasr",
+    "Offset": 223258867742880,
+    "Service Key": "megasr",
+    "Size": 978944,
+    "Start": 272680249393152,
+    "__children": []
+  },
+  {
+    "Driver Name": "mvumis",
+    "Name": "\\Driver\\mvumis",
+    "Offset": 223258867743408,
+    "Service Key": "mvumis",
+    "Size": 77824,
+    "Start": 272680250376192,
+    "__children": []
+  },
+  {
+    "Driver Name": "nvstor",
+    "Name": "\\Driver\\nvstor",
+    "Offset": 223258867743936,
+    "Service Key": "nvstor",
+    "Size": 172032,
+    "Start": 272680250507264,
+    "__children": []
+  },
+  {
+    "Driver Name": "percsas2i",
+    "Name": "\\Driver\\percsas2i",
+    "Offset": 223258867744864,
+    "Service Key": "percsas2i",
+    "Size": 73728,
+    "Start": 272680250703872,
+    "__children": []
+  },
+  {
+    "Driver Name": "percsas3i",
+    "Name": "\\Driver\\percsas3i",
+    "Offset": 223258867745392,
+    "Service Key": "percsas3i",
+    "Size": 86016,
+    "Start": 272680250834944,
+    "__children": []
+  },
+  {
+    "Driver Name": "SiSRaid2",
+    "Name": "\\Driver\\SiSRaid2",
+    "Offset": 223258867745920,
+    "Service Key": "SiSRaid2",
+    "Size": 57344,
+    "Start": 272680250966016,
+    "__children": []
+  },
+  {
+    "Driver Name": "SiSRaid4",
+    "Name": "\\Driver\\SiSRaid4",
+    "Offset": 223258867746448,
+    "Service Key": "SiSRaid4",
+    "Size": 98304,
+    "Start": 272680251031552,
+    "__children": []
+  },
+  {
+    "Driver Name": "VSTXRAID",
+    "Name": "\\Driver\\VSTXRAID",
+    "Offset": 223258867746976,
+    "Service Key": "VSTXRAID",
+    "Size": 319488,
+    "Start": 272680251162624,
+    "__children": []
+  },
+  {
+    "Driver Name": "stexstor",
+    "Name": "\\Driver\\stexstor",
+    "Offset": 223258867747504,
+    "Service Key": "stexstor",
+    "Size": 45056,
+    "Start": 272680251490304,
+    "__children": []
+  },
+  {
+    "Driver Name": "cht4iscsi",
+    "Name": "\\Driver\\cht4iscsi",
+    "Offset": 223258867748032,
+    "Service Key": "cht4iscsi",
+    "Size": 376832,
+    "Start": 272680251555840,
+    "__children": []
+  },
+  {
+    "Driver Name": "iaStorAVC",
+    "Name": "\\Driver\\iaStorAVC",
+    "Offset": 223258867748960,
+    "Service Key": "iaStorAVC",
+    "Size": 1134592,
+    "Start": 272680251949056,
+    "__children": []
+  },
+  {
+    "Driver Name": "atapi",
+    "Name": "\\Driver\\atapi",
+    "Offset": 223258867749488,
+    "Service Key": "atapi",
+    "Size": 53248,
+    "Start": 272680253128704,
+    "__children": []
+  },
+  {
+    "Driver Name": "VMSNPXY",
+    "Name": "\\Driver\\VMSNPXY",
+    "Offset": 223258867944912,
+    "Service Key": "VMSNPXY",
+    "Size": 61440,
+    "Start": 272680267874304,
+    "__children": []
+  },
+  {
+    "Driver Name": "storahci",
+    "Name": "\\Driver\\storahci",
+    "Offset": 223258867945568,
+    "Service Key": "storahci",
+    "Size": 204800,
+    "Start": 272680253456384,
+    "__children": []
+  },
+  {
+    "Driver Name": "stornvme",
+    "Name": "\\Driver\\stornvme",
+    "Offset": 223258867949104,
+    "Service Key": "stornvme",
+    "Size": 180224,
+    "Start": 272680253718528,
+    "__children": []
+  },
+  {
+    "Driver Name": "fvevol",
+    "Name": "\\Driver\\fvevol",
+    "Offset": 223258867961024,
+    "Service Key": "fvevol",
+    "Size": 819200,
+    "Start": 272680267939840,
+    "__children": []
+  },
+  {
+    "Driver Name": "SmartSAMD",
+    "Name": "\\Driver\\SmartSAMD",
+    "Offset": 223258872012960,
+    "Service Key": "SmartSAMD",
+    "Size": 221184,
+    "Start": 272680256536576,
+    "__children": []
+  },
+  {
+    "Driver Name": "nvdimm",
+    "Name": "\\Driver\\nvdimm",
+    "Offset": 223258872013488,
+    "Service Key": "nvdimm",
+    "Size": 184320,
+    "Start": 272680256798720,
+    "__children": []
+  },
+  {
+    "Driver Name": "EhStorClass",
+    "Name": "\\Driver\\EhStorClass",
+    "Offset": 223258872014016,
+    "Service Key": "EhStorClass",
+    "Size": 114688,
+    "Start": 272680257191936,
+    "__children": []
+  },
+  {
+    "Driver Name": "EhStorTcgDrv",
+    "Name": "\\Driver\\EhStorTcgDrv",
+    "Offset": 223258872015072,
+    "Service Key": "EhStorTcgDrv",
+    "Size": 147456,
+    "Start": 272680256995328,
+    "__children": []
+  },
+  {
+    "Driver Name": "FltMgr",
+    "Name": "\\FileSystem\\FltMgr",
+    "Offset": 223258872016128,
+    "Service Key": "FltMgr",
+    "Size": 454656,
+    "Start": 272680224948224,
+    "__children": []
+  },
+  {
+    "Driver Name": "FileInfo",
+    "Name": "\\FileSystem\\FileInfo",
+    "Offset": 223258872059904,
+    "Service Key": "FileInfo",
+    "Size": 106496,
+    "Start": 272680257323008,
+    "__children": []
+  },
+  {
+    "Driver Name": "Wof",
+    "Name": "\\FileSystem\\Wof",
+    "Offset": 223258872062720,
+    "Service Key": "Wof",
+    "Size": 262144,
+    "Start": 272680257454080,
+    "__children": []
+  },
+  {
+    "Driver Name": "CLFS",
+    "Name": "\\Driver\\CLFS",
+    "Offset": 223258872068560,
+    "Service Key": "CLFS",
+    "Size": 434176,
+    "Start": 272680129724416,
+    "__children": []
+  },
+  {
+    "Driver Name": "Ntfs",
+    "Name": "\\FileSystem\\Ntfs",
+    "Offset": 223258872070240,
+    "Service Key": "Ntfs",
+    "Size": 2981888,
+    "Start": 272680257781760,
+    "__children": []
+  },
+  {
+    "Driver Name": "KSecDD",
+    "Name": "\\Driver\\KSecDD",
+    "Offset": 223258872365808,
+    "Service Key": "KSecDD",
+    "Size": 167936,
+    "Start": 272680130379776,
+    "__children": []
+  },
+  {
+    "Driver Name": "usbccgp",
+    "Name": "\\Driver\\usbccgp",
+    "Offset": 223258872367056,
+    "Service Key": "usbccgp",
+    "Size": 208896,
+    "Start": 272680260796416,
+    "__children": []
+  },
+  {
+    "Driver Name": "UrsChipidea",
+    "Name": "\\Driver\\UrsChipidea",
+    "Offset": 223258872368304,
+    "Service Key": "UrsChipidea",
+    "Size": 53248,
+    "Start": 272680261124096,
+    "__children": []
+  },
+  {
+    "Driver Name": "storvsc",
+    "Name": "\\Driver\\storvsc",
+    "Offset": 223258872369776,
+    "Service Key": "storvsc",
+    "Size": 61440,
+    "Start": 272680261189632,
+    "__children": []
+  },
+  {
+    "Driver Name": "usbehci",
+    "Name": "\\Driver\\usbehci",
+    "Offset": 223258872370304,
+    "Service Key": "usbehci",
+    "Size": 106496,
+    "Start": 272680261255168,
+    "__children": []
+  },
+  {
+    "Driver Name": "USBHUB3",
+    "Name": "\\Driver\\USBHUB3",
+    "Offset": 223258872425984,
+    "Service Key": "USBHUB3",
+    "Size": 667648,
+    "Start": 272680262500352,
+    "__children": []
+  },
+  {
+    "Driver Name": "usbhub",
+    "Name": "\\Driver\\usbhub",
+    "Offset": 223258872532016,
+    "Service Key": "usbhub",
+    "Size": 544768,
+    "Start": 272680261910528,
+    "__children": []
+  },
+  {
+    "Driver Name": "Fs_Rec",
+    "Name": "\\FileSystem\\Fs_Rec",
+    "Offset": 223258872577056,
+    "Service Key": "Fs_Rec",
+    "Size": 53248,
+    "Start": 272680263221248,
+    "__children": []
+  },
+  {
+    "Driver Name": "NDIS",
+    "Name": "\\Driver\\NDIS",
+    "Offset": 223258872577584,
+    "Service Key": "NDIS",
+    "Size": 1507328,
+    "Start": 272680241201152,
+    "__children": []
+  },
+  {
+    "Driver Name": "KSecPkg",
+    "Name": "\\Driver\\KSecPkg",
+    "Offset": 223258872589520,
+    "Service Key": "KSecPkg",
+    "Size": 204800,
+    "Start": 272680263286784,
+    "__children": []
+  },
+  {
+    "Driver Name": "Tcpip",
+    "Name": "\\Driver\\Tcpip",
+    "Offset": 223258872683120,
+    "Service Key": "Tcpip",
+    "Size": 3059712,
+    "Start": 272680263548928,
+    "__children": []
+  },
+  {
+    "Driver Name": "WFPLWFS",
+    "Name": "\\Driver\\WFPLWFS",
+    "Offset": 223258873015856,
+    "Service Key": "WFPLWFS",
+    "Size": 196608,
+    "Start": 272680267153408,
+    "__children": []
+  },
+  {
+    "Driver Name": "bttflt",
+    "Name": "\\Driver\\bttflt",
+    "Offset": 223258873063664,
+    "Service Key": "bttflt",
+    "Size": 65536,
+    "Start": 272680268791808,
+    "__children": []
+  },
+  {
+    "Driver Name": null,
+    "Name": "\u8348\u28ec\u8b48\u4049\u42fe\u4843\u8283\u00b8",
+    "Offset": 223258873063744,
+    "Service Key": null,
+    "Size": 1385111360,
+    "Start": 272680268797344,
+    "__children": []
+  },
+  {
+    "Driver Name": "volume",
+    "Name": "\\Driver\\volume",
+    "Offset": 223258873064192,
+    "Service Key": "volume",
+    "Size": 45056,
+    "Start": 272680268922880,
+    "__children": []
+  },
+  {
+    "Driver Name": "volsnap",
+    "Name": "\\Driver\\volsnap",
+    "Offset": 223258873064720,
+    "Service Key": "volsnap",
+    "Size": 446464,
+    "Start": 272680268988416,
+    "__children": []
+  },
+  {
+    "Driver Name": "mouhid",
+    "Name": "\\Driver\\mouhid",
+    "Offset": 223258873073200,
+    "Service Key": "mouhid",
+    "Size": 65536,
+    "Start": 272680281899008,
+    "__children": []
+  },
+  {
+    "Driver Name": "storflt",
+    "Name": "\\Driver\\storflt",
+    "Offset": 223258873138704,
+    "Service Key": "storflt",
+    "Size": 69632,
+    "Start": 272680267743232,
+    "__children": []
+  },
+  {
+    "Driver Name": "BasicDisplay",
+    "Name": "\\Driver\\BasicDisplay",
+    "Offset": 223258873146880,
+    "Service Key": "BasicDisplay",
+    "Size": 90112,
+    "Start": 272680286945280,
+    "__children": []
+  },
+  {
+    "Driver Name": "VmsProxy",
+    "Name": "\\Driver\\VmsProxy",
+    "Offset": 223258873183552,
+    "Service Key": "VmsProxy",
+    "Size": 65536,
+    "Start": 272680267415552,
+    "__children": []
+  },
+  {
+    "Driver Name": "USBXHCI",
+    "Name": "\\Driver\\USBXHCI",
+    "Offset": 223258873269472,
+    "Service Key": "USBXHCI",
+    "Size": 655360,
+    "Start": 272680269447168,
+    "__children": []
+  },
+  {
+    "Driver Name": "UASPStor",
+    "Name": "\\Driver\\UASPStor",
+    "Offset": 223258873654736,
+    "Service Key": "UASPStor",
+    "Size": 98304,
+    "Start": 272680270364672,
+    "__children": []
+  },
+  {
+    "Driver Name": "USBSTOR",
+    "Name": "\\Driver\\USBSTOR",
+    "Offset": 223258873662976,
+    "Service Key": "USBSTOR",
+    "Size": 151552,
+    "Start": 272680270168064,
+    "__children": []
+  },
+  {
+    "Driver Name": "storufs",
+    "Name": "\\Driver\\storufs",
+    "Offset": 223258873666560,
+    "Service Key": "storufs",
+    "Size": 77824,
+    "Start": 272680270495744,
+    "__children": []
+  },
+  {
+    "Driver Name": "sdstor",
+    "Name": "\\Driver\\sdstor",
+    "Offset": 223258873667088,
+    "Service Key": "sdstor",
+    "Size": 122880,
+    "Start": 272680270626816,
+    "__children": []
+  },
+  {
+    "Driver Name": "scmbus",
+    "Name": "\\Driver\\scmbus",
+    "Offset": 223258873670656,
+    "Service Key": "scmbus",
+    "Size": 176128,
+    "Start": 272680270757888,
+    "__children": []
+  },
+  {
+    "Driver Name": "sbp2port",
+    "Name": "\\Driver\\sbp2port",
+    "Offset": 223258873671184,
+    "Service Key": "sbp2port",
+    "Size": 135168,
+    "Start": 272680270954496,
+    "__children": []
+  },
+  {
+    "Driver Name": "rdyboost",
+    "Name": "\\Driver\\rdyboost",
+    "Offset": 223258873674752,
+    "Service Key": "rdyboost",
+    "Size": 327680,
+    "Start": 272680271151104,
+    "__children": []
+  },
+  {
+    "Driver Name": "Ramdisk",
+    "Name": "\\Driver\\Ramdisk",
+    "Offset": 223258873675280,
+    "Service Key": "Ramdisk",
+    "Size": 61440,
+    "Start": 272680271544320,
+    "__children": []
+  },
+  {
+    "Driver Name": "pmem",
+    "Name": "\\Driver\\pmem",
+    "Offset": 223258873678848,
+    "Service Key": "pmem",
+    "Size": 155648,
+    "Start": 272680271609856,
+    "__children": []
+  },
+  {
+    "Driver Name": "Mup",
+    "Name": "\\FileSystem\\Mup",
+    "Offset": 223258873679376,
+    "Service Key": "Mup",
+    "Size": 155648,
+    "Start": 272680271806464,
+    "__children": []
+  },
+  {
+    "Driver Name": "iorate",
+    "Name": "\\Driver\\iorate",
+    "Offset": 223258873682944,
+    "Service Key": "iorate",
+    "Size": 73728,
+    "Start": 272680272003072,
+    "__children": []
+  },
+  {
+    "Driver Name": "disk",
+    "Name": "\\Driver\\disk",
+    "Offset": 223258873687040,
+    "Service Key": "disk",
+    "Size": 114688,
+    "Start": 272680272265216,
+    "__children": []
+  },
+  {
+    "Driver Name": "vmrawdsk",
+    "Name": "\\Driver\\vmrawdsk",
+    "Offset": 223258873978400,
+    "Service Key": "vmrawdsk",
+    "Size": 69632,
+    "Start": 272680282161152,
+    "__children": []
+  },
+  {
+    "Driver Name": "mouclass",
+    "Name": "\\Driver\\mouclass",
+    "Offset": 223258874034288,
+    "Service Key": "mouclass",
+    "Size": 77824,
+    "Start": 272680282292224,
+    "__children": []
+  },
+  {
+    "Driver Name": "VMSP",
+    "Name": "\\Driver\\VMSP",
+    "Offset": 223258874265088,
+    "Service Key": "vmsmp",
+    "Size": 2555904,
+    "Start": 272680303984640,
+    "__children": []
+  },
+  {
+    "Driver Name": "vmusbmouse",
+    "Name": "\\Driver\\vmusbmouse",
+    "Offset": 223258874277424,
+    "Service Key": "vmusbmouse",
+    "Size": 36864,
+    "Start": 272680282095616,
+    "__children": []
+  },
+  {
+    "Driver Name": "cdrom",
+    "Name": "\\Driver\\cdrom",
+    "Offset": 223258874281520,
+    "Service Key": "cdrom",
+    "Size": 196608,
+    "Start": 272680280850432,
+    "__children": []
+  },
+  {
+    "Driver Name": "FileCrypt",
+    "Name": "\\FileSystem\\FileCrypt",
+    "Offset": 223258874293808,
+    "Service Key": "FileCrypt",
+    "Size": 86016,
+    "Start": 272680281112576,
+    "__children": []
+  },
+  {
+    "Driver Name": "Beep",
+    "Name": "\\Driver\\Beep",
+    "Offset": 223258874297904,
+    "Service Key": "Beep",
+    "Size": 40960,
+    "Start": 272680282030080,
+    "__children": []
+  },
+  {
+    "Driver Name": "HidUsb",
+    "Name": "\\Driver\\HidUsb",
+    "Offset": 223258874302000,
+    "Service Key": "HidUsb",
+    "Size": 73728,
+    "Start": 272680281309184,
+    "__children": []
+  },
+  {
+    "Driver Name": "Null",
+    "Name": "\\Driver\\Null",
+    "Offset": 223258874367536,
+    "Service Key": "Null",
+    "Size": 40960,
+    "Start": 272680281833472,
+    "__children": []
+  },
+  {
+    "Driver Name": "DXGKrnl",
+    "Name": "\\Driver\\DXGKrnl",
+    "Offset": 223258875317776,
+    "Service Key": "DXGKrnl",
+    "Size": 3842048,
+    "Start": 272680282423296,
+    "__children": []
+  },
+  {
+    "Driver Name": "CompositeBus",
+    "Name": "\\Driver\\CompositeBus",
+    "Offset": 223258875403520,
+    "Service Key": "CompositeBus",
+    "Size": 73728,
+    "Start": 272680307326976,
+    "__children": []
+  },
+  {
+    "Driver Name": "Vid",
+    "Name": "\\Driver\\Vid",
+    "Offset": 223258909711920,
+    "Service Key": "Vid",
+    "Size": 659456,
+    "Start": 272680306606080,
+    "__children": []
+  },
+  {
+    "Driver Name": "tcpipreg",
+    "Name": "\\Driver\\tcpipreg",
+    "Offset": 223258909867552,
+    "Service Key": "tcpipreg",
+    "Size": 86016,
+    "Start": 272680334721024,
+    "__children": []
+  },
+  {
+    "Driver Name": "kdnic",
+    "Name": "\\Driver\\kdnic",
+    "Offset": 223258909873696,
+    "Service Key": "kdnic",
+    "Size": 53248,
+    "Start": 272680307458048,
+    "__children": []
+  },
+  {
+    "Driver Name": "umbus",
+    "Name": "\\Driver\\umbus",
+    "Offset": 223258909874224,
+    "Service Key": "umbus",
+    "Size": 86016,
+    "Start": 272680307523584,
+    "__children": []
+  },
+  {
+    "Driver Name": "i8042prt",
+    "Name": "\\Driver\\i8042prt",
+    "Offset": 223258909879808,
+    "Service Key": "i8042prt",
+    "Size": 135168,
+    "Start": 272680292974592,
+    "__children": []
+  },
+  {
+    "Driver Name": "kbdclass",
+    "Name": "\\Driver\\kbdclass",
+    "Offset": 223258909880416,
+    "Service Key": "kbdclass",
+    "Size": 81920,
+    "Start": 272680293171200,
+    "__children": []
+  },
+  {
+    "Driver Name": "vmmouse",
+    "Name": "\\Driver\\vmmouse",
+    "Offset": 223258909883568,
+    "Service Key": "vmmouse",
+    "Size": 36864,
+    "Start": 272680293302272,
+    "__children": []
+  },
+  {
+    "Driver Name": "Serial",
+    "Name": "\\Driver\\Serial",
+    "Offset": 223258909998512,
+    "Service Key": "Serial",
+    "Size": 114688,
+    "Start": 272680293367808,
+    "__children": []
+  },
+  {
+    "Driver Name": "Serenum",
+    "Name": "\\Driver\\Serenum",
+    "Offset": 223258910000096,
+    "Service Key": "Serenum",
+    "Size": 61440,
+    "Start": 272680293498880,
+    "__children": []
+  },
+  {
+    "Driver Name": "vm3dmp_loader",
+    "Name": "\\Driver\\vm3dmp_loader",
+    "Offset": 223258910006640,
+    "Service Key": "vm3dmp_loader",
+    "Size": 40960,
+    "Start": 272680293564416,
+    "__children": []
+  },
+  {
+    "Driver Name": "vm3dmp",
+    "Name": "\\Driver\\vm3dmp",
+    "Offset": 223258910010784,
+    "Service Key": "vm3dmp",
+    "Size": 335872,
+    "Start": 272680293629952,
+    "__children": []
+  },
+  {
+    "Driver Name": "usbuhci",
+    "Name": "\\Driver\\usbuhci",
+    "Offset": 223258910018976,
+    "Service Key": "usbuhci",
+    "Size": 65536,
+    "Start": 272680294023168,
+    "__children": []
+  },
+  {
+    "Driver Name": "HDAudBus",
+    "Name": "\\Driver\\HDAudBus",
+    "Offset": 223258910055984,
+    "Service Key": "HDAudBus",
+    "Size": 167936,
+    "Start": 272680294154240,
+    "__children": []
+  },
+  {
+    "Driver Name": "e1i65x64",
+    "Name": "\\Driver\\e1i65x64",
+    "Offset": 223258910150112,
+    "Service Key": "e1i65x64",
+    "Size": 581632,
+    "Start": 272680295530496,
+    "__children": []
+  },
+  {
+    "Driver Name": "gencounter",
+    "Name": "\\Driver\\gencounter",
+    "Offset": 223258910154064,
+    "Service Key": "gencounter",
+    "Size": 45056,
+    "Start": 272680296120320,
+    "__children": []
+  },
+  {
+    "Driver Name": "ksthunk",
+    "Name": "\\Driver\\ksthunk",
+    "Offset": 223258910166560,
+    "Service Key": "ksthunk",
+    "Size": 61440,
+    "Start": 272680298151936,
+    "__children": []
+  },
+  {
+    "Driver Name": "CmBatt",
+    "Name": "\\Driver\\CmBatt",
+    "Offset": 223258910280704,
+    "Service Key": "CmBatt",
+    "Size": 61440,
+    "Start": 272680296185856,
+    "__children": []
+  },
+  {
+    "Driver Name": "intelppm",
+    "Name": "\\Driver\\intelppm",
+    "Offset": 223258910281232,
+    "Service Key": "intelppm",
+    "Size": 262144,
+    "Start": 272680296382464,
+    "__children": []
+  },
+  {
+    "Driver Name": "vpcivsp",
+    "Name": "\\Driver\\vpcivsp",
+    "Offset": 223258910294720,
+    "Service Key": "vpcivsp",
+    "Size": 225280,
+    "Start": 272680296710144,
+    "__children": []
+  },
+  {
+    "Driver Name": "BasicRender",
+    "Name": "\\Driver\\BasicRender",
+    "Offset": 223258910301632,
+    "Service Key": "BasicRender",
+    "Size": 69632,
+    "Start": 272680296972288,
+    "__children": []
+  },
+  {
+    "Driver Name": "storvsp",
+    "Name": "\\Driver\\storvsp",
+    "Offset": 223258910305808,
+    "Service Key": "storvsp",
+    "Size": 204800,
+    "Start": 272680297103360,
+    "__children": []
+  },
+  {
+    "Driver Name": "NdisVirtualBus",
+    "Name": "\\Driver\\NdisVirtualBus",
+    "Offset": 223258910330400,
+    "Service Key": "NdisVirtualBus",
+    "Size": 53248,
+    "Start": 272680297365504,
+    "__children": []
+  },
+  {
+    "Driver Name": "mssmbios",
+    "Name": "\\Driver\\mssmbios",
+    "Offset": 223258910378416,
+    "Service Key": "mssmbios",
+    "Size": 65536,
+    "Start": 272680297431040,
+    "__children": []
+  },
+  {
+    "Driver Name": "swenum",
+    "Name": "\\Driver\\swenum",
+    "Offset": 223258910383424,
+    "Service Key": "swenum",
+    "Size": 49152,
+    "Start": 272680297562112,
+    "__children": []
+  },
+  {
+    "Driver Name": "rdpbus",
+    "Name": "\\Driver\\rdpbus",
+    "Offset": 223258910385120,
+    "Service Key": "rdpbus",
+    "Size": 57344,
+    "Start": 272680297627648,
+    "__children": []
+  },
+  {
+    "Driver Name": "HdAudAddService",
+    "Name": "\\Driver\\HdAudAddService",
+    "Offset": 223258910395936,
+    "Service Key": "HdAudAddService",
+    "Size": 454656,
+    "Start": 272680297693184,
+    "__children": []
+  },
+  {
+    "Driver Name": "Npfs",
+    "Name": "\\FileSystem\\Npfs",
+    "Offset": 223258913172704,
+    "Service Key": "Npfs",
+    "Size": 114688,
+    "Start": 272680298217472,
+    "__children": []
+  },
+  {
+    "Driver Name": "NetBIOS",
+    "Name": "\\FileSystem\\NetBIOS",
+    "Offset": 223258913174480,
+    "Service Key": "NetBIOS",
+    "Size": 81920,
+    "Start": 272680302280704,
+    "__children": []
+  },
+  {
+    "Driver Name": "Msfs",
+    "Name": "\\FileSystem\\Msfs",
+    "Offset": 223258913180592,
+    "Service Key": "Msfs",
+    "Size": 69632,
+    "Start": 272680298348544,
+    "__children": []
+  },
+  {
+    "Driver Name": "NdisCap",
+    "Name": "\\Driver\\NdisCap",
+    "Offset": 223258913194960,
+    "Service Key": "NdisCap",
+    "Size": 81920,
+    "Start": 272680302149632,
+    "__children": []
+  },
+  {
+    "Driver Name": "CimFS",
+    "Name": "\\FileSystem\\CimFS",
+    "Offset": 223258913197584,
+    "Service Key": "CimFS",
+    "Size": 122880,
+    "Start": 272680298479616,
+    "__children": []
+  },
+  {
+    "Driver Name": "tdx",
+    "Name": "\\Driver\\tdx",
+    "Offset": 223258913241328,
+    "Service Key": "tdx",
+    "Size": 139264,
+    "Start": 272680298610688,
+    "__children": []
+  },
+  {
+    "Driver Name": "ws2ifsl",
+    "Name": "\\Driver\\ws2ifsl",
+    "Offset": 223258913279344,
+    "Service Key": "ws2ifsl",
+    "Size": 57344,
+    "Start": 272680298938368,
+    "__children": []
+  },
+  {
+    "Driver Name": "NetBT",
+    "Name": "\\Driver\\NetBT",
+    "Offset": 223258913286384,
+    "Service Key": "NetBT",
+    "Size": 376832,
+    "Start": 272680299003904,
+    "__children": []
+  },
+  {
+    "Driver Name": "afunix",
+    "Name": "\\Driver\\afunix",
+    "Offset": 223258913299712,
+    "Service Key": "afunix",
+    "Size": 77824,
+    "Start": 272680299397120,
+    "__children": []
+  },
+  {
+    "Driver Name": "AFD",
+    "Name": "\\Driver\\AFD",
+    "Offset": 223258913385088,
+    "Service Key": "AFD",
+    "Size": 679936,
+    "Start": 272680299528192,
+    "__children": []
+  },
+  {
+    "Driver Name": "vwififlt",
+    "Name": "\\Driver\\vwififlt",
+    "Offset": 223258913393168,
+    "Service Key": "vwififlt",
+    "Size": 106496,
+    "Start": 272680300249088,
+    "__children": []
+  },
+  {
+    "Driver Name": "CSC",
+    "Name": "\\Driver\\CSC",
+    "Offset": 223258913398272,
+    "Service Key": "CSC",
+    "Size": 618496,
+    "Start": 272680302936064,
+    "__children": []
+  },
+  {
+    "Driver Name": "VfpExt",
+    "Name": "\\Driver\\VfpExt",
+    "Offset": 223258913402096,
+    "Service Key": "VfpExt",
+    "Size": 1552384,
+    "Start": 272680300380160,
+    "__children": []
+  },
+  {
+    "Driver Name": "Psched",
+    "Name": "\\Driver\\Psched",
+    "Offset": 223258913410544,
+    "Service Key": "Psched",
+    "Size": 176128,
+    "Start": 272680301953024,
+    "__children": []
+  },
+  {
+    "Driver Name": "rdbss",
+    "Name": "\\FileSystem\\rdbss",
+    "Offset": 223258913517120,
+    "Service Key": "rdbss",
+    "Size": 503808,
+    "Start": 272680302411776,
+    "__children": []
+  },
+  {
+    "Driver Name": "fastfat",
+    "Name": "\\FileSystem\\fastfat",
+    "Offset": 223258913570976,
+    "Service Key": "fastfat",
+    "Size": 442368,
+    "Start": 272680287272960,
+    "__children": []
+  },
+  {
+    "Driver Name": "ahcache",
+    "Name": "\\Driver\\ahcache",
+    "Offset": 223258913588560,
+    "Service Key": "ahcache",
+    "Size": 319488,
+    "Start": 272680287731712,
+    "__children": []
+  },
+  {
+    "Driver Name": "nsiproxy",
+    "Name": "\\Driver\\nsiproxy",
+    "Offset": 223258913631728,
+    "Service Key": "nsiproxy",
+    "Size": 73728,
+    "Start": 272680303591424,
+    "__children": []
+  },
+  {
+    "Driver Name": "GpuEnergyDrv",
+    "Name": "\\Driver\\GpuEnergyDrv",
+    "Offset": 223258913820112,
+    "Service Key": "GpuEnergyDrv",
+    "Size": 40960,
+    "Start": 272680303788032,
+    "__children": []
+  },
+  {
+    "Driver Name": "npsvctrig",
+    "Name": "\\Driver\\npsvctrig",
+    "Offset": 223258913824224,
+    "Service Key": "npsvctrig",
+    "Size": 57344,
+    "Start": 272680303722496,
+    "__children": []
+  },
+  {
+    "Driver Name": "bam",
+    "Name": "\\Driver\\bam",
+    "Offset": 223258913828400,
+    "Service Key": "bam",
+    "Size": 94208,
+    "Start": 272680303853568,
+    "__children": []
+  },
+  {
+    "Driver Name": "Dfsc",
+    "Name": "\\FileSystem\\Dfsc",
+    "Offset": 223258913832352,
+    "Service Key": "Dfsc",
+    "Size": 180224,
+    "Start": 272680287076352,
+    "__children": []
+  },
+  {
+    "Driver Name": "WscVReg",
+    "Name": "\\Driver\\WscVReg",
+    "Offset": 223258913846208,
+    "Service Key": "\\Driver\\WscVReg",
+    "Size": 0,
+    "Start": 272680150368256,
+    "__children": []
+  },
+  {
+    "Driver Name": "Win32k",
+    "Name": "\\Driver\\Win32k",
+    "Offset": 223258914048656,
+    "Service Key": "\\Driver\\Win32k",
+    "Size": 0,
+    "Start": 242685059268608,
+    "__children": []
+  },
+  {
+    "Driver Name": "udfs",
+    "Name": "\\FileSystem\\udfs",
+    "Offset": 223258914057792,
+    "Service Key": "udfs",
+    "Size": 376832,
+    "Start": 272680288321536,
+    "__children": []
+  },
+  {
+    "Driver Name": "hvservice",
+    "Name": "\\Driver\\hvservice",
+    "Offset": 223258925916256,
+    "Service Key": "hvservice",
+    "Size": 122880,
+    "Start": 272680308637696,
+    "__children": []
+  },
+  {
+    "Driver Name": "wcifs",
+    "Name": "\\FileSystem\\wcifs",
+    "Offset": 223258932863072,
+    "Service Key": "wcifs",
+    "Size": 221184,
+    "Start": 272680308965376,
+    "__children": []
+  },
+  {
+    "Driver Name": "mrxsmb20",
+    "Name": "\\FileSystem\\mrxsmb20",
+    "Offset": 223258932964864,
+    "Service Key": "mrxsmb20",
+    "Size": 286720,
+    "Start": 272680313487360,
+    "__children": []
+  },
+  {
+    "Driver Name": "bindflt",
+    "Name": "\\FileSystem\\bindflt",
+    "Offset": 223258933431808,
+    "Service Key": "bindflt",
+    "Size": 163840,
+    "Start": 272680309882880,
+    "__children": []
+  },
+  {
+    "Driver Name": "CldFlt",
+    "Name": "\\FileSystem\\CldFlt",
+    "Offset": 223258934141024,
+    "Service Key": "CldFlt",
+    "Size": 520192,
+    "Start": 272680309227520,
+    "__children": []
+  },
+  {
+    "Driver Name": "luafv",
+    "Name": "\\FileSystem\\luafv",
+    "Offset": 223258934414896,
+    "Service Key": "luafv",
+    "Size": 167936,
+    "Start": 272680308768768,
+    "__children": []
+  },
+  {
+    "Driver Name": "storqosflt",
+    "Name": "\\FileSystem\\storqosflt",
+    "Offset": 223258934730288,
+    "Service Key": "storqosflt",
+    "Size": 106496,
+    "Start": 272680309751808,
+    "__children": []
+  },
+  {
+    "Driver Name": "MsLldp",
+    "Name": "\\Driver\\MsLldp",
+    "Offset": 223258935156832,
+    "Service Key": "MsLldp",
+    "Size": 98304,
+    "Start": 272680310079488,
+    "__children": []
+  },
+  {
+    "Driver Name": "lltdio",
+    "Name": "\\Driver\\lltdio",
+    "Offset": 223258936360496,
+    "Service Key": "lltdio",
+    "Size": 98304,
+    "Start": 272680310210560,
+    "__children": []
+  },
+  {
+    "Driver Name": "MsQuic",
+    "Name": "\\Driver\\MsQuic",
+    "Offset": 223258937011760,
+    "Service Key": "MsQuic",
+    "Size": 352256,
+    "Start": 272680310472704,
+    "__children": []
+  },
+  {
+    "Driver Name": "mrxsmb",
+    "Name": "\\FileSystem\\mrxsmb",
+    "Offset": 223258937135200,
+    "Service Key": "mrxsmb",
+    "Size": 606208,
+    "Start": 272680312832000,
+    "__children": []
+  },
+  {
+    "Driver Name": "rspndr",
+    "Name": "\\Driver\\rspndr",
+    "Offset": 223258937253408,
+    "Service Key": "rspndr",
+    "Size": 110592,
+    "Start": 272680310341632,
+    "__children": []
+  },
+  {
+    "Driver Name": "PEAUTH",
+    "Name": "\\Driver\\PEAUTH",
+    "Offset": 223258937450064,
+    "Service Key": "PEAUTH",
+    "Size": 876544,
+    "Start": 272680333803520,
+    "__children": []
+  },
+  {
+    "Driver Name": "mpsdrv",
+    "Name": "\\Driver\\mpsdrv",
+    "Offset": 223258937802848,
+    "Service Key": "mpsdrv",
+    "Size": 106496,
+    "Start": 272680312700928,
+    "__children": []
+  },
+  {
+    "Driver Name": "HTTP",
+    "Name": "\\Driver\\HTTP",
+    "Offset": 223258938159200,
+    "Service Key": "HTTP",
+    "Size": 1605632,
+    "Start": 272680310865920,
+    "__children": []
+  },
+  {
+    "Driver Name": "bowser",
+    "Name": "\\FileSystem\\bowser",
+    "Offset": 223258938199616,
+    "Service Key": "bowser",
+    "Size": 151552,
+    "Start": 272680312504320,
+    "__children": []
+  },
+  {
+    "Driver Name": "srvnet",
+    "Name": "\\FileSystem\\srvnet",
+    "Offset": 223258939284192,
+    "Service Key": "srvnet",
+    "Size": 339968,
+    "Start": 272680313880576,
+    "__children": []
+  },
+  {
+    "Driver Name": "VMMemCtl",
+    "Name": "\\Driver\\VMMemCtl",
+    "Offset": 223258939366000,
+    "Service Key": "VMMemCtl",
+    "Size": 40960,
+    "Start": 272680313815040,
+    "__children": []
+  },
+  {
+    "Driver Name": "MMCSS",
+    "Name": "\\Driver\\MMCSS",
+    "Offset": 223258939903536,
+    "Service Key": "MMCSS",
+    "Size": 81920,
+    "Start": 272680314273792,
+    "__children": []
+  },
+  {
+    "Driver Name": "srv2",
+    "Name": "\\FileSystem\\srv2",
+    "Offset": 223258940214832,
+    "Service Key": "srv2",
+    "Size": 815104,
+    "Start": 272680332754944,
+    "__children": []
+  },
+  {
+    "Driver Name": "Ndu",
+    "Name": "\\Driver\\Ndu",
+    "Offset": 223258940235312,
+    "Service Key": "Ndu",
+    "Size": 159744,
+    "Start": 272680333606912,
+    "__children": []
+  },
+  {
+    "Driver Name": "vmhgfs",
+    "Name": "\\FileSystem\\vmhgfs",
+    "Offset": 223258941304928,
+    "Service Key": "vmhgfs",
+    "Size": 180224,
+    "Start": 272680316043264,
+    "__children": []
+  },
+  {
+    "Driver Name": "condrv",
+    "Name": "\\Driver\\condrv",
+    "Offset": 223258942496288,
+    "Service Key": "condrv",
+    "Size": 73728,
+    "Start": 272680316239872,
+    "__children": []
+  },
+  {
+    "Driver Name": "monitor",
+    "Name": "\\Driver\\monitor",
+    "Offset": 223258943083264,
+    "Service Key": "monitor",
+    "Size": 110592,
+    "Start": 272680316633088,
+    "__children": []
+  },
+  {
+    "Driver Name": "RamCaptureDriver",
+    "Name": "\\Driver\\RamCaptureDriver",
+    "Offset": 223258962107984,
+    "Service Key": "RamCaptureDriver",
+    "Size": 28672,
+    "Start": 272680316764160,
+    "__children": []
+  }
+]

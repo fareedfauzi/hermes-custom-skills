@@ -1,0 +1,2086 @@
+{
+  "schema": "windows-dfir-phase5e-hunts.v1",
+  "version": "1.0",
+  "priority_order": [
+    "initial_triage",
+    "suspicious_process_execution"
+  ],
+  "hunts": [
+    {
+      "hunt_id": "initial-triage",
+      "title": "Initial incident triage",
+      "category": "initial_triage",
+      "priority": 1,
+      "hypothesis_scope": "Initial triage leads requiring corroboration",
+      "artifact_families": [
+        "security_evtx",
+        "system_evtx",
+        "process_lineage",
+        "prefetch"
+      ],
+      "comprehensive_profiles": [
+        "evtx-comprehensive",
+        "prefetch-comprehensive"
+      ],
+      "questions": [
+        "What unusual execution, logon or service activity is recorded in the window?"
+      ],
+      "steps": [
+        {
+          "step": "select_evidence",
+          "artifact": "security_evtx",
+          "question": "Reduce to the scope window and host"
+        },
+        {
+          "step": "bounded_query",
+          "artifact": "system_evtx",
+          "question": "Identify service and process events in scope"
+        },
+        {
+          "step": "pivot",
+          "artifact": "prefetch",
+          "question": "Select execution pivots for confirmation"
+        }
+      ],
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled",
+        "contradiction_unresolved"
+      ],
+      "max_steps": 5,
+      "max_results": 100,
+      "bounded": true,
+      "required_evidence": [
+        "security_evtx",
+        "system_evtx",
+        "process_lineage",
+        "prefetch"
+      ],
+      "optional_evidence": [],
+      "applicable_tools": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "apt-hunter",
+        "zircolite",
+        "takajo",
+        "pecmd",
+        "mftecmd",
+        "recmd",
+        "volatility3",
+        "memprocfs"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "expected_findings": [
+        "Evidence-backed lead",
+        "Explicit gap when missing"
+      ],
+      "evidence_independence_criteria": "Same evidence root across tools is not independent corroboration.",
+      "confidence_requirements": "Lead-only; no automatic confirmed findings.",
+      "false_positive_considerations": [
+        "Legitimate administrative/user activity",
+        "Incomplete evidence",
+        "Tool false positives"
+      ],
+      "missing_evidence_handling": "Record non-negative-proof evidence gap; continue unrelated hunts.",
+      "execution_budget": {
+        "max_steps": 5,
+        "max_results": 100,
+        "bounded": true
+      },
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    },
+    {
+      "hunt_id": "suspicious-process-execution",
+      "title": "Suspicious process execution",
+      "category": "suspicious_process_execution",
+      "priority": 2,
+      "hypothesis_scope": "Possible execution recorded by Artifacts",
+      "artifact_families": [
+        "prefetch",
+        "security_evtx",
+        "process_lineage",
+        "browser_profile"
+      ],
+      "comprehensive_profiles": [
+        "prefetch-comprehensive",
+        "evtx-comprehensive"
+      ],
+      "questions": [
+        "Which process starts are recorded and what independently corroborates them?"
+      ],
+      "steps": [
+        {
+          "step": "bounded_query",
+          "artifact": "prefetch",
+          "question": "Enumerate in-scope execution candidates"
+        },
+        {
+          "step": "bounded_query",
+          "artifact": "security_evtx",
+          "question": "Check process creation records"
+        },
+        {
+          "step": "pivot",
+          "artifact": "process_lineage",
+          "question": "Link parent and command context"
+        }
+      ],
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled"
+      ],
+      "max_steps": 5,
+      "max_results": 100,
+      "bounded": true,
+      "required_evidence": [
+        "prefetch",
+        "security_evtx",
+        "process_lineage",
+        "browser_profile"
+      ],
+      "optional_evidence": [],
+      "applicable_tools": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "apt-hunter",
+        "zircolite",
+        "takajo",
+        "pecmd",
+        "mftecmd",
+        "recmd",
+        "volatility3",
+        "memprocfs"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "expected_findings": [
+        "Evidence-backed lead",
+        "Explicit gap when missing"
+      ],
+      "evidence_independence_criteria": "Same evidence root across tools is not independent corroboration.",
+      "confidence_requirements": "Lead-only; no automatic confirmed findings.",
+      "false_positive_considerations": [
+        "Legitimate administrative/user activity",
+        "Incomplete evidence",
+        "Tool false positives"
+      ],
+      "missing_evidence_handling": "Record non-negative-proof evidence gap; continue unrelated hunts.",
+      "execution_budget": {
+        "max_steps": 5,
+        "max_results": 100,
+        "bounded": true
+      },
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    },
+    {
+      "hunt_id": "persistence",
+      "title": "Persistence configuration and task activity",
+      "category": "persistence",
+      "priority": 3,
+      "hypothesis_scope": "Persistence-capable configuration or task execution",
+      "artifact_families": [
+        "registry_hive",
+        "system_evtx",
+        "task_scheduler",
+        "wxt"
+      ],
+      "comprehensive_profiles": [
+        "registry-comprehensive",
+        "evtx-comprehensive"
+      ],
+      "questions": [
+        "Which persistence-capable configurations exist and which have corroborated activity?"
+      ],
+      "steps": [
+        {
+          "step": "bounded_query",
+          "artifact": "registry_hive",
+          "question": "Inspect run keys and services"
+        },
+        {
+          "step": "bounded_query",
+          "artifact": "task_scheduler",
+          "question": "Inspect task registration and execution"
+        },
+        {
+          "step": "pivot",
+          "artifact": "system_evtx",
+          "question": "Corroborate service or task events"
+        }
+      ],
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled"
+      ],
+      "max_steps": 6,
+      "max_results": 150,
+      "bounded": true,
+      "required_evidence": [
+        "registry_hive",
+        "system_evtx",
+        "task_scheduler",
+        "wxt"
+      ],
+      "optional_evidence": [],
+      "applicable_tools": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "apt-hunter",
+        "zircolite",
+        "takajo",
+        "pecmd",
+        "mftecmd",
+        "recmd",
+        "volatility3",
+        "memprocfs"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "expected_findings": [
+        "Evidence-backed lead",
+        "Explicit gap when missing"
+      ],
+      "evidence_independence_criteria": "Same evidence root across tools is not independent corroboration.",
+      "confidence_requirements": "Lead-only; no automatic confirmed findings.",
+      "false_positive_considerations": [
+        "Legitimate administrative/user activity",
+        "Incomplete evidence",
+        "Tool false positives"
+      ],
+      "missing_evidence_handling": "Record non-negative-proof evidence gap; continue unrelated hunts.",
+      "execution_budget": {
+        "max_steps": 6,
+        "max_results": 150,
+        "bounded": true
+      },
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    },
+    {
+      "hunt_id": "privilege-escalation",
+      "title": "Privilege escalation",
+      "category": "privilege_escalation",
+      "priority": 4,
+      "hypothesis_scope": "Possible privilege context change",
+      "artifact_families": [
+        "security_evtx",
+        "system_evtx",
+        "registry_hive"
+      ],
+      "comprehensive_profiles": [
+        "evtx-comprehensive",
+        "registry-comprehensive"
+      ],
+      "questions": [
+        "Which privilege-sensitive operations are recorded and from what context?"
+      ],
+      "steps": [
+        {
+          "step": "bounded_query",
+          "artifact": "security_evtx",
+          "question": "Identify token and service changes"
+        },
+        {
+          "step": "pivot",
+          "artifact": "process_lineage",
+          "question": "Correlate parent process and session"
+        }
+      ],
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled"
+      ],
+      "max_steps": 5,
+      "max_results": 100,
+      "bounded": true,
+      "required_evidence": [
+        "security_evtx",
+        "system_evtx",
+        "registry_hive"
+      ],
+      "optional_evidence": [],
+      "applicable_tools": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "apt-hunter",
+        "zircolite",
+        "takajo",
+        "pecmd",
+        "mftecmd",
+        "recmd",
+        "volatility3",
+        "memprocfs"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "expected_findings": [
+        "Evidence-backed lead",
+        "Explicit gap when missing"
+      ],
+      "evidence_independence_criteria": "Same evidence root across tools is not independent corroboration.",
+      "confidence_requirements": "Lead-only; no automatic confirmed findings.",
+      "false_positive_considerations": [
+        "Legitimate administrative/user activity",
+        "Incomplete evidence",
+        "Tool false positives"
+      ],
+      "missing_evidence_handling": "Record non-negative-proof evidence gap; continue unrelated hunts.",
+      "execution_budget": {
+        "max_steps": 5,
+        "max_results": 100,
+        "bounded": true
+      },
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    },
+    {
+      "hunt_id": "credential-access",
+      "title": "Credential access",
+      "category": "credential_access",
+      "priority": 5,
+      "hypothesis_scope": "Possible credential access or authentication abuse",
+      "artifact_families": [
+        "security_evtx",
+        "memory_dump",
+        "pcap"
+      ],
+      "comprehensive_profiles": [
+        "evtx-comprehensive",
+        "memory-comprehensive"
+      ],
+      "questions": [
+        "Which authentication or credential-related events require corroboration?"
+      ],
+      "steps": [
+        {
+          "step": "bounded_query",
+          "artifact": "security_evtx",
+          "question": "Identify authentication anomalies"
+        },
+        {
+          "step": "pivot",
+          "artifact": "memory_dump",
+          "question": "Select memory pivots for confirmable properties"
+        }
+      ],
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled"
+      ],
+      "max_steps": 5,
+      "max_results": 100,
+      "bounded": true,
+      "required_evidence": [
+        "security_evtx",
+        "memory_dump",
+        "pcap"
+      ],
+      "optional_evidence": [],
+      "applicable_tools": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "apt-hunter",
+        "zircolite",
+        "takajo",
+        "pecmd",
+        "mftecmd",
+        "recmd",
+        "volatility3",
+        "memprocfs"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "expected_findings": [
+        "Evidence-backed lead",
+        "Explicit gap when missing"
+      ],
+      "evidence_independence_criteria": "Same evidence root across tools is not independent corroboration.",
+      "confidence_requirements": "Lead-only; no automatic confirmed findings.",
+      "false_positive_considerations": [
+        "Legitimate administrative/user activity",
+        "Incomplete evidence",
+        "Tool false positives"
+      ],
+      "missing_evidence_handling": "Record non-negative-proof evidence gap; continue unrelated hunts.",
+      "execution_budget": {
+        "max_steps": 5,
+        "max_results": 100,
+        "bounded": true
+      },
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    },
+    {
+      "hunt_id": "lateral-movement",
+      "title": "Lateral movement",
+      "category": "lateral_movement",
+      "priority": 6,
+      "hypothesis_scope": "Possible remote service execution or movement",
+      "artifact_families": [
+        "security_evtx",
+        "system_evtx",
+        "pcap",
+        "process_lineage"
+      ],
+      "comprehensive_profiles": [
+        "evtx-comprehensive",
+        "pcap-comprehensive"
+      ],
+      "questions": [
+        "Do source and destination records corroborate remote service execution?"
+      ],
+      "steps": [
+        {
+          "step": "bounded_query",
+          "artifact": "security_evtx",
+          "question": "Find remote logon and service activity"
+        },
+        {
+          "step": "pivot",
+          "artifact": "pcap",
+          "question": "Check network connection metadata"
+        },
+        {
+          "step": "bounded_query",
+          "artifact": "system_evtx",
+          "question": "Corroborate service creation on destination"
+        }
+      ],
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled",
+        "source_evidence_unavailable"
+      ],
+      "max_steps": 6,
+      "max_results": 150,
+      "bounded": true,
+      "required_evidence": [
+        "security_evtx",
+        "system_evtx",
+        "pcap",
+        "process_lineage"
+      ],
+      "optional_evidence": [],
+      "applicable_tools": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "apt-hunter",
+        "zircolite",
+        "takajo",
+        "pecmd",
+        "mftecmd",
+        "recmd",
+        "volatility3",
+        "memprocfs"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "expected_findings": [
+        "Evidence-backed lead",
+        "Explicit gap when missing"
+      ],
+      "evidence_independence_criteria": "Same evidence root across tools is not independent corroboration.",
+      "confidence_requirements": "Lead-only; no automatic confirmed findings.",
+      "false_positive_considerations": [
+        "Legitimate administrative/user activity",
+        "Incomplete evidence",
+        "Tool false positives"
+      ],
+      "missing_evidence_handling": "Record non-negative-proof evidence gap; continue unrelated hunts.",
+      "execution_budget": {
+        "max_steps": 6,
+        "max_results": 150,
+        "bounded": true
+      },
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    },
+    {
+      "hunt_id": "command-and-control",
+      "title": "Command and control",
+      "category": "command_and_control",
+      "priority": 7,
+      "hypothesis_scope": "Possible command-and-control connection",
+      "artifact_families": [
+        "pcap",
+        "security_evtx",
+        "dns_logs",
+        "memory_dump"
+      ],
+      "comprehensive_profiles": [
+        "pcap-comprehensive",
+        "evtx-comprehensive"
+      ],
+      "questions": [
+        "Which network connections are recorded and what payload/content evidence is missing?"
+      ],
+      "steps": [
+        {
+          "step": "bounded_query",
+          "artifact": "pcap",
+          "question": "Identify connection metadata in scope"
+        },
+        {
+          "step": "pivot",
+          "artifact": "memory_dump",
+          "question": "Check process-network linkage"
+        },
+        {
+          "step": "bounded_query",
+          "artifact": "dns_logs",
+          "question": "Check name resolution context"
+        }
+      ],
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled"
+      ],
+      "max_steps": 6,
+      "max_results": 150,
+      "bounded": true,
+      "required_evidence": [
+        "pcap",
+        "security_evtx",
+        "dns_logs",
+        "memory_dump"
+      ],
+      "optional_evidence": [],
+      "applicable_tools": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "apt-hunter",
+        "zircolite",
+        "takajo",
+        "pecmd",
+        "mftecmd",
+        "recmd",
+        "volatility3",
+        "memprocfs"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "expected_findings": [
+        "Evidence-backed lead",
+        "Explicit gap when missing"
+      ],
+      "evidence_independence_criteria": "Same evidence root across tools is not independent corroboration.",
+      "confidence_requirements": "Lead-only; no automatic confirmed findings.",
+      "false_positive_considerations": [
+        "Legitimate administrative/user activity",
+        "Incomplete evidence",
+        "Tool false positives"
+      ],
+      "missing_evidence_handling": "Record non-negative-proof evidence gap; continue unrelated hunts.",
+      "execution_budget": {
+        "max_steps": 6,
+        "max_results": 150,
+        "bounded": true
+      },
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    },
+    {
+      "hunt_id": "exfiltration",
+      "title": "Exfiltration",
+      "category": "exfiltration",
+      "priority": 8,
+      "hypothesis_scope": "Possible archive or data transfer",
+      "artifact_families": [
+        "pcap",
+        "browser_profile",
+        "srum",
+        "archive"
+      ],
+      "comprehensive_profiles": [
+        "pcap-comprehensive",
+        "browser-comprehensive",
+        "srum-comprehensive"
+      ],
+      "questions": [
+        "What transfer metadata exists and what content or authorization evidence is absent?"
+      ],
+      "steps": [
+        {
+          "step": "bounded_query",
+          "artifact": "pcap",
+          "question": "Identify outbound transfer volume metadata"
+        },
+        {
+          "step": "pivot",
+          "artifact": "browser_profile",
+          "question": "Check upload/download context"
+        },
+        {
+          "step": "pivot",
+          "artifact": "srum",
+          "question": "Check network usage context"
+        }
+      ],
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled"
+      ],
+      "max_steps": 6,
+      "max_results": 150,
+      "bounded": true,
+      "required_evidence": [
+        "pcap",
+        "browser_profile",
+        "srum",
+        "archive"
+      ],
+      "optional_evidence": [],
+      "applicable_tools": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "apt-hunter",
+        "zircolite",
+        "takajo",
+        "pecmd",
+        "mftecmd",
+        "recmd",
+        "volatility3",
+        "memprocfs"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "expected_findings": [
+        "Evidence-backed lead",
+        "Explicit gap when missing"
+      ],
+      "evidence_independence_criteria": "Same evidence root across tools is not independent corroboration.",
+      "confidence_requirements": "Lead-only; no automatic confirmed findings.",
+      "false_positive_considerations": [
+        "Legitimate administrative/user activity",
+        "Incomplete evidence",
+        "Tool false positives"
+      ],
+      "missing_evidence_handling": "Record non-negative-proof evidence gap; continue unrelated hunts.",
+      "execution_budget": {
+        "max_steps": 6,
+        "max_results": 150,
+        "bounded": true
+      },
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    },
+    {
+      "hunt_id": "defense-evasion",
+      "title": "Defense evasion",
+      "category": "defense_evasion",
+      "priority": 9,
+      "hypothesis_scope": "Possible defense-control or log coverage change",
+      "artifact_families": [
+        "security_evtx",
+        "system_evtx",
+        "registry_hive"
+      ],
+      "comprehensive_profiles": [
+        "evtx-comprehensive",
+        "registry-comprehensive"
+      ],
+      "questions": [
+        "Which logging, service or execution-proxy changes are recorded?"
+      ],
+      "steps": [
+        {
+          "step": "bounded_query",
+          "artifact": "security_evtx",
+          "question": "Check audit policy and service changes"
+        },
+        {
+          "step": "pivot",
+          "artifact": "registry_hive",
+          "question": "Check configuration changes"
+        }
+      ],
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled"
+      ],
+      "max_steps": 5,
+      "max_results": 100,
+      "bounded": true,
+      "required_evidence": [
+        "security_evtx",
+        "system_evtx",
+        "registry_hive"
+      ],
+      "optional_evidence": [],
+      "applicable_tools": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "apt-hunter",
+        "zircolite",
+        "takajo",
+        "pecmd",
+        "mftecmd",
+        "recmd",
+        "volatility3",
+        "memprocfs"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "expected_findings": [
+        "Evidence-backed lead",
+        "Explicit gap when missing"
+      ],
+      "evidence_independence_criteria": "Same evidence root across tools is not independent corroboration.",
+      "confidence_requirements": "Lead-only; no automatic confirmed findings.",
+      "false_positive_considerations": [
+        "Legitimate administrative/user activity",
+        "Incomplete evidence",
+        "Tool false positives"
+      ],
+      "missing_evidence_handling": "Record non-negative-proof evidence gap; continue unrelated hunts.",
+      "execution_budget": {
+        "max_steps": 5,
+        "max_results": 100,
+        "bounded": true
+      },
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    },
+    {
+      "hunt_id": "collection",
+      "title": "Collection",
+      "category": "collection",
+      "priority": 10,
+      "hypothesis_scope": "Possible staging or collection",
+      "artifact_families": [
+        "mft",
+        "archive",
+        "browser_profile",
+        "security_evtx"
+      ],
+      "comprehensive_profiles": [
+        "mft-comprehensive",
+        "archive-comprehensive"
+      ],
+      "questions": [
+        "Which staging or archive activity is recorded and by which context?"
+      ],
+      "steps": [
+        {
+          "step": "bounded_query",
+          "artifact": "mft",
+          "question": "Identify recent archive or staging files"
+        },
+        {
+          "step": "pivot",
+          "artifact": "archive",
+          "question": "Check archive contents and provenance"
+        }
+      ],
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled"
+      ],
+      "max_steps": 5,
+      "max_results": 100,
+      "bounded": true,
+      "required_evidence": [
+        "mft",
+        "archive",
+        "browser_profile",
+        "security_evtx"
+      ],
+      "optional_evidence": [],
+      "applicable_tools": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "apt-hunter",
+        "zircolite",
+        "takajo",
+        "pecmd",
+        "mftecmd",
+        "recmd",
+        "volatility3",
+        "memprocfs"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "expected_findings": [
+        "Evidence-backed lead",
+        "Explicit gap when missing"
+      ],
+      "evidence_independence_criteria": "Same evidence root across tools is not independent corroboration.",
+      "confidence_requirements": "Lead-only; no automatic confirmed findings.",
+      "false_positive_considerations": [
+        "Legitimate administrative/user activity",
+        "Incomplete evidence",
+        "Tool false positives"
+      ],
+      "missing_evidence_handling": "Record non-negative-proof evidence gap; continue unrelated hunts.",
+      "execution_budget": {
+        "max_steps": 5,
+        "max_results": 100,
+        "bounded": true
+      },
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    },
+    {
+      "hunt_id": "suspicious-powershell",
+      "title": "Suspicious PowerShell activity",
+      "category": "suspicious_powershell",
+      "priority": 11,
+      "hypothesis_scope": "Evidence-backed leads for suspicious powershell activity; lead-only until corroborated",
+      "artifact_families": [
+        "security_evtx",
+        "powershell_operational",
+        "process_lineage"
+      ],
+      "comprehensive_profiles": [
+        "evtx-comprehensive"
+      ],
+      "required_evidence": [
+        "security_evtx",
+        "powershell_operational",
+        "process_lineage"
+      ],
+      "optional_evidence": [
+        "memory_dump",
+        "pcap",
+        "registry_hive",
+        "prefetch"
+      ],
+      "applicable_tools": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "apt-hunter",
+        "zircolite",
+        "takajo",
+        "pecmd",
+        "mftecmd"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "questions": [
+        "Which PowerShell executions show encoded, download, bypass or credential-access indicators?",
+        "Does another artifact corroborate execution?"
+      ],
+      "steps": [
+        {
+          "step": "select_evidence",
+          "artifact": "security_evtx",
+          "question": "Bound scope to case/host/time window"
+        },
+        {
+          "step": "bounded_query",
+          "artifact": "powershell_operational",
+          "question": "Which PowerShell executions show encoded, download, bypass or credential-access indicators?"
+        },
+        {
+          "step": "pivot",
+          "artifact": "process_lineage",
+          "question": "Does another artifact corroborate execution?"
+        }
+      ],
+      "expected_findings": [
+        "Corroborated observation linked to composite record refs",
+        "Explicit evidence gap when artifact families unavailable"
+      ],
+      "evidence_independence_criteria": "Multiple tools parsing the same evidence root are not independent; require independent evidence roots/artifact families for increased confidence.",
+      "confidence_requirements": "Lead-only; low with single source, medium with correlated evidence, high only with >=2 independent roots; no auto-confirmation.",
+      "false_positive_considerations": [
+        "Legitimate administration",
+        "Shared infrastructure/NAT/DHCP",
+        "Incomplete telemetry",
+        "Tool rule false positives"
+      ],
+      "missing_evidence_handling": "Record explicit non-negative-proof evidence gap and continue other hunts.",
+      "execution_budget": {
+        "max_steps": 6,
+        "max_results": 150,
+        "bounded": true
+      },
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled",
+        "contradiction_unresolved"
+      ],
+      "max_steps": 6,
+      "max_results": 150,
+      "bounded": true,
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    },
+    {
+      "hunt_id": "suspicious-authentication",
+      "title": "Suspicious authentication",
+      "category": "suspicious_authentication",
+      "priority": 12,
+      "hypothesis_scope": "Evidence-backed leads for suspicious authentication; lead-only until corroborated",
+      "artifact_families": [
+        "security_evtx",
+        "rdp_artifacts"
+      ],
+      "comprehensive_profiles": [
+        "evtx-comprehensive"
+      ],
+      "required_evidence": [
+        "security_evtx",
+        "rdp_artifacts"
+      ],
+      "optional_evidence": [
+        "memory_dump",
+        "pcap",
+        "registry_hive",
+        "prefetch"
+      ],
+      "applicable_tools": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "apt-hunter",
+        "zircolite"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "questions": [
+        "Which authentication failures/successes, logon types or accounts are anomalous?",
+        "Is there independent source or destination telemetry?"
+      ],
+      "steps": [
+        {
+          "step": "select_evidence",
+          "artifact": "security_evtx",
+          "question": "Bound scope to case/host/time window"
+        },
+        {
+          "step": "bounded_query",
+          "artifact": "rdp_artifacts",
+          "question": "Which authentication failures/successes, logon types or accounts are anomalous?"
+        },
+        {
+          "step": "pivot",
+          "artifact": "rdp_artifacts",
+          "question": "Is there independent source or destination telemetry?"
+        }
+      ],
+      "expected_findings": [
+        "Corroborated observation linked to composite record refs",
+        "Explicit evidence gap when artifact families unavailable"
+      ],
+      "evidence_independence_criteria": "Multiple tools parsing the same evidence root are not independent; require independent evidence roots/artifact families for increased confidence.",
+      "confidence_requirements": "Lead-only; low with single source, medium with correlated evidence, high only with >=2 independent roots; no auto-confirmation.",
+      "false_positive_considerations": [
+        "Legitimate administration",
+        "Shared infrastructure/NAT/DHCP",
+        "Incomplete telemetry",
+        "Tool rule false positives"
+      ],
+      "missing_evidence_handling": "Record explicit non-negative-proof evidence gap and continue other hunts.",
+      "execution_budget": {
+        "max_steps": 6,
+        "max_results": 150,
+        "bounded": true
+      },
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled",
+        "contradiction_unresolved"
+      ],
+      "max_steps": 6,
+      "max_results": 150,
+      "bounded": true,
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    },
+    {
+      "hunt_id": "remote-admin-abuse",
+      "title": "Remote administration abuse",
+      "category": "remote_administration_abuse",
+      "priority": 13,
+      "hypothesis_scope": "Evidence-backed leads for remote administration abuse; lead-only until corroborated",
+      "artifact_families": [
+        "security_evtx",
+        "system_evtx",
+        "rdp_artifacts"
+      ],
+      "comprehensive_profiles": [
+        "evtx-comprehensive",
+        "registry-comprehensive"
+      ],
+      "required_evidence": [
+        "security_evtx",
+        "system_evtx",
+        "rdp_artifacts"
+      ],
+      "optional_evidence": [
+        "memory_dump",
+        "pcap",
+        "registry_hive",
+        "prefetch"
+      ],
+      "applicable_tools": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "apt-hunter",
+        "zircolite"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "questions": [
+        "Which WinRM, WMI, RDP, SMB or remote service records indicate abuse?",
+        "Can source and destination records be independently linked?"
+      ],
+      "steps": [
+        {
+          "step": "select_evidence",
+          "artifact": "security_evtx",
+          "question": "Bound scope to case/host/time window"
+        },
+        {
+          "step": "bounded_query",
+          "artifact": "system_evtx",
+          "question": "Which WinRM, WMI, RDP, SMB or remote service records indicate abuse?"
+        },
+        {
+          "step": "pivot",
+          "artifact": "rdp_artifacts",
+          "question": "Can source and destination records be independently linked?"
+        }
+      ],
+      "expected_findings": [
+        "Corroborated observation linked to composite record refs",
+        "Explicit evidence gap when artifact families unavailable"
+      ],
+      "evidence_independence_criteria": "Multiple tools parsing the same evidence root are not independent; require independent evidence roots/artifact families for increased confidence.",
+      "confidence_requirements": "Lead-only; low with single source, medium with correlated evidence, high only with >=2 independent roots; no auto-confirmation.",
+      "false_positive_considerations": [
+        "Legitimate administration",
+        "Shared infrastructure/NAT/DHCP",
+        "Incomplete telemetry",
+        "Tool rule false positives"
+      ],
+      "missing_evidence_handling": "Record explicit non-negative-proof evidence gap and continue other hunts.",
+      "execution_budget": {
+        "max_steps": 6,
+        "max_results": 150,
+        "bounded": true
+      },
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled",
+        "contradiction_unresolved"
+      ],
+      "max_steps": 6,
+      "max_results": 150,
+      "bounded": true,
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    },
+    {
+      "hunt_id": "suspicious-service-creation",
+      "title": "Suspicious service creation",
+      "category": "suspicious_service_creation",
+      "priority": 14,
+      "hypothesis_scope": "Evidence-backed leads for suspicious service creation; lead-only until corroborated",
+      "artifact_families": [
+        "system_evtx",
+        "registry_hive"
+      ],
+      "comprehensive_profiles": [
+        "evtx-comprehensive",
+        "registry-comprehensive"
+      ],
+      "required_evidence": [
+        "system_evtx",
+        "registry_hive"
+      ],
+      "optional_evidence": [
+        "memory_dump",
+        "pcap",
+        "registry_hive",
+        "prefetch"
+      ],
+      "applicable_tools": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "recmd",
+        "regripper",
+        "pecmd",
+        "mftecmd"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "questions": [
+        "Which service installations/configuration changes occurred and what executed them?",
+        "Is the service binary independently observed?"
+      ],
+      "steps": [
+        {
+          "step": "select_evidence",
+          "artifact": "system_evtx",
+          "question": "Bound scope to case/host/time window"
+        },
+        {
+          "step": "bounded_query",
+          "artifact": "registry_hive",
+          "question": "Which service installations/configuration changes occurred and what executed them?"
+        },
+        {
+          "step": "pivot",
+          "artifact": "registry_hive",
+          "question": "Is the service binary independently observed?"
+        }
+      ],
+      "expected_findings": [
+        "Corroborated observation linked to composite record refs",
+        "Explicit evidence gap when artifact families unavailable"
+      ],
+      "evidence_independence_criteria": "Multiple tools parsing the same evidence root are not independent; require independent evidence roots/artifact families for increased confidence.",
+      "confidence_requirements": "Lead-only; low with single source, medium with correlated evidence, high only with >=2 independent roots; no auto-confirmation.",
+      "false_positive_considerations": [
+        "Legitimate administration",
+        "Shared infrastructure/NAT/DHCP",
+        "Incomplete telemetry",
+        "Tool rule false positives"
+      ],
+      "missing_evidence_handling": "Record explicit non-negative-proof evidence gap and continue other hunts.",
+      "execution_budget": {
+        "max_steps": 6,
+        "max_results": 150,
+        "bounded": true
+      },
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled",
+        "contradiction_unresolved"
+      ],
+      "max_steps": 6,
+      "max_results": 150,
+      "bounded": true,
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    },
+    {
+      "hunt_id": "scheduled-task-abuse",
+      "title": "Scheduled task abuse",
+      "category": "scheduled_task_abuse",
+      "priority": 15,
+      "hypothesis_scope": "Evidence-backed leads for scheduled task abuse; lead-only until corroborated",
+      "artifact_families": [
+        "security_evtx",
+        "task_scheduler",
+        "registry_hive"
+      ],
+      "comprehensive_profiles": [
+        "evtx-comprehensive",
+        "registry-comprehensive",
+        "wxt-comprehensive"
+      ],
+      "required_evidence": [
+        "security_evtx",
+        "task_scheduler",
+        "registry_hive"
+      ],
+      "optional_evidence": [
+        "memory_dump",
+        "pcap",
+        "registry_hive",
+        "prefetch"
+      ],
+      "applicable_tools": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "recmd",
+        "wxtcmd",
+        "pecmd"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "questions": [
+        "Which scheduled tasks were created/updated and did they execute?",
+        "What command/action and account are associated?"
+      ],
+      "steps": [
+        {
+          "step": "select_evidence",
+          "artifact": "security_evtx",
+          "question": "Bound scope to case/host/time window"
+        },
+        {
+          "step": "bounded_query",
+          "artifact": "task_scheduler",
+          "question": "Which scheduled tasks were created/updated and did they execute?"
+        },
+        {
+          "step": "pivot",
+          "artifact": "registry_hive",
+          "question": "What command/action and account are associated?"
+        }
+      ],
+      "expected_findings": [
+        "Corroborated observation linked to composite record refs",
+        "Explicit evidence gap when artifact families unavailable"
+      ],
+      "evidence_independence_criteria": "Multiple tools parsing the same evidence root are not independent; require independent evidence roots/artifact families for increased confidence.",
+      "confidence_requirements": "Lead-only; low with single source, medium with correlated evidence, high only with >=2 independent roots; no auto-confirmation.",
+      "false_positive_considerations": [
+        "Legitimate administration",
+        "Shared infrastructure/NAT/DHCP",
+        "Incomplete telemetry",
+        "Tool rule false positives"
+      ],
+      "missing_evidence_handling": "Record explicit non-negative-proof evidence gap and continue other hunts.",
+      "execution_budget": {
+        "max_steps": 6,
+        "max_results": 150,
+        "bounded": true
+      },
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled",
+        "contradiction_unresolved"
+      ],
+      "max_steps": 6,
+      "max_results": 150,
+      "bounded": true,
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    },
+    {
+      "hunt_id": "suspicious-network-connections",
+      "title": "Suspicious network connections",
+      "category": "suspicious_network_connections",
+      "priority": 16,
+      "hypothesis_scope": "Evidence-backed leads for suspicious network connections; lead-only until corroborated",
+      "artifact_families": [
+        "security_evtx",
+        "pcap",
+        "srum"
+      ],
+      "comprehensive_profiles": [
+        "evtx-comprehensive",
+        "pcap-comprehensive",
+        "srum-comprehensive"
+      ],
+      "required_evidence": [
+        "security_evtx",
+        "pcap",
+        "srum"
+      ],
+      "optional_evidence": [
+        "memory_dump",
+        "pcap",
+        "registry_hive",
+        "prefetch"
+      ],
+      "applicable_tools": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "srumecmd",
+        "volatility3",
+        "memprocfs"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "questions": [
+        "Which process/endpoint pairs are anomalous and independently corroborated?",
+        "Could shared infrastructure/NAT/DHCP explain the endpoint?"
+      ],
+      "steps": [
+        {
+          "step": "select_evidence",
+          "artifact": "security_evtx",
+          "question": "Bound scope to case/host/time window"
+        },
+        {
+          "step": "bounded_query",
+          "artifact": "pcap",
+          "question": "Which process/endpoint pairs are anomalous and independently corroborated?"
+        },
+        {
+          "step": "pivot",
+          "artifact": "srum",
+          "question": "Could shared infrastructure/NAT/DHCP explain the endpoint?"
+        }
+      ],
+      "expected_findings": [
+        "Corroborated observation linked to composite record refs",
+        "Explicit evidence gap when artifact families unavailable"
+      ],
+      "evidence_independence_criteria": "Multiple tools parsing the same evidence root are not independent; require independent evidence roots/artifact families for increased confidence.",
+      "confidence_requirements": "Lead-only; low with single source, medium with correlated evidence, high only with >=2 independent roots; no auto-confirmation.",
+      "false_positive_considerations": [
+        "Legitimate administration",
+        "Shared infrastructure/NAT/DHCP",
+        "Incomplete telemetry",
+        "Tool rule false positives"
+      ],
+      "missing_evidence_handling": "Record explicit non-negative-proof evidence gap and continue other hunts.",
+      "execution_budget": {
+        "max_steps": 6,
+        "max_results": 150,
+        "bounded": true
+      },
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled",
+        "contradiction_unresolved"
+      ],
+      "max_steps": 6,
+      "max_results": 150,
+      "bounded": true,
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    },
+    {
+      "hunt_id": "data-staging",
+      "title": "Data staging",
+      "category": "data_staging",
+      "priority": 17,
+      "hypothesis_scope": "Evidence-backed leads for data staging; lead-only until corroborated",
+      "artifact_families": [
+        "filesystem",
+        "security_evtx",
+        "browser_profile"
+      ],
+      "comprehensive_profiles": [
+        "evtx-comprehensive",
+        "mft-comprehensive",
+        "archive-comprehensive"
+      ],
+      "required_evidence": [
+        "filesystem",
+        "security_evtx",
+        "browser_profile"
+      ],
+      "optional_evidence": [
+        "memory_dump",
+        "pcap",
+        "registry_hive",
+        "prefetch"
+      ],
+      "applicable_tools": [
+        "evtxecmd",
+        "mftecmd",
+        "usnparser",
+        "pecmd",
+        "browsinghistoryview"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "questions": [
+        "Which archive/staging files were created and by what process?",
+        "Is exfiltration evidenced separately?"
+      ],
+      "steps": [
+        {
+          "step": "select_evidence",
+          "artifact": "filesystem",
+          "question": "Bound scope to case/host/time window"
+        },
+        {
+          "step": "bounded_query",
+          "artifact": "security_evtx",
+          "question": "Which archive/staging files were created and by what process?"
+        },
+        {
+          "step": "pivot",
+          "artifact": "browser_profile",
+          "question": "Is exfiltration evidenced separately?"
+        }
+      ],
+      "expected_findings": [
+        "Corroborated observation linked to composite record refs",
+        "Explicit evidence gap when artifact families unavailable"
+      ],
+      "evidence_independence_criteria": "Multiple tools parsing the same evidence root are not independent; require independent evidence roots/artifact families for increased confidence.",
+      "confidence_requirements": "Lead-only; low with single source, medium with correlated evidence, high only with >=2 independent roots; no auto-confirmation.",
+      "false_positive_considerations": [
+        "Legitimate administration",
+        "Shared infrastructure/NAT/DHCP",
+        "Incomplete telemetry",
+        "Tool rule false positives"
+      ],
+      "missing_evidence_handling": "Record explicit non-negative-proof evidence gap and continue other hunts.",
+      "execution_budget": {
+        "max_steps": 6,
+        "max_results": 150,
+        "bounded": true
+      },
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled",
+        "contradiction_unresolved"
+      ],
+      "max_steps": 6,
+      "max_results": 150,
+      "bounded": true,
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    },
+    {
+      "hunt_id": "ransomware-activity",
+      "title": "Ransomware-related activity",
+      "category": "ransomware",
+      "priority": 18,
+      "hypothesis_scope": "Evidence-backed leads for ransomware-related activity; lead-only until corroborated",
+      "artifact_families": [
+        "security_evtx",
+        "filesystem",
+        "memory_dump"
+      ],
+      "comprehensive_profiles": [
+        "evtx-comprehensive",
+        "mft-comprehensive",
+        "memory-comprehensive"
+      ],
+      "required_evidence": [
+        "security_evtx",
+        "filesystem",
+        "memory_dump"
+      ],
+      "optional_evidence": [
+        "memory_dump",
+        "pcap",
+        "registry_hive",
+        "prefetch"
+      ],
+      "applicable_tools": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "mftecmd",
+        "volatility3",
+        "memprocfs"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "questions": [
+        "Are encryption/shadow-copy deletion/ransom notes evidenced?",
+        "What recovery and integrity evidence exists?"
+      ],
+      "steps": [
+        {
+          "step": "select_evidence",
+          "artifact": "security_evtx",
+          "question": "Bound scope to case/host/time window"
+        },
+        {
+          "step": "bounded_query",
+          "artifact": "filesystem",
+          "question": "Are encryption/shadow-copy deletion/ransom notes evidenced?"
+        },
+        {
+          "step": "pivot",
+          "artifact": "memory_dump",
+          "question": "What recovery and integrity evidence exists?"
+        }
+      ],
+      "expected_findings": [
+        "Corroborated observation linked to composite record refs",
+        "Explicit evidence gap when artifact families unavailable"
+      ],
+      "evidence_independence_criteria": "Multiple tools parsing the same evidence root are not independent; require independent evidence roots/artifact families for increased confidence.",
+      "confidence_requirements": "Lead-only; low with single source, medium with correlated evidence, high only with >=2 independent roots; no auto-confirmation.",
+      "false_positive_considerations": [
+        "Legitimate administration",
+        "Shared infrastructure/NAT/DHCP",
+        "Incomplete telemetry",
+        "Tool rule false positives"
+      ],
+      "missing_evidence_handling": "Record explicit non-negative-proof evidence gap and continue other hunts.",
+      "execution_budget": {
+        "max_steps": 6,
+        "max_results": 150,
+        "bounded": true
+      },
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled",
+        "contradiction_unresolved"
+      ],
+      "max_steps": 6,
+      "max_results": 150,
+      "bounded": true,
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    },
+    {
+      "hunt_id": "web-server-compromise",
+      "title": "Web server compromise",
+      "category": "web_compromise",
+      "priority": 19,
+      "hypothesis_scope": "Evidence-backed leads for web server compromise; lead-only until corroborated",
+      "artifact_families": [
+        "iis_logs",
+        "security_evtx",
+        "filesystem"
+      ],
+      "comprehensive_profiles": [
+        "evtx-comprehensive",
+        "mft-comprehensive",
+        "pcap-comprehensive"
+      ],
+      "required_evidence": [
+        "iis_logs",
+        "security_evtx",
+        "filesystem"
+      ],
+      "optional_evidence": [
+        "memory_dump",
+        "pcap",
+        "registry_hive",
+        "prefetch"
+      ],
+      "applicable_tools": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "mftecmd",
+        "pecmd"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "questions": [
+        "Which web requests/processes indicate compromise or exploitation?",
+        "Is a web shell consistent across logs and filesystem?"
+      ],
+      "steps": [
+        {
+          "step": "select_evidence",
+          "artifact": "iis_logs",
+          "question": "Bound scope to case/host/time window"
+        },
+        {
+          "step": "bounded_query",
+          "artifact": "security_evtx",
+          "question": "Which web requests/processes indicate compromise or exploitation?"
+        },
+        {
+          "step": "pivot",
+          "artifact": "filesystem",
+          "question": "Is a web shell consistent across logs and filesystem?"
+        }
+      ],
+      "expected_findings": [
+        "Corroborated observation linked to composite record refs",
+        "Explicit evidence gap when artifact families unavailable"
+      ],
+      "evidence_independence_criteria": "Multiple tools parsing the same evidence root are not independent; require independent evidence roots/artifact families for increased confidence.",
+      "confidence_requirements": "Lead-only; low with single source, medium with correlated evidence, high only with >=2 independent roots; no auto-confirmation.",
+      "false_positive_considerations": [
+        "Legitimate administration",
+        "Shared infrastructure/NAT/DHCP",
+        "Incomplete telemetry",
+        "Tool rule false positives"
+      ],
+      "missing_evidence_handling": "Record explicit non-negative-proof evidence gap and continue other hunts.",
+      "execution_budget": {
+        "max_steps": 6,
+        "max_results": 150,
+        "bounded": true
+      },
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled",
+        "contradiction_unresolved"
+      ],
+      "max_steps": 6,
+      "max_results": 150,
+      "bounded": true,
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    },
+    {
+      "hunt_id": "web-shells",
+      "title": "Potential web shells",
+      "category": "web_shell",
+      "priority": 20,
+      "hypothesis_scope": "Evidence-backed leads for potential web shells; lead-only until corroborated",
+      "artifact_families": [
+        "iis_logs",
+        "filesystem",
+        "security_evtx"
+      ],
+      "comprehensive_profiles": [
+        "evtx-comprehensive",
+        "mft-comprehensive",
+        "archive-comprehensive"
+      ],
+      "required_evidence": [
+        "iis_logs",
+        "filesystem",
+        "security_evtx"
+      ],
+      "optional_evidence": [
+        "memory_dump",
+        "pcap",
+        "registry_hive",
+        "prefetch"
+      ],
+      "applicable_tools": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "mftecmd",
+        "pecmd"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "questions": [
+        "Are web-shell-like files or process ancestry evidenced?",
+        "Do access logs and filesystem artifacts independently agree?"
+      ],
+      "steps": [
+        {
+          "step": "select_evidence",
+          "artifact": "iis_logs",
+          "question": "Bound scope to case/host/time window"
+        },
+        {
+          "step": "bounded_query",
+          "artifact": "filesystem",
+          "question": "Are web-shell-like files or process ancestry evidenced?"
+        },
+        {
+          "step": "pivot",
+          "artifact": "security_evtx",
+          "question": "Do access logs and filesystem artifacts independently agree?"
+        }
+      ],
+      "expected_findings": [
+        "Corroborated observation linked to composite record refs",
+        "Explicit evidence gap when artifact families unavailable"
+      ],
+      "evidence_independence_criteria": "Multiple tools parsing the same evidence root are not independent; require independent evidence roots/artifact families for increased confidence.",
+      "confidence_requirements": "Lead-only; low with single source, medium with correlated evidence, high only with >=2 independent roots; no auto-confirmation.",
+      "false_positive_considerations": [
+        "Legitimate administration",
+        "Shared infrastructure/NAT/DHCP",
+        "Incomplete telemetry",
+        "Tool rule false positives"
+      ],
+      "missing_evidence_handling": "Record explicit non-negative-proof evidence gap and continue other hunts.",
+      "execution_budget": {
+        "max_steps": 6,
+        "max_results": 150,
+        "bounded": true
+      },
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled",
+        "contradiction_unresolved"
+      ],
+      "max_steps": 6,
+      "max_results": 150,
+      "bounded": true,
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    },
+    {
+      "hunt_id": "memory-resident-threats",
+      "title": "Memory-resident threats",
+      "category": "memory_resident_threat",
+      "priority": 21,
+      "hypothesis_scope": "Evidence-backed leads for memory-resident threats; lead-only until corroborated",
+      "artifact_families": [
+        "memory_dump",
+        "security_evtx",
+        "prefetch"
+      ],
+      "comprehensive_profiles": [
+        "memory-comprehensive"
+      ],
+      "required_evidence": [
+        "memory_dump",
+        "security_evtx",
+        "prefetch"
+      ],
+      "optional_evidence": [
+        "memory_dump",
+        "pcap",
+        "registry_hive",
+        "prefetch"
+      ],
+      "applicable_tools": [
+        "volatility3",
+        "memprocfs",
+        "evtxecmd",
+        "pecmd",
+        "mftecmd"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "questions": [
+        "Which suspicious memory regions/modules/processes are evidenced?",
+        "Do disk/event artifacts independently corroborate?"
+      ],
+      "steps": [
+        {
+          "step": "select_evidence",
+          "artifact": "memory_dump",
+          "question": "Bound scope to case/host/time window"
+        },
+        {
+          "step": "bounded_query",
+          "artifact": "security_evtx",
+          "question": "Which suspicious memory regions/modules/processes are evidenced?"
+        },
+        {
+          "step": "pivot",
+          "artifact": "prefetch",
+          "question": "Do disk/event artifacts independently corroborate?"
+        }
+      ],
+      "expected_findings": [
+        "Corroborated observation linked to composite record refs",
+        "Explicit evidence gap when artifact families unavailable"
+      ],
+      "evidence_independence_criteria": "Multiple tools parsing the same evidence root are not independent; require independent evidence roots/artifact families for increased confidence.",
+      "confidence_requirements": "Lead-only; low with single source, medium with correlated evidence, high only with >=2 independent roots; no auto-confirmation.",
+      "false_positive_considerations": [
+        "Legitimate administration",
+        "Shared infrastructure/NAT/DHCP",
+        "Incomplete telemetry",
+        "Tool rule false positives"
+      ],
+      "missing_evidence_handling": "Record explicit non-negative-proof evidence gap and continue other hunts.",
+      "execution_budget": {
+        "max_steps": 6,
+        "max_results": 150,
+        "bounded": true
+      },
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled",
+        "contradiction_unresolved"
+      ],
+      "max_steps": 6,
+      "max_results": 150,
+      "bounded": true,
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    },
+    {
+      "hunt_id": "event-log-tampering",
+      "title": "Event log tampering",
+      "category": "event_log_tampering",
+      "priority": 22,
+      "hypothesis_scope": "Evidence-backed leads for event log tampering; lead-only until corroborated",
+      "artifact_families": [
+        "security_evtx",
+        "system_evtx"
+      ],
+      "comprehensive_profiles": [
+        "evtx-comprehensive"
+      ],
+      "required_evidence": [
+        "security_evtx",
+        "system_evtx"
+      ],
+      "optional_evidence": [
+        "memory_dump",
+        "pcap",
+        "registry_hive",
+        "prefetch"
+      ],
+      "applicable_tools": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "apt-hunter",
+        "zircolite"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "questions": [
+        "Are log clearing, audit policy changes or service tampering evidenced?",
+        "Who performed the action and from what context?"
+      ],
+      "steps": [
+        {
+          "step": "select_evidence",
+          "artifact": "security_evtx",
+          "question": "Bound scope to case/host/time window"
+        },
+        {
+          "step": "bounded_query",
+          "artifact": "system_evtx",
+          "question": "Are log clearing, audit policy changes or service tampering evidenced?"
+        },
+        {
+          "step": "pivot",
+          "artifact": "system_evtx",
+          "question": "Who performed the action and from what context?"
+        }
+      ],
+      "expected_findings": [
+        "Corroborated observation linked to composite record refs",
+        "Explicit evidence gap when artifact families unavailable"
+      ],
+      "evidence_independence_criteria": "Multiple tools parsing the same evidence root are not independent; require independent evidence roots/artifact families for increased confidence.",
+      "confidence_requirements": "Lead-only; low with single source, medium with correlated evidence, high only with >=2 independent roots; no auto-confirmation.",
+      "false_positive_considerations": [
+        "Legitimate administration",
+        "Shared infrastructure/NAT/DHCP",
+        "Incomplete telemetry",
+        "Tool rule false positives"
+      ],
+      "missing_evidence_handling": "Record explicit non-negative-proof evidence gap and continue other hunts.",
+      "execution_budget": {
+        "max_steps": 6,
+        "max_results": 150,
+        "bounded": true
+      },
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled",
+        "contradiction_unresolved"
+      ],
+      "max_steps": 6,
+      "max_results": 150,
+      "bounded": true,
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    },
+    {
+      "hunt_id": "anti-forensic-activity",
+      "title": "Potential anti-forensic activity",
+      "category": "anti_forensic",
+      "priority": 23,
+      "hypothesis_scope": "Evidence-backed leads for potential anti-forensic activity; lead-only until corroborated",
+      "artifact_families": [
+        "security_evtx",
+        "filesystem",
+        "registry_hive"
+      ],
+      "comprehensive_profiles": [
+        "evtx-comprehensive",
+        "mft-comprehensive",
+        "registry-comprehensive"
+      ],
+      "required_evidence": [
+        "security_evtx",
+        "filesystem",
+        "registry_hive"
+      ],
+      "optional_evidence": [
+        "memory_dump",
+        "pcap",
+        "registry_hive",
+        "prefetch"
+      ],
+      "applicable_tools": [
+        "evtxecmd",
+        "hayabusa",
+        "mftecmd",
+        "usnparser",
+        "recmd",
+        "regripper"
+      ],
+      "allowed_pivots": [
+        "artifact_query",
+        "timeline_query",
+        "record_lookup",
+        "evidence_gap",
+        "hypothesis_refinement"
+      ],
+      "questions": [
+        "Are timestomping, secure deletion, log clearing or artifact deletion evidenced?",
+        "Could normal administration/retention explain it?"
+      ],
+      "steps": [
+        {
+          "step": "select_evidence",
+          "artifact": "security_evtx",
+          "question": "Bound scope to case/host/time window"
+        },
+        {
+          "step": "bounded_query",
+          "artifact": "filesystem",
+          "question": "Are timestomping, secure deletion, log clearing or artifact deletion evidenced?"
+        },
+        {
+          "step": "pivot",
+          "artifact": "registry_hive",
+          "question": "Could normal administration/retention explain it?"
+        }
+      ],
+      "expected_findings": [
+        "Corroborated observation linked to composite record refs",
+        "Explicit evidence gap when artifact families unavailable"
+      ],
+      "evidence_independence_criteria": "Multiple tools parsing the same evidence root are not independent; require independent evidence roots/artifact families for increased confidence.",
+      "confidence_requirements": "Lead-only; low with single source, medium with correlated evidence, high only with >=2 independent roots; no auto-confirmation.",
+      "false_positive_considerations": [
+        "Legitimate administration",
+        "Shared infrastructure/NAT/DHCP",
+        "Incomplete telemetry",
+        "Tool rule false positives"
+      ],
+      "missing_evidence_handling": "Record explicit non-negative-proof evidence gap and continue other hunts.",
+      "execution_budget": {
+        "max_steps": 6,
+        "max_results": 150,
+        "bounded": true
+      },
+      "stop_conditions": [
+        "step_bound_reached",
+        "no_remaining_evidence",
+        "user_cancelled",
+        "contradiction_unresolved"
+      ],
+      "max_steps": 6,
+      "max_results": 150,
+      "bounded": true,
+      "output_mode": "lead_only",
+      "auto_confirms_findings": false
+    }
+  ]
+}

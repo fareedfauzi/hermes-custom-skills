@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://windows-dfir.local/schemas/phase5d-query.schema.json",
+  "title": "Phase 5D bounded intelligence query response",
+  "description": "Structured, case-local search/timeline/index response over the additive intelligence projection. Inputs are structured filters only; arbitrary SQL is never accepted.",
+  "type": "object",
+  "required": ["ok"],
+  "properties": {
+    "ok": {"type": "boolean"},
+    "error": {
+      "type": "object",
+      "required": ["code", "message"],
+      "properties": {
+        "code": {"type": "string", "minLength": 1},
+        "message": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "result": {"$ref": "#/$defs/result"}
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "record_ref": {
+      "type": "object",
+      "description": "Composite record identity. Both fields are required; record_id alone is never treated as globally unique.",
+      "required": ["ingestion_id", "record_id"],
+      "properties": {
+        "ingestion_id": {"type": "string", "minLength": 1},
+        "record_id": {"type": "string", "minLength": 1}
+      },
+      "additionalProperties": true
+    },
+    "record": {
+      "type": "object",
+      "required": ["ingestion_id", "record_id", "record_type", "record_subtype", "artifact_type",
+                   "evidence_status", "summary", "attributes", "evidence_ids", "evidence_roots",
+                   "source_tools", "record_ref"],
+      "properties": {
+        "ingestion_id": {"type": "string"},
+        "record_id": {"type": "string"},
+        "record_type": {"type": "string"},
+        "record_subtype": {"type": "string"},
+        "artifact_type": {"type": "string"},
+        "event_id": {"type": ["string", "null"]},
+        "evidence_status": {"type": "string"},
+        "timestamp_utc": {"type": ["string", "null"]},
+        "timestamp_raw": {"type": ["string", "null"]},
+        "timestamp_uncertain": {"type": "boolean"},
+        "time_quality": {"type": ["string", "null"]},
+        "timezone_source": {"type": ["string", "null"]},
+        "host_id": {"type": ["string", "null"]},
+        "hostname": {"type": ["string", "null"]},
+        "user_name": {"type": ["string", "null"]},
+        "sid": {"type": ["string", "null"]},
+        "pid": {"type": ["integer", "null"]},
+        "path_raw": {"type": ["string", "null"]},
+        "path_normalized": {"type": ["string", "null"]},
+        "hash_sha256": {"type": ["string", "null"]},
+        "summary": {"type": "string"},
+        "attributes": {"type": "object"},
+        "evidence_ids": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+        "evidence_roots": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+        "source_tools": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+        "record_ref": {"$ref": "#/$defs/record_ref"}
+      },
+      "additionalProperties": true
+    },
+    "result": {
+      "type": "object",
+      "properties": {
+        "count": {"type": "integer", "minimum": 0, "maximum": 1000},
+        "records": {"type": "array", "maxItems": 1000, "items": {"$ref": "#/$defs/record"}},
+        "events": {"type": "array", "maxItems": 1000, "items": {"$ref": "#/$defs/record"}},
+        "next_cursor": {"type": ["string", "null"]},
+        "bounded_limit": {"type": "integer", "minimum": 1, "maximum": 1000},
+        "search_backend": {"enum": ["fts5", "like"]},
+        "untimed_included": {"type": "boolean"},
+        "case_id": {"type": "string"},
+        "index_status": {"enum": ["not_run", "partial", "complete"]},
+        "correlation_status": {"enum": ["not_run", "partial", "complete"]},
+        "checkpoints": {"type": "object"},
+        "source_mutated": {"const": false}
+      },
+      "additionalProperties": true
+    }
+  }
+}

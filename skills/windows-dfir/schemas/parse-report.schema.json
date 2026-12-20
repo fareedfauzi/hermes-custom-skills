@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "parse-report.schema.json",
+  "title": "Windows DFIR parser report",
+  "type": "object",
+  "required": ["parser_id", "parser_version", "tool_id", "source_relative_path", "source_sha256", "status", "records_read", "records_emitted", "records_rejected", "warnings", "validation_status", "error_code", "error_message"],
+  "properties": {
+    "parser_id": {"type": "string", "minLength": 1}, "parser_version": {"type": "string", "minLength": 1},
+    "tool_id": {"type": "string", "minLength": 1}, "source_relative_path": {"type": "string", "minLength": 1},
+    "source_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "status": {"enum": ["succeeded", "partial", "failed", "unsupported"]},
+    "records_read": {"type": "integer", "minimum": 0}, "records_emitted": {"type": "integer", "minimum": 0},
+    "records_rejected": {"type": "integer", "minimum": 0}, "warnings": {"type": "integer", "minimum": 0},
+    "validation_status": {"enum": ["parser_defined", "fixture_validated"]},
+    "error_code": {"type": ["string", "null"]}, "error_message": {"type": ["string", "null"]}
+  },
+  "additionalProperties": false
+}

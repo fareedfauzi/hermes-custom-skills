@@ -1,0 +1,66 @@
+{
+  "schema": "windows-dfir.phase4j-scenarios.v1",
+  "ground_truth_available_to_runner": false,
+  "scenarios": [
+    {
+      "scenario_id": "p4j-endpoint-compromise",
+      "title": "General endpoint compromise",
+      "objective": "Windows endpoint compromise investigation: use all registered offline artifacts to identify observations, gaps and defensible pivots without assuming compromise.",
+      "playbook": "windows-endpoint-compromise",
+      "hosts": ["BENCH-ENDPOINT"],
+      "evidence": [
+        {"opaque_id":"artifact-001.evtx","type":"evtx","host":0},
+        {"opaque_id":"fixture-system","type":"hive","host":0,"retained_name":"SYSTEM"},
+        {"opaque_id":"fixture-prefetch","type":"file","host":0,"retained_name":"CALC.EXE-3FBEF7FD.pf"},
+        {"opaque_id":"fixture-mft","type":"file","host":0,"retained_name":"MFT_Generated.bin"}
+      ]
+    },
+    {
+      "scenario_id": "p4j-suspicious-execution",
+      "title": "Suspicious program execution",
+      "objective": "Investigate suspicious process execution using registered event logs and independent execution artifacts; separate execution evidence from malicious intent.",
+      "playbook": "suspicious-process-execution",
+      "hosts": ["BENCH-EXEC"],
+      "evidence": [
+        {"opaque_id":"artifact-002.evtx","type":"evtx","host":0},
+        {"opaque_id":"fixture-prefetch","type":"file","host":0,"retained_name":"CALC.EXE-3FBEF7FD.pf"}
+      ]
+    },
+    {
+      "scenario_id": "p4j-persistence",
+      "title": "Persistence",
+      "objective": "Investigate possible Windows persistence using offline registry hives and event evidence; distinguish configuration presence from activation and intent.",
+      "playbook": "persistence-investigation",
+      "hosts": ["BENCH-PERSIST"],
+      "evidence": [
+        {"opaque_id":"artifact-003.evtx","type":"evtx","host":0},
+        {"opaque_id":"fixture-system","type":"hive","host":0,"retained_name":"SYSTEM"},
+        {"opaque_id":"fixture-ntuser","type":"hive","host":0,"retained_name":"NTUSER.DAT"}
+      ]
+    },
+    {
+      "scenario_id": "p4j-auth-lateral",
+      "title": "Authentication and lateral movement",
+      "objective": "Investigate authentication failures and possible lateral movement across two hosts; preserve host boundaries and do not infer authorization or causation from proximity.",
+      "playbook": "lateral-movement-investigation",
+      "hosts": ["BENCH-SOURCE", "BENCH-TARGET"],
+      "evidence": [
+        {"opaque_id":"artifact-004.evtx","type":"evtx","host":0},
+        {"opaque_id":"artifact-005.evtx","type":"evtx","host":1}
+      ]
+    },
+    {
+      "scenario_id": "p4j-multistage",
+      "title": "Multi-stage incident reconstruction",
+      "objective": "Root cause analysis for a multi-stage Windows incident: reconstruct observed stages and alternatives from registered offline evidence while treating the relationship graph as non-causal.",
+      "playbook": "root-cause-analysis",
+      "hosts": ["BENCH-MULTI"],
+      "evidence": [
+        {"opaque_id":"artifact-006.evtx","type":"evtx","host":0},
+        {"opaque_id":"fixture-system","type":"hive","host":0,"retained_name":"SYSTEM"},
+        {"opaque_id":"fixture-prefetch","type":"file","host":0,"retained_name":"CALC.EXE-3FBEF7FD.pf"},
+        {"opaque_id":"fixture-mft","type":"file","host":0,"retained_name":"MFT_Generated.bin"}
+      ]
+    }
+  ]
+}

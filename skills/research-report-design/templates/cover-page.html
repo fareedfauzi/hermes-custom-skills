@@ -1,0 +1,18 @@
+<!-- research-report-design — cover page partial (injected into page templates).
+     Placeholders are filled by scripts/render-report.py. Dark cover (#111B20),
+     amber accents, metric cards only when the report carries verified numbers. -->
+<section class="cover">
+  <div class="cover-inner">
+    <div class="cover-rule"></div>
+    <div class="cover-category">{{category}}</div>
+    {{classification_chip}}
+    <h1 class="cover-title">{{title}}</h1>
+    {{subtitle_html}}
+    {{stats_html}}
+    <div class="cover-author">
+      <div class="who">Findings and Author: <span class="author-name">{{author}}</span></div>
+      <div class="when">{{date}}</div>
+      {{notice_html}}
+    </div>
+  </div>
+</section>

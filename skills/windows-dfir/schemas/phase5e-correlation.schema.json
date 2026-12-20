@@ -1,0 +1,42 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Phase 5E correlation assessment",
+  "type": "object",
+  "required": [
+    "schema",
+    "engine",
+    "status"
+  ],
+  "properties": {
+    "schema": {
+      "const": "windows-dfir.phase5e-correlation.v1"
+    },
+    "engine": {
+      "const": "sql_streaming"
+    },
+    "status": {
+      "enum": [
+        "complete",
+        "partial"
+      ]
+    },
+    "stop_reason": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "counts": {
+      "type": "object"
+    },
+    "affected_hosts": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "limits": {
+      "type": "object"
+    }
+  }
+}

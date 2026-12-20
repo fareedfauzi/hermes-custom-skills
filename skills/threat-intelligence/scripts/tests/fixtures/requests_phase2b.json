@@ -1,0 +1,18 @@
+[
+  {"name": "single_ioc", "request": "Investigate 8.8.8.8"},
+  {"name": "bulk_ioc", "request": "Enrich these IOCs in bulk: 8.8.8.8, example.com, https://evil.example/login, and 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f"},
+  {"name": "malware_then_enrich", "request": "Analyze malware sample 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f with MARE, then enrich its IOCs and identify the family"},
+  {"name": "geographic_sector_temporal", "request": "Research ransomware activity targeting healthcare in Germany over the last 30 days"},
+  {"name": "sector_landscape", "request": "Build a threat landscape for the finance sector in Singapore in 2026"},
+  {"name": "ransomware", "request": "Profile LockBit ransomware victims in manufacturing over the past 90 days"},
+  {"name": "phishing", "request": "Investigate phishing domains impersonating a bank: secure-login-example[.]com"},
+  {"name": "offensive_ai", "request": "Assess offensive AI threats including LLM prompt injection and deepfake fraud campaigns"},
+  {"name": "emerging_threat", "request": "What are the emerging threats and new malware campaigns this week?"},
+  {"name": "actor_attribution", "request": "Attribute a campaign targeting the energy sector to APT29 and produce an attribution assessment"},
+  {"name": "actor_ransomware", "request": "Profile Lazarus Group and their ransomware operations"},
+  {"name": "dfir_enrichment", "request": "Enrich DFIR evidence from host <DFIR_HOSTNAME>: IP 8.8.8.8, hash 275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f, domain example.com; produce Sigma detections"},
+  {"name": "vulnerability_compound", "request": "Do a deep dive on CVE-2024-3400 exploitation and the infrastructure of the actors using it"},
+  {"name": "unavailable_providers", "request": "Use Censys and Silent Push to map exposed services for example.com and check GitHub for leaked API keys"},
+  {"name": "incomplete_intelligence", "request": "Research a new unknown threat campaign targeting hospitals with no indicators and no timeframe; use GitHub and TwitterAPI.io"},
+  {"name": "evidence_validation", "request": "Validate the evidence and source provenance for claims that a new APT is targeting banks"}
+]

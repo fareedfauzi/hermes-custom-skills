@@ -1,0 +1,123 @@
+
+[
+  {
+    "File output": "Disabled",
+    "FileFullPath": "",
+    "Offset": 180932496252928,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FileFullPath": "\\REGISTRY\\MACHINE\\SYSTEM",
+    "Offset": 180932496154624,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FileFullPath": "\\REGISTRY\\MACHINE\\HARDWARE",
+    "Offset": 180932496830464,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FileFullPath": "\\Device\\HarddiskVolume1\\EFI\\Microsoft\\Boot\\BCD",
+    "Offset": 180932507824128,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FileFullPath": "\\SystemRoot\\System32\\Config\\SOFTWARE",
+    "Offset": 180932507017216,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FileFullPath": "\\SystemRoot\\System32\\Config\\DEFAULT",
+    "Offset": 180932503728128,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FileFullPath": "\\SystemRoot\\System32\\Config\\SECURITY",
+    "Offset": 180932554817536,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FileFullPath": "\\SystemRoot\\System32\\Config\\SAM",
+    "Offset": 180932555771904,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FileFullPath": "\\??\\C:\\Windows\\ServiceProfiles\\NetworkService\\NTUSER.DAT",
+    "Offset": 180932556152832,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FileFullPath": "\\SystemRoot\\System32\\Config\\BBI",
+    "Offset": 180932557225984,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FileFullPath": "\\??\\C:\\Windows\\ServiceProfiles\\LocalService\\NTUSER.DAT",
+    "Offset": 180932557766656,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FileFullPath": "\\??\\C:\\Users\\mare\\ntuser.dat",
+    "Offset": 180932578729984,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FileFullPath": "\\??\\C:\\Users\\mare\\AppData\\Local\\Microsoft\\Windows\\UsrClass.dat",
+    "Offset": 180932578738176,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FileFullPath": "\\??\\C:\\ProgramData\\Microsoft\\Windows\\AppRepository\\Packages\\Microsoft.Windows.StartMenuExperienceHost_10.0.19041.1023_neutral_neutral_cw5n1h2txyewy\\ActivationStore.dat",
+    "Offset": 180932588163072,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FileFullPath": "\\??\\C:\\Users\\mare\\AppData\\Local\\Packages\\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\\Settings\\settings.dat",
+    "Offset": 180932588310528,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FileFullPath": "\\??\\C:\\ProgramData\\Microsoft\\Windows\\AppRepository\\Packages\\Microsoft.Windows.Search_1.14.2.19041_neutral_neutral_cw5n1h2txyewy\\ActivationStore.dat",
+    "Offset": 180932590637056,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FileFullPath": "\\??\\C:\\Users\\mare\\AppData\\Local\\Packages\\Microsoft.Windows.Search_cw5n1h2txyewy\\Settings\\settings.dat",
+    "Offset": 180932590284800,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FileFullPath": "\\??\\C:\\ProgramData\\Microsoft\\Windows\\AppRepository\\Packages\\MicrosoftWindows.Client.CBS_120.2212.3920.0_x64__cw5n1h2txyewy\\ActivationStore.dat",
+    "Offset": 180932624146432,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FileFullPath": "\\??\\C:\\Users\\mare\\AppData\\Local\\Packages\\MicrosoftWindows.Client.CBS_cw5n1h2txyewy\\Settings\\settings.dat",
+    "Offset": 180932634472448,
+    "__children": []
+  },
+  {
+    "File output": "Disabled",
+    "FileFullPath": "\\??\\C:\\Windows\\AppCompat\\Programs\\Amcache.hve",
+    "Offset": 180932640886784,
+    "__children": []
+  }
+]

@@ -1,0 +1,309 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DFIR Safe Execution Job Record",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "run_id",
+    "case_id",
+    "host_id",
+    "evidence_ids",
+    "tool_id",
+    "tool_path",
+    "status",
+    "phase",
+    "request",
+    "created_at",
+    "queued_at",
+    "output_dir",
+    "control_dir",
+    "outputs"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "run_id": {
+      "type": "string",
+      "pattern": "^R-\\d{8}-\\d{6}-[a-f0-9]{6}$"
+    },
+    "case_id": {
+      "type": "string",
+      "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{2,63}$"
+    },
+    "host_id": {
+      "type": "string",
+      "pattern": "^H-\\d{3,}$"
+    },
+    "hostname": {
+      "type": "string"
+    },
+    "evidence_ids": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^E-\\d{3,}$"
+      },
+      "minItems": 1
+    },
+    "tool_id": {
+      "type": "string",
+      "pattern": "^[a-z0-9_][a-z0-9_-]*$"
+    },
+    "tool_name": {
+      "type": "string"
+    },
+    "tool_path": {
+      "type": "string"
+    },
+    "tool_version": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "adapter_mode": {
+      "type": "string"
+    },
+    "risk_flags": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "approval": {
+      "type": "object"
+    },
+    "request": {
+      "type": "object",
+      "required": [
+        "case_id",
+        "evidence_id",
+        "tool_id",
+        "options",
+        "timeout_seconds",
+        "min_free_mb",
+        "max_parallel"
+      ]
+    },
+    "parent_run_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "status": {
+      "enum": [
+        "queued",
+        "running",
+        "succeeded",
+        "failed",
+        "timed_out",
+        "cancelled",
+        "interrupted"
+      ]
+    },
+    "phase": {
+      "type": "string"
+    },
+    "created_at": {
+      "type": "string"
+    },
+    "queued_at": {
+      "type": "string"
+    },
+    "started_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "ended_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "heartbeat_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "finished_at": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "created_by": {
+      "type": "string"
+    },
+    "output_dir": {
+      "type": "string"
+    },
+    "control_dir": {
+      "type": "string"
+    },
+    "stdout_path": {
+      "type": "string"
+    },
+    "stderr_path": {
+      "type": "string"
+    },
+    "stdout_sha256": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "stderr_sha256": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "argv": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "command_rendered": {
+      "type": "string"
+    },
+    "exit_code": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "error_code": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "error_message": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "outputs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "size_bytes",
+          "sha256"
+        ],
+        "properties": {
+          "path": {
+            "type": "string"
+          },
+          "relative_path": {
+            "type": "string"
+          },
+          "size_bytes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "kind": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "case_job_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "evidence_check": {
+      "type": "object",
+      "properties": {
+        "before_sha256": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "after_sha256": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "before_ok": {
+          "type": "boolean"
+        },
+        "after_ok": {
+          "type": "boolean"
+        }
+      }
+    },
+    "resources": {
+      "type": "object"
+    },
+    "progress": {
+      "type": "object"
+    },
+    "worker_pid": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "child_pid": {
+      "type": [
+        "integer",
+        "null"
+      ]
+    },
+    "staged_input": {
+      "type": "object",
+      "properties": {
+        "mode": {
+          "enum": [
+            "directory",
+            "profile"
+          ]
+        },
+        "original_path": {
+          "type": "string"
+        },
+        "staged_path": {
+          "type": "string"
+        },
+        "input_path_used": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "upstream_input": {
+      "type": ["object", "null"]
+    },
+    "input_provenance": {
+      "type": ["object", "null"]
+    },
+    "requires_output_file": {
+      "type": "boolean"
+    }
+  },
+  "additionalProperties": true
+}

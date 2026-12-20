@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Phase 5E attack-chain reconstruction",
+  "type": "object",
+  "required": [
+    "schema",
+    "stages_present",
+    "stages",
+    "missing_stages",
+    "limits"
+  ],
+  "properties": {
+    "schema": {
+      "const": "windows-dfir.phase5e-attack-chain.v1"
+    },
+    "stages_present": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "stages": {
+      "type": "array"
+    },
+    "missing_stages": {
+      "type": "array"
+    },
+    "limits": {
+      "type": "object",
+      "properties": {
+        "confirmed_conclusions": {
+          "const": false
+        },
+        "attribution_claimed": {
+          "const": false
+        },
+        "causation_claimed": {
+          "const": false
+        },
+        "fabricated_stages": {
+          "const": false
+        }
+      }
+    }
+  }
+}

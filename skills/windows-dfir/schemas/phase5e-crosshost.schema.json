@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Phase 5E cross-host investigation",
+  "type": "object",
+  "required": [
+    "schema",
+    "host_identities",
+    "relationships",
+    "confidence_classes",
+    "limits"
+  ],
+  "properties": {
+    "schema": {
+      "const": "windows-dfir.phase5e-crosshost.v1"
+    },
+    "confidence_classes": {
+      "type": "array",
+      "items": {
+        "enum": [
+          "confirmed",
+          "strongly_supported",
+          "possible",
+          "unresolved",
+          "contradicted"
+        ]
+      }
+    },
+    "host_identities": {
+      "type": "array"
+    },
+    "relationships": {
+      "type": "array"
+    },
+    "limits": {
+      "type": "object",
+      "properties": {
+        "case_scoped": {
+          "const": true
+        },
+        "lateral_movement_not_asserted": {
+          "const": true
+        }
+      }
+    }
+  }
+}

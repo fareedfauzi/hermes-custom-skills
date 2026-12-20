@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DFIR Safe Execution Structured Result",
+  "type": "object",
+  "required": [
+    "ok"
+  ],
+  "properties": {
+    "ok": {
+      "type": "boolean"
+    },
+    "error": {
+      "type": "object",
+      "required": [
+        "code",
+        "message"
+      ],
+      "properties": {
+        "code": {
+          "type": "string"
+        },
+        "message": {
+          "type": "string"
+        }
+      }
+    },
+    "job": {
+      "$ref": "execution-job.schema.json"
+    },
+    "job_count": {
+      "type": "integer"
+    },
+    "jobs": {
+      "type": "array"
+    },
+    "cases_checked": {
+      "type": "array"
+    },
+    "adapter_count": {
+      "type": "integer"
+    },
+    "tool_count": {
+      "type": "integer"
+    },
+    "results": {
+      "type": "array"
+    }
+  },
+  "additionalProperties": true
+}

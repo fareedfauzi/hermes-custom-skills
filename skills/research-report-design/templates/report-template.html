@@ -1,0 +1,20 @@
+<!doctype html>
+<!-- research-report-design — standard report template (WeasyPrint).
+     Stylesheet is inlined; cover, TOC and converted Markdown body are injected. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>{{title}}</title>
+  <style>{{css}}</style>
+</head>
+<body>
+  {{cover}}
+  <section class="content{{variant_class}}" data-author="{{author}}">
+    <div class="toc-page">
+      <div class="toc-heading">Contents</div>
+      {{toc}}
+    </div>
+    {{body}}
+  </section>
+</body>
+</html>

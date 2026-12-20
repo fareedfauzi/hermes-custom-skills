@@ -1,0 +1,77 @@
+Proto,State,SrcAddr,SrcPort,DstAddr,DstPort,Time,Object,PID,Process,ProcessPath
+TCP0,CLOSED,***,0,***,0,"                    ***",0xffffcb0d81f1b0d0,0,"",""
+TCP0,CLOSED,***,0,***,0,"                    ***",0xffffcb0d84502050,0,"",""
+TCP4,ESTABLISHED,192.168.206.135,49751,172.217.26.67,443,"2023-11-27 17:31:30 UTC",0xffffcb0d858ad050,0,"",""
+TCP0,CLOSED,***,0,***,0,"2023-11-27 17:29:07 UTC",0xffffcb0d867df010,4,System,System
+TCP6,LISTENING,::,445,***,0,"2023-04-02 00:29:48 UTC",0xffffcb0d80ff4d30,4,System,System
+TCP6,LISTENING,::,5357,***,0,"2023-11-27 17:28:34 UTC",0xffffcb0d873fd470,4,System,System
+TCP4,LISTENING,192.168.206.135,139,***,0,"2023-11-27 17:25:24 UTC",0xffffcb0d873fd050,4,System,System
+TCP4,LISTENING,0.0.0.0,49665,***,0,"2023-04-02 00:29:45 UTC",0xffffcb0d8409e230,512,wininit.exe,\Device\HarddiskVolume3\Windows\System32\wininit.exe
+TCP6,LISTENING,::,49665,***,0,"2023-04-02 00:29:45 UTC",0xffffcb0d8409db50,512,wininit.exe,\Device\HarddiskVolume3\Windows\System32\wininit.exe
+TCP4,LISTENING,0.0.0.0,49669,***,0,"2023-04-02 00:29:48 UTC",0xffffcb0d80ff3890,652,services.exe,\Device\HarddiskVolume3\Windows\System32\services.exe
+TCP6,LISTENING,::,49669,***,0,"2023-04-02 00:29:48 UTC",0xffffcb0d80ff4230,652,services.exe,\Device\HarddiskVolume3\Windows\System32\services.exe
+TCP4,LISTENING,0.0.0.0,49664,***,0,"2023-04-02 00:29:45 UTC",0xffffcb0d8409dcb0,680,lsass.exe,\Device\HarddiskVolume3\Windows\System32\lsass.exe
+TCP6,LISTENING,::,49664,***,0,"2023-04-02 00:29:45 UTC",0xffffcb0d8409d730,680,lsass.exe,\Device\HarddiskVolume3\Windows\System32\lsass.exe
+TCP4,LISTENING,0.0.0.0,135,***,0,"2023-04-02 00:29:45 UTC",0xffffcb0d8409e0d0,912,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+TCP6,LISTENING,::,135,***,0,"2023-04-02 00:29:45 UTC",0xffffcb0d8409d890,912,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+TCP4,ESTABLISHED,192.168.206.135,49744,139.59.123.57,4433,"2023-11-27 17:29:26 UTC",0xffffcb0d844d6010,1044,svchosta.exe,\Device\HarddiskVolume3\Users\mare\Downloads\svchosta.exe
+TCP4,LISTENING,0.0.0.0,49666,***,0,"2023-04-02 00:29:46 UTC",0xffffcb0d80ff35d0,1116,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+TCP6,LISTENING,::,49666,***,0,"2023-04-02 00:29:46 UTC",0xffffcb0d80ff4390,1116,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+TCP4,LISTENING,0.0.0.0,49667,***,0,"2023-04-02 00:29:46 UTC",0xffffcb0d80ff40d0,1444,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+TCP6,LISTENING,::,49667,***,0,"2023-04-02 00:29:46 UTC",0xffffcb0d80ff4910,1444,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+TCP4,ESTABLISHED,192.168.206.135,49743,139.59.123.57,1234,"2023-11-27 17:29:19 UTC",0xffffcb0d86ed6010,1788,notepad.exe,\Device\HarddiskVolume3\Windows\System32\notepad.exe
+TCP4,LISTENING,0.0.0.0,49668,***,0,"2023-04-02 00:29:47 UTC",0xffffcb0d80ff3050,2116,spoolsv.exe,\Device\HarddiskVolume3\Windows\System32\spoolsv.exe
+TCP6,LISTENING,::,49668,***,0,"2023-04-02 00:29:47 UTC",0xffffcb0d80ff3cb0,2116,spoolsv.exe,\Device\HarddiskVolume3\Windows\System32\spoolsv.exe
+TCP4,ESTABLISHED,192.168.206.135,49706,20.198.119.84,443,"2023-11-27 17:25:40 UTC",0xffffcb0d856ae010,2680,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+TCP4,ESTABLISHED,192.168.206.135,49707,20.198.119.84,443,"2023-11-27 17:25:40 UTC",0xffffcb0d86eaba20,2680,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+TCP4,CLOSED,192.168.206.135,49741,152.195.38.76,80,"2023-11-27 17:28:56 UTC",0xffffcb0d867e42f0,3404,smartscreen.exe,\Device\HarddiskVolume3\Windows\System32\smartscreen.exe
+TCP4,LISTENING,0.0.0.0,5040,***,0,"2023-04-02 00:29:55 UTC",0xffffcb0d85ffd5d0,4392,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+TCP4,CLOSED,192.168.206.135,49750,172.217.25.206,443,"2023-11-27 17:31:04 UTC",0xffffcb0d86ee6b20,5096,MicrosoftEdgeUpdate.exe,"\Device\HarddiskVolume3\Program Files (x86)\Microsoft\EdgeUpdate\MicrosoftEdgeUpdate.exe"
+TCP0,CLOSED,***,0,***,0,"2023-11-27 17:25:31 UTC",0xffffcb0d866e14e0,5116,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+TCP0,CLOSED,***,0,***,0,"2023-11-27 17:30:58 UTC",0xffffcb0d84ea07f0,5680,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+TCP0,CLOSED,***,0,***,0,"2023-11-27 17:31:00 UTC",0xffffcb0d86655010,5680,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+TCP4,ESTABLISHED,192.168.206.135,49752,34.104.35.123,80,"2023-11-27 17:31:33 UTC",0xffffcb0d87291b50,5680,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+TCP4,CLOSED,192.168.206.135,49745,185.199.108.133,443,"2023-11-27 17:29:40 UTC",0xffffcb0d86f60270,5700,powershell.exe,\Device\HarddiskVolume3\Windows\SysWOW64\WindowsPowerShell\v1.0\powershell.exe
+TCP4,ESTABLISHED,192.168.206.135,49746,139.59.123.57,9090,"2023-11-27 17:29:43 UTC",0xffffcb0d8401eb30,5700,powershell.exe,\Device\HarddiskVolume3\Windows\SysWOW64\WindowsPowerShell\v1.0\powershell.exe
+TCP0,CLOSED,***,0,***,0,"2023-11-27 17:25:39 UTC",0xffffcb0d8689d6e0,6204,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+TCP0,CLOSED,***,0,***,0,"2023-11-27 17:25:37 UTC",0xffffcb0d86aed010,6204,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+TCP0,CLOSED,***,0,***,0,"2023-11-27 17:25:37 UTC",0xffffcb0d86e82010,6204,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+TCP0,CLOSED,***,0,***,0,"2023-11-27 17:25:37 UTC",0xffffcb0d86eefa20,6204,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP4,"",192.168.206.135,137,***,0,"2023-11-27 17:25:24 UTC",0xffffcb0d8754fc90,4,System,System
+UDP4,"",192.168.206.135,138,***,0,"2023-11-27 17:25:24 UTC",0xffffcb0d87550140,4,System,System
+UDP6,"",::,0,***,0,"2023-11-27 17:25:24 UTC",0xffffcb0d87553b10,1964,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP4,"",0.0.0.0,5353,***,0,"2023-11-27 17:25:24 UTC",0xffffcb0d875550f0,1964,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP6,"",::,5353,***,0,"2023-11-27 17:25:24 UTC",0xffffcb0d875534d0,1964,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP4,"",0.0.0.0,5355,***,0,"2023-11-27 17:25:24 UTC",0xffffcb0d87552d00,1964,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP6,"",::,5355,***,0,"2023-11-27 17:25:24 UTC",0xffffcb0d87554470,1964,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP6,"",::,53408,***,0,"2023-11-27 17:31:28 UTC",0xffffcb0d87c8cc80,1964,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP4,"",127.0.0.1,56364,***,56364,"2023-04-02 00:29:48 UTC",0xffffcb0d85e86590,2772,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP4,"",0.0.0.0,3702,***,0,"2023-11-27 17:28:34 UTC",0xffffcb0d874cf3a0,2944,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP4,"",0.0.0.0,3702,***,0,"2023-11-27 17:28:34 UTC",0xffffcb0d874d5c50,2944,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP6,"",::,3702,***,0,"2023-11-27 17:28:34 UTC",0xffffcb0d874d3b80,2944,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP6,"",::,3702,***,0,"2023-11-27 17:28:34 UTC",0xffffcb0d874d6420,2944,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP4,"",0.0.0.0,64944,***,0,"2023-11-27 17:28:34 UTC",0xffffcb0d87379950,2944,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP6,"",::,64945,***,0,"2023-11-27 17:28:34 UTC",0xffffcb0d8737d190,2944,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP4,"",0.0.0.0,5050,***,0,"2023-04-02 00:29:55 UTC",0xffffcb0d86659a10,4392,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP4,"",0.0.0.0,3702,***,0,"2023-11-27 17:29:04 UTC",0xffffcb0d87b8ed40,4548,dasHost.exe,\Device\HarddiskVolume3\Windows\System32\dasHost.exe
+UDP4,"",0.0.0.0,3702,***,0,"2023-11-27 17:29:04 UTC",0xffffcb0d87b904b0,4548,dasHost.exe,\Device\HarddiskVolume3\Windows\System32\dasHost.exe
+UDP6,"",::,3702,***,0,"2023-11-27 17:29:04 UTC",0xffffcb0d87b90af0,4548,dasHost.exe,\Device\HarddiskVolume3\Windows\System32\dasHost.exe
+UDP6,"",::,3702,***,0,"2023-11-27 17:29:04 UTC",0xffffcb0d87b93520,4548,dasHost.exe,\Device\HarddiskVolume3\Windows\System32\dasHost.exe
+UDP4,"",0.0.0.0,63726,***,0,"2023-11-27 17:29:04 UTC",0xffffcb0d87b941a0,4548,dasHost.exe,\Device\HarddiskVolume3\Windows\System32\dasHost.exe
+UDP6,"",::,63727,***,0,"2023-11-27 17:29:04 UTC",0xffffcb0d87b93840,4548,dasHost.exe,\Device\HarddiskVolume3\Windows\System32\dasHost.exe
+UDP6,"",::,0,***,0,"2023-11-27 17:31:33 UTC",0xffffcb0d87c8abb0,5680,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP4,"",0.0.0.0,0,***,0,"2023-11-27 17:29:40 UTC",0xffffcb0d87bb9680,5700,powershell.exe,\Device\HarddiskVolume3\Windows\SysWOW64\WindowsPowerShell\v1.0\powershell.exe
+UDP4,"",0.0.0.0,0,***,0,"2023-11-27 17:29:42 UTC",0xffffcb0d87bb9cc0,5700,powershell.exe,\Device\HarddiskVolume3\Windows\SysWOW64\WindowsPowerShell\v1.0\powershell.exe
+UDP6,"",::,0,***,0,"2023-11-27 17:29:40 UTC",0xffffcb0d87bb7100,5700,powershell.exe,\Device\HarddiskVolume3\Windows\SysWOW64\WindowsPowerShell\v1.0\powershell.exe
+UDP6,"",::,0,***,0,"2023-11-27 17:29:42 UTC",0xffffcb0d87bb94f0,5700,powershell.exe,\Device\HarddiskVolume3\Windows\SysWOW64\WindowsPowerShell\v1.0\powershell.exe
+UDP6,"",::1,1900,***,0,"2023-11-27 17:25:22 UTC",0xffffcb0d874c1a70,5884,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP6,"",::1,64941,***,0,"2023-11-27 17:28:34 UTC",0xffffcb0d874c52b0,5884,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP4,"",127.0.0.1,1900,***,0,"2023-11-27 17:25:22 UTC",0xffffcb0d874c23d0,5884,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP4,"",127.0.0.1,64943,***,0,"2023-11-27 17:28:34 UTC",0xffffcb0d8736fb80,5884,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP4,"",192.168.206.135,1900,***,0,"2023-11-27 17:25:22 UTC",0xffffcb0d874c1c00,5884,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP4,"",192.168.206.135,64942,***,0,"2023-11-27 17:28:34 UTC",0xffffcb0d874c44a0,5884,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP6,"",fe80::d5b7:f7f7:e52c:2eb2,1900,***,0,"2023-11-27 17:25:22 UTC",0xffffcb0d874c15c0,5884,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP6,"",fe80::d5b7:f7f7:e52c:2eb2,64940,***,0,"2023-11-27 17:28:34 UTC",0xffffcb0d874c6250,5884,svchost.exe,\Device\HarddiskVolume3\Windows\System32\svchost.exe
+UDP4,"",0.0.0.0,5353,***,0,"2023-11-27 17:25:29 UTC",0xffffcb0d87546500,6032,msedge.exe,"\Device\HarddiskVolume3\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+UDP6,"",::,5353,***,0,"2023-11-27 17:25:29 UTC",0xffffcb0d87551400,6032,msedge.exe,"\Device\HarddiskVolume3\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"
+UDP4,"",192.168.206.135,63309,***,0,"2023-11-27 17:31:26 UTC",0xffffcb0d87c87370,6032,msedge.exe,"\Device\HarddiskVolume3\Program Files (x86)\Microsoft\Edge\Application\msedge.exe"

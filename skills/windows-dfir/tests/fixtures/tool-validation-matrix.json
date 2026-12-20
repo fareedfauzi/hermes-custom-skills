@@ -1,0 +1,3534 @@
+{
+  "generated": "2026-12-15",
+  "host": "<DFIR_HOSTNAME> (SSH <USER>@<DFIR_TAILSCALE_IP> via dfir-pc)",
+  "inventory_count": 108,
+  "card_count": 108,
+  "path_metadata_checked": 160,
+  "probe_count": 98,
+  "note": "Phase 4D validation: safe help/version/source probes and path metadata only. Synthetic-file processing validated: Strings, TrID, hashdeep, ssdeep, ripgrep. No real evidence, no live collection/scanning, no tools installed.",
+  "full_captures_file": "/root/dfir-audit/windows-dfir-tool-help-captures.json",
+  "tools": [
+    {
+      "tool": "KAPE",
+      "category": "01-Evidence-Collection-and-Triage",
+      "card": "references/tools/01-Evidence-Collection-and-Triage/KAPE.md",
+      "inventory_version": "1.3.0.2",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\KAPE\\kape.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.3.0.2",
+          "product_version": "1.3.0.2"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\KAPE",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\KAPE\\kape.exe",
+          "args": [
+            "--help"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 5736,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "KAPE version 1.3.0.2 Author: Eric Zimmerman (kape@kroll.com)\r\n\r\n\ttsource\t\tTarget source drive to copy files from (C, D:, or F:\\ for example)\n\ttarget\t\tTarget configuration to use\n\ttdest\t\tDestination directory to copy files to. If --vhdx, --vhd or --zip is set, files will end up in VHD(X) container or zip file\n\ttlist\t\tList available Targets. Use . for Targets directory or name of subdirectory under Targets.\n\ttdetail\t\tDump Target file details\n\ttflush\t\tDelete all files in 'tdest' prior to collection\n\ttvars\t\tProvide a list of key:value pairs to be used for variable replacement in Targets. Ex: --tva"
+        }
+      ]
+    },
+    {
+      "tool": "Velociraptor",
+      "category": "01-Evidence-Collection-and-Triage",
+      "card": "references/tools/01-Evidence-Collection-and-Triage/Velociraptor.md",
+      "inventory_version": "0.77.4",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Velociraptor\\velociraptor.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "0.77.4.0",
+          "product_version": "0.77.4.0"
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Velociraptor\\velociraptor.exe",
+          "args": [
+            "version"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 143,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "name: velociraptor\nversion: 0.77.4\ncommit: f48c1eb21\nbuild_time: \"2026-11-23T00:39:32Z\"\ncompiler: go1.27.2\nsystem: windows\narchitecture: amd64"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Velociraptor\\velociraptor.exe",
+          "args": [
+            "--help"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 0,
+          "stderr_len": 3705,
+          "note": "",
+          "output_excerpt": "usage: velociraptor [<flags>] <command> [<args> ...]\n\nAn advanced incident response and monitoring agent.\n\nFlags:\n  -h, --[no-]help                Show context-sensitive help (also try\n                                 --help-long and --help-man).\n      --remap=REMAP              A remapping configuration file for dead disk\n                                 analysis.\n      --[no-]nobanner            Suppress the Velociraptor banner\n      --org=ORG                  Org ID to show\n      --[no-]debug               Enables debug and profile server.\n      --debug_port=6060          Port for the debug"
+        }
+      ]
+    },
+    {
+      "tool": "FTK Imager",
+      "category": "01-Evidence-Collection-and-Triage",
+      "card": "references/tools/01-Evidence-Collection-and-Triage/FTK-Imager.md",
+      "inventory_version": "4.7.1.2",
+      "readiness": "NEEDS_COMMAND_DOCUMENTATION",
+      "verification_level": "path/version verified only (CLI command documentation missing; GUI not launched)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\FTK Imager\\FTK Imager.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "4.7.1.2",
+          "product_version": "4.7.1.2"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\FTK Imager",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "WinPmem",
+      "category": "01-Evidence-Collection-and-Triage",
+      "card": "references/tools/01-Evidence-Collection-and-Triage/WinPmem.md",
+      "inventory_version": "1.6.2",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Inquisitor\\bin\\winpmem_1.6.2.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Inquisitor\\bin\\winpmem_1.6.2.exe",
+          "args": [
+            "--help"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 4294967295,
+          "stdout_len": 1192,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Winpmem - A memory imager for windows.\r\nCopyright Michael Cohen (scudette@gmail.com) 2012-2014.\r\n\r\nVersion 1.6.2 Oct 23 2014\r\nUsage:\r\n  D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Inquisitor\\bin\\winpmem_1.6.2.exe [option] [output path]\r\n\r\nOption:\r\n  -l    Load the driver and exit.\r\n  -u    Unload the driver and exit.\r\n  -d [filename]\r\n        Extract driver to this file (Default use random name).\r\n  -h    Display this help.\r\n  -w    Turn on write mode.\r\n  -0    Use MmMapIoSpace method.\r\n  -1    Use \\\\Device\\PhysicalMemory method (Default for 32bit OS).\r\n  -2    Use PTE remapping (AMD64 onl"
+        }
+      ]
+    },
+    {
+      "tool": "DumpIt",
+      "category": "01-Evidence-Collection-and-Triage",
+      "card": "references/tools/01-Evidence-Collection-and-Triage/DumpIt.md",
+      "inventory_version": "UNKNOWN",
+      "readiness": "EXCLUDED_BY_USER",
+      "verification_level": "excluded \u2014 no executable/path or commands verified",
+      "paths": [],
+      "probes": []
+    },
+    {
+      "tool": "Magnet RAM Capture",
+      "category": "01-Evidence-Collection-and-Triage",
+      "card": "references/tools/01-Evidence-Collection-and-Triage/Magnet-RAM-Capture.md",
+      "inventory_version": "1.2.0",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\MRCv120.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.02",
+          "product_version": "1.02"
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "Magnet RESPONSE",
+      "category": "01-Evidence-Collection-and-Triage",
+      "card": "references/tools/01-Evidence-Collection-and-Triage/Magnet-RESPONSE.md",
+      "inventory_version": "UNKNOWN",
+      "readiness": "EXCLUDED_BY_USER",
+      "verification_level": "excluded \u2014 no executable/path or commands verified",
+      "paths": [],
+      "probes": []
+    },
+    {
+      "tool": "DFIR ORC",
+      "category": "01-Evidence-Collection-and-Triage",
+      "card": "references/tools/01-Evidence-Collection-and-Triage/DFIR-ORC.md",
+      "inventory_version": "v10.4.1",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\DFIR-ORC\\DFIR-ORC_x64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "v10.4.1-x64-xp",
+          "product_version": "v10.4.1-x64-xp"
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\DFIR-ORC\\DFIR-ORC_x64.exe",
+          "args": [
+            "/?"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 4294967295,
+          "stdout_len": 1061,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "DFIR-ORC.exe v10.4.1-x64-xp\n\nUsage: DFIR-ORC.exe <ToolName> <Tool Arguments>\n\n    \nAvailable tools are:\n\n        GetThis:                          Sample collection\n        NTFSInfo:                         NTFS File system enumeration\n        USNInfo:                          USN Journal enumeration\n        WolfLauncher:                     DFIR-ORC command scheduler\n        FastFind:                         IOC Finder\n        ObjInfo:                          Collect meta-data information about NT named objects\n        GetSamples:                       Automate low hanging fruit sample colle"
+        }
+      ]
+    },
+    {
+      "tool": "Triager",
+      "category": "01-Evidence-Collection-and-Triage",
+      "card": "references/tools/01-Evidence-Collection-and-Triage/Triager.md",
+      "inventory_version": "0.0.3",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Triager\\Triager.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        },
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Triager",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Triager\\Triager.exe",
+          "args": [
+            "--help"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 4288,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "usage: Triager.exe [-h] [-V] [--workers WORKERS] [-d DIR] [--search SEARCH]\r\n                   [--find-iocs FIND_IOCS] [--save-iocs SAVE_IOCS]\r\n                   [--search-case-sensitive]\r\n                   [--search-max-hits SEARCH_MAX_HITS] [-z ZIP]\r\n                   [--profile {aralez,uac,velociraptor}] [-c CONFIG]\r\n                   [--root ROOT] [-o OUTPUT] [--compress] [--skip-large-files]\r\n                   [--max-file-size-mb MAX_FILE_SIZE_MB]\r\n                   [--exclude-parser NAME] [--list-parsers] [--update] [--web]\r\n                   [--port PORT] [--host HOST] [--no-bro"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Triager\\Triager.exe",
+          "args": [
+            "--version"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 58,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Triager 0.0.3 by Cristian Souza (cristianmsbr@gmail.com)"
+        }
+      ]
+    },
+    {
+      "tool": "SysinternalsSuite",
+      "category": "01-Evidence-Collection-and-Triage",
+      "card": "references/tools/01-Evidence-Collection-and-Triage/SysinternalsSuite.md",
+      "inventory_version": "bundled suite",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "path-verified only (no invocation verified)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "Inquisitor",
+      "category": "01-Evidence-Collection-and-Triage",
+      "card": "references/tools/01-Evidence-Collection-and-Triage/Inquisitor.md",
+      "inventory_version": "UNKNOWN",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "source-inspected (script parameter block/help comment read; script not executed)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Inquisitor\\inquisitor.ps1",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        },
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Inquisitor",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Inquisitor\\inquisitor.ps1",
+          "args": [],
+          "kind": "script_read",
+          "status": "read_ok",
+          "returncode": null,
+          "stdout_len": null,
+          "stderr_len": null,
+          "note": "",
+          "source_excerpt": "\ufeff\r\n<#\r\n\r\n.SYNOPSIS\r\n    \u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2593\u2592\r\n    \u2593                                                                                              \u2592\r\n    \u2593    ######\\                               ##\\           ##\\   ##\\                             \u2592 \r\n    \u2593    \\_##  _|                              \\__|          \\__|  ## |  "
+        }
+      ]
+    },
+    {
+      "tool": "Autopsy",
+      "category": "02-Disk-Forensics",
+      "card": "references/tools/02-Disk-Forensics/Autopsy.md",
+      "inventory_version": "4.22.1 (also 4.21.0 installed)",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "C:\\Program Files\\Autopsy-4.22.1\\bin\\autopsy64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        },
+        {
+          "path": "C:\\Program Files\\Autopsy-4.22.1",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "The Sleuth Kit",
+      "category": "02-Disk-Forensics",
+      "card": "references/tools/02-Disk-Forensics/The-Sleuth-Kit.md",
+      "inventory_version": "4.15.0",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\02-Disk-Forensics\\The-Sleuth-Kit\\bin\\mmls.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\02-Disk-Forensics\\The-Sleuth-Kit\\bin\\mmls.exe",
+          "args": [
+            "-V"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 27,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "The Sleuth Kit ver 4.15.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\02-Disk-Forensics\\The-Sleuth-Kit\\bin\\mmls.exe",
+          "args": [],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 1,
+          "stdout_len": 0,
+          "stderr_len": 848,
+          "note": "no args usage",
+          "output_excerpt": "Missing image name\r\nusage: D:\\DFIR-Tools\\02-Disk-Forensics\\The-Sleuth-Kit\\bin\\mmls.exe [-i imgtype] [-b dev_sector_size] [-o imgoffset] [-BrvV] [-aAmM] [-t vstype] image [images]\r\n\t-t vstype: The type of volume system (use '-t list' for list of supported types)\r\n\t-i imgtype: The format of the image file (use '-i list' for list supported types)\r\n\t-b dev_sector_size: The size (in bytes) of the device sectors\r\n\t-o imgoffset: Offset to the start of the volume that contains the partition system (in sectors)\r\n\t-B: print the rounded length in bytes\r\n\t-r: recurse and look for other partition tables in"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\02-Disk-Forensics\\The-Sleuth-Kit\\bin\\fls.exe",
+          "args": [
+            "-V"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 27,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "The Sleuth Kit ver 4.15.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\02-Disk-Forensics\\The-Sleuth-Kit\\bin\\fsstat.exe",
+          "args": [
+            "-V"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 27,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "The Sleuth Kit ver 4.15.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\02-Disk-Forensics\\The-Sleuth-Kit\\bin\\icat.exe",
+          "args": [
+            "-V"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 27,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "The Sleuth Kit ver 4.15.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\02-Disk-Forensics\\The-Sleuth-Kit\\bin\\img_stat.exe",
+          "args": [
+            "-V"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 27,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "The Sleuth Kit ver 4.15.0"
+        }
+      ]
+    },
+    {
+      "tool": "bulk_extractor",
+      "category": "02-Disk-Forensics",
+      "card": "references/tools/02-Disk-Forensics/bulk_extractor.md",
+      "inventory_version": "2.2.0",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\02-Disk-Forensics\\bulk_extractor\\bulk_extractor64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\02-Disk-Forensics\\bulk_extractor\\bulk_extractor64.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 1,
+          "stdout_len": 8989,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "bulk_extractor version 2.2.0: A high-performance flexible digital forensics program.\nUsage:\n  bulk_extractor [OPTION...] image_name\n\n  -A, --offset_add arg          Offset added (in bytes) to feature locations \n                                (default: 0)\n  -b, --banner_file arg         Path of file whose contents are prepended to \n                                top of all feature files\n  -C, --context_window arg      Size of context window reported in bytes \n                                (default: 16)\n  -d, --debug                   enable debug-level diagnostic logging\n  -E, --enable_excl"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\02-Disk-Forensics\\bulk_extractor\\bulk_extractor64.exe",
+          "args": [
+            "-V"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 21,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "bulk_extractor 2.2.0"
+        }
+      ]
+    },
+    {
+      "tool": "Arsenal Image Mounter",
+      "category": "02-Disk-Forensics",
+      "card": "references/tools/02-Disk-Forensics/Arsenal-Image-Mounter.md",
+      "inventory_version": "3.10.257",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\02-Disk-Forensics\\Arsenal-Image-Mounter\\ArsenalImageMounter.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "3.10.257",
+          "product_version": "3.10"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\02-Disk-Forensics\\Arsenal-Image-Mounter",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\02-Disk-Forensics\\Arsenal-Image-Mounter\\aim_cli.exe",
+          "args": [
+            "--help"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 1,
+          "stdout_len": 2559,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "aim_cli\r\n\r\nArsenal Image Mounter CLI (AIM CLI) - an integrated command line interface to\r\n    the Arsenal Image Mounter virtual SCSI miniport driver.\r\n\r\nBefore using AIM CLI, please see readme_cli.txt and \"Arsenal Recon - End User\r\n    License Agreement.txt\" for detailed usage and license information.\r\n\r\nPlease note: AIM CLI should be run with administrative privileges. If you would\r\n    like to use AIM CLI to interact with EnCase (E01 and Ex01), AFF4 forensic\r\n    disk images or QEMU Qcow images, you must make the Libewf (libewf.dll),\r\n    LibAFF4 (libaff4.dll) and Libqcow (libqcow.dll) libra"
+        }
+      ]
+    },
+    {
+      "tool": "OSFMount",
+      "category": "02-Disk-Forensics",
+      "card": "references/tools/02-Disk-Forensics/OSFMount.md",
+      "inventory_version": "3.3.1000.0",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "C:\\Program Files\\OSFMount",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "C:\\Program Files\\OSFMount\\OSFMount.com",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 4294967295,
+          "stdout_len": 0,
+          "stderr_len": 5910,
+          "note": "",
+          "output_excerpt": "PassMark OSFMount Command Line Interface.\r\r\nFor copyrights and credits, type osfmount --version\r\r\n\r\nSyntax:\r\r\nosfmount -a -t type -m mountpoint [-n] [-o opt1[,opt2 ...]] [-f|-F file]\r\r\n       [-s size] [-b offset] [-v partition]\r\r\nosfmount -d|-D [-m mountpoint]\r\r\nosfmount -l [-m mountpoint]\r\r\n\r\n-a      Mount a virtual disk.\r\r\n\r\n-d      Dismount a virtual disk.\r\r\n-D      Force dismount a virtual disk.\r\r\n\r\n-t type\r\r\n        Select the backingstore for the virtual disk.\r\r\n\r\n   vm      Virtual disk is backed by virtual memory (ie. RAM disk).\r\r\n           If -f is specified, that file is pre-loaded"
+        },
+        {
+          "path": "C:\\Program Files\\OSFMount\\OSFMount.com",
+          "args": [
+            "--version"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 2205,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "PassMark OSFMount Command Line Interface.\r\nVersion V3.3 (Build 1000) - (Compiled Aug 11 2026)\r\n\r\nCopyright (C) 2010-2019 PassMark Software.\r\r\n\r\nThe initial version was based on ImDisk Virtual Disk Driver, by Olof Lagerkvist(http://www.ltr-data.se).\r\r\nCopyright (C) 2004-2010 Olof Lagerkvist.\r\r\n\r\nhttp://www.ltr-data.se     olof@ltr-data.se\r\r\n\r\nPermission is hereby granted, free of charge, to any person\r\r\nobtaining a copy of this software and associated documentation\r\r\nfiles (the \"Software\"), to deal in the Software without\r\r\nrestriction, including without limitation the rights to use,\r\r\ncopy, mo"
+        }
+      ]
+    },
+    {
+      "tool": "HxD",
+      "category": "02-Disk-Forensics",
+      "card": "references/tools/02-Disk-Forensics/HxD.md",
+      "inventory_version": "2.5",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "C:\\Program Files\\HxD\\HxD.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "2.5.0.0",
+          "product_version": "2.5.0.0"
+        },
+        {
+          "path": "C:\\Program Files\\HxD",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "TestDisk",
+      "category": "02-Disk-Forensics",
+      "card": "references/tools/02-Disk-Forensics/TestDisk.md",
+      "inventory_version": "bundled (Autopsy 4.22.1)",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\photorec_exec\\bin\\testdisk_win.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "7.1",
+          "product_version": "7.1"
+        }
+      ],
+      "probes": [
+        {
+          "path": "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\photorec_exec\\bin\\testdisk_win.exe",
+          "args": [
+            "/?"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 1155,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "TestDisk 7.1, Data Recovery Utility, July 2019\nChristophe GRENIER <grenier@cgsecurity.org>\nhttps://www.cgsecurity.org\n\nUsage: testdisk [/log] [/debug] [file.dd|file.e01|device]\n       testdisk /list  [/log]   [file.dd|file.e01|device]\n       testdisk /version\n\n/log          : create a testdisk.log file\n/debug        : add debug information\n/list         : display current partitions\n\nTestDisk checks and recovers lost partitions\nIt works with :\n- BeFS (BeOS)                           - BSD disklabel (Free/Open/Net BSD)\n- CramFS, Compressed File System        - DOS/Windows FAT12, FAT16 and FAT32\n"
+        }
+      ]
+    },
+    {
+      "tool": "PhotoRec",
+      "category": "02-Disk-Forensics",
+      "card": "references/tools/02-Disk-Forensics/PhotoRec.md",
+      "inventory_version": "bundled (Autopsy 4.22.1)",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\photorec_exec\\bin\\photorec_win.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "7.1",
+          "product_version": "7.1"
+        }
+      ],
+      "probes": [
+        {
+          "path": "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\photorec_exec\\bin\\photorec_win.exe",
+          "args": [
+            "/?"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 406,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "PhotoRec 7.1, Data Recovery Utility, July 2019\nChristophe GRENIER <grenier@cgsecurity.org>\nhttps://www.cgsecurity.org\n\nUsage: photorec [/log] [/debug] [/d recup_dir] [file.dd|file.e01|device]\n       photorec /version\n\n/log          : create a photorec.log file\n/debug        : add debug information\n\nPhotoRec searches for various file formats (JPEG, Office...). It stores files\nin the recup_dir directory."
+        }
+      ]
+    },
+    {
+      "tool": "MemProcFS",
+      "category": "03-Memory-Analysis",
+      "card": "references/tools/03-Memory-Analysis/MemProcFS.md",
+      "inventory_version": "5.18.1.240",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\03-Memory-Analysis\\MemProcFS\\MemProcFS.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "5.18.1.240",
+          "product_version": "5.18.1.240"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\03-Memory-Analysis\\MemProcFS",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\03-Memory-Analysis\\MemProcFS\\MemProcFS.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 1,
+          "stdout_len": 7472,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "MemProcFS v5.18.1 COMMAND LINE REFERENCE:                                   \r\n MemProcFS may be used in stand-alone mode with support for memory dump files, \r\n local memory via winpmem driver or together with PCILeech DMA devices.        \r\n -----                                                                         \r\n MemProcFS Copyright (c) Ulf Frisk 2018-2026\r\n License: GNU Affero General Public License v3.0                               \r\n Contact information: pcileech@frizk.net                                       \r\n MemProcFS:    https://github.com/ufrisk/MemProcFS                     "
+        }
+      ]
+    },
+    {
+      "tool": "MemProcFS-Analyzer",
+      "category": "03-Memory-Analysis",
+      "card": "references/tools/03-Memory-Analysis/MemProcFS-Analyzer.md",
+      "inventory_version": "1.3.0",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "source-inspected (script parameter block/help comment read; script not executed)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\03-Memory-Analysis\\MemProcFS-Analyzer\\MemProcFS-Analyzer.ps1",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\03-Memory-Analysis\\MemProcFS-Analyzer\\MemProcFS-Analyzer.ps1",
+          "args": [],
+          "kind": "script_read",
+          "status": "read_ok",
+          "returncode": null,
+          "stdout_len": null,
+          "stderr_len": null,
+          "note": "",
+          "source_excerpt": "\ufeff# MemProcFS-Analyzer v1.3.0\n#\n# @author:    Martin Willing\n# @copyright: Copyright (c) 2021-2026 Martin Willing. All rights reserved. Licensed under the MIT license.\n# @contact:   Any feedback or suggestions are always welcome and much appreciated - mwilling@lethal-forensics.com\n# @url:       https://lethal-forensics.com/\n# @date:      2026-11-12\n#\n#\n# \u2588\u2588\u2557     \u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2557\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2557\u2588\u2588\u2557  \u2588\u2588\u2557 \u2588\u2588\u2588\u2588\u2588\u2557 \u2588\u2588\u2557"
+        }
+      ]
+    },
+    {
+      "tool": "Volatility 3",
+      "category": "03-Memory-Analysis",
+      "card": "references/tools/03-Memory-Analysis/Volatility-3.md",
+      "inventory_version": "2.26.2",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "C:\\Users\\<USER>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\vol.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "C:\\Users\\<USER>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\vol.exe",
+          "args": [
+            "--help"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 27095,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Volatility 3 Framework 2.26.2\r\nusage: vol.exe [-h] [-c CONFIG] [--parallelism [{processes,threads,off}]]\r\n               [-e EXTEND] [-p PLUGIN_DIRS] [-s SYMBOL_DIRS] [-v] [-l LOG]\r\n               [-o OUTPUT_DIR] [-q] [-r RENDERER] [-f FILE] [--write-config]\r\n               [--save-config SAVE_CONFIG] [--clear-cache]\r\n               [--cache-path CACHE_PATH] [--offline | -u URL]\r\n               [--filters FILTERS] [--hide-columns [HIDE_COLUMNS ...]]\r\n               [--single-location SINGLE_LOCATION] [--stackers [STACKERS ...]]\r\n               [--single-swap-locations [SINGLE_SWAP_LOCATIONS .."
+        },
+        {
+          "path": "C:\\Users\\<USER>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\vol.exe",
+          "args": [
+            "windows.pslist",
+            "--help"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 471,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Volatility 3 Framework 2.26.2\r\nusage: vol.exe windows.pslist.PsList [-h] [--physical] [--pid [PID ...]]\r\n                                     [--dump]\r\n\r\nLists the processes present in a particular windows memory image.\r\n\r\noptions:\r\n  -h, --help       show this help message and exit\r\n  --physical       Display physical offsets instead of virtual\r\n  --pid [PID ...]  Process ID to include (all other processes are excluded)\r\n  --dump           Extract listed processes"
+        }
+      ]
+    },
+    {
+      "tool": "Volatility Workbench",
+      "category": "03-Memory-Analysis",
+      "card": "references/tools/03-Memory-Analysis/Volatility-Workbench.md",
+      "inventory_version": "3.0.1006.0",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\03-Memory-Analysis\\VolatilityWorkbench\\VolatilityWorkbench.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "3.0.1006.0",
+          "product_version": "3.0.1006.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\03-Memory-Analysis\\VolatilityWorkbench",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "Strings",
+      "category": "03-Memory-Analysis",
+      "card": "references/tools/03-Memory-Analysis/Strings.md",
+      "inventory_version": "Sysinternals (bundled); GNU binutils (msys64)",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "synthetic-processing-validated + invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\strings64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "2.54",
+          "product_version": "2.54"
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\strings64.exe",
+          "args": [
+            "-accepteula",
+            "-n",
+            "6",
+            "D:\\DFIR-Cases\\_validation\\phase4c-20261215\\synthetic_sources\\synthetic_small.bin"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 211,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Strings v2.54 - Search for ANSI and Unicode strings in binary images.\r\nCopyright (C) 1999-2021 Mark Russinovich\r\nSysinternals - www.sysinternals.com\r\n\r\nSYNTHETIC-SMALL-COPY-A\r\no4tBg]\r\n$$L=?_\r\ndcwL+C\\\r\nAb9F9d"
+        }
+      ]
+    },
+    {
+      "tool": "MFTECmd",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/MFTECmd.md",
+      "inventory_version": "1.2.2.1",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\MFTECmd.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.2.2.1",
+          "product_version": "1.2.2.1"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\MFTECmd.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 3829,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Description:\r\n  MFTECmd version 1.2.2.1\r\n  \r\n  Author: Eric Zimmerman (saericzimmerman@gmail.com)\r\n  https://github.com/EricZimmerman/MFTECmd\r\n  \r\n  Examples: MFTECmd.exe -f \"C:\\Temp\\SomeMFT\" --csv \"c:\\temp\\out\" --csvf MyOutputFile.csv\r\n  \t    MFTECmd.exe -f \"C:\\Temp\\SomeMFT\" --csv \"c:\\temp\\out\"\r\n  \t    MFTECmd.exe -f \"C:\\Temp\\SomeMFT\" --json \"c:\\temp\\jsonout\"\r\n  \t    MFTECmd.exe -f \"C:\\Temp\\SomeMFT\" --body \"c:\\temp\\bout\" --bdl c\r\n  \t    MFTECmd.exe -f \"C:\\Temp\\SomeMFT\" --de 5-5\r\n  \t    MFTECmd.exe -f \"c:\\temp\\SomeJ\" --csv c:\\temp\r\n  \t    MFTECmd.exe -f \"c:\\temp\\SomeBoot\"\r\n  \t    MFTECmd.exe -"
+        }
+      ]
+    },
+    {
+      "tool": "PECmd",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/PECmd.md",
+      "inventory_version": "bundled (2023 suite)",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\PECmd.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.5.0.0",
+          "product_version": "1.5.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\PECmd.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 2468,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Description:\r\n  PECmd version 1.5.0.0\r\n  \r\n  Author: Eric Zimmerman (saericzimmerman@gmail.com)\r\n  https://github.com/EricZimmerman/PECmd\r\n  \r\n  Examples: PECmd.exe -f \"C:\\Temp\\CALC.EXE-3FBEF7FD.pf\"\r\n  \t    PECmd.exe -f \"C:\\Temp\\CALC.EXE-3FBEF7FD.pf\" --json \"D:\\jsonOutput\" --jsonpretty\r\n  \t    PECmd.exe -d \"C:\\Temp\" -k \"system32, fonts\"\r\n  \t    PECmd.exe -d \"C:\\Temp\" --csv \"c:\\temp\" --csvf foo.csv --json c:\\temp\\json\r\n  \t    PECmd.exe -d \"C:\\Windows\\Prefetch\"\r\n  \t \r\n  \t    Short options (single letter) are prefixed with a single dash. Long commands are prefixed with two dashes\r\n\r\nUsage:\r\n  PEC"
+        }
+      ]
+    },
+    {
+      "tool": "AmcacheParser",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/AmcacheParser.md",
+      "inventory_version": "bundled (2023 suite)",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\AmcacheParser.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.5.1.0",
+          "product_version": "1.5.1.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\AmcacheParser.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 1917,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Description:\r\n  AmcacheParser version 1.5.1.0\r\n  \r\n  Author: Eric Zimmerman (saericzimmerman@gmail.com)\r\n  https://github.com/EricZimmerman/AmcacheParser\r\n  \r\n  Examples: AmcacheParser.exe -f \"C:\\Temp\\amcache\\AmcacheWin10.hve\" --csv C:\\temp\r\n  \t    AmcacheParser.exe -f \"C:\\Temp\\amcache\\AmcacheWin10.hve\" -i --csv C:\\temp --csvf foo.csv\r\n  \t    AmcacheParser.exe -f \"C:\\Temp\\amcache\\AmcacheWin10.hve\" -w \"c:\\temp\\whitelist.txt\" --csv C:\\temp\r\n  \t\r\n  \t    Short options (single letter) are prefixed with a single dash. Long commands are prefixed with two dashes\r\n\r\nUsage:\r\n  AmcacheParser [options]\r\n\r"
+        }
+      ]
+    },
+    {
+      "tool": "AppCompatCacheParser",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/AppCompatCacheParser.md",
+      "inventory_version": "bundled (2023 suite)",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\AppCompatCacheParser.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.5.0.0",
+          "product_version": "1.5.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\AppCompatCacheParser.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 1582,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Description:\r\n  AppCompatCache Parser version 1.5.0.0\r\n  \r\n  Author: Eric Zimmerman (saericzimmerman@gmail.com)\r\n  https://github.com/EricZimmerman/AppCompatCacheParser\r\n  \r\n  Examples: AppCompatCacheParser.exe --csv c:\\temp -t -c 2\r\n  \t    AppCompatCacheParser.exe --csv c:\\temp --csvf results.csv\r\n  \t \r\n  \t    Short options (single letter) are prefixed with a single dash. Long commands are prefixed with two dashes\r\n  \r\n\r\nUsage:\r\n  AppCompatCacheParser [options]\r\n\r\nOptions:\r\n  -f <f>                  Full path to SYSTEM hive to process. If this option is not specified, the live Registry will b"
+        }
+      ]
+    },
+    {
+      "tool": "RECmd",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/RECmd.md",
+      "inventory_version": "bundled (2023 suite)",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\RECmd\\RECmd.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "2.0.0.0",
+          "product_version": "2.0.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\RECmd\\RECmd.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 3267,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Description:\r\n  RECmd version 2.0.0.0\r\n  \r\n  Author: Eric Zimmerman (saericzimmerman@gmail.com)\r\n  https://github.com/EricZimmerman/RECmd\r\n  \r\n  Note: Enclose all strings containing spaces (and all RegEx) with double quotes\r\n  \r\n  Example: RECmd.exe --f \"C:\\Temp\\UsrClass 1.dat\" --sk URL --recover false --nl\r\n  \t     RECmd.exe --f \"D:\\temp\\UsrClass 1.dat\" --regex --sv \"(App|Display)Name\"\r\n\r\nUsage:\r\n  RECmd [options]\r\n\r\nOptions:\r\n  -d <d>               Directory to look for hives (recursively). -f or -d is required\r\n  -f <f>               Hive to search. -f or -d is required\r\n  --kn <kn>        "
+        }
+      ]
+    },
+    {
+      "tool": "RBCmd",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/RBCmd.md",
+      "inventory_version": "bundled (2023 suite)",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\RBCmd.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.5.0.0",
+          "product_version": "1.5.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\RBCmd.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 1381,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Description:\r\n  RBCmd version 1.5.0.0\r\n  \r\n  Author: Eric Zimmerman (saericzimmerman@gmail.com)\r\n  https://github.com/EricZimmerman/RBCmd\r\n  \r\n  Examples: RBCmd.exe -f \"C:\\Temp\\INFO2\"\r\n  \t    RBCmd.exe -f \"C:\\Temp\\$I3VPA17\" --csv \"D:\\csvOutput\" \r\n  \t    RBCmd.exe -d \"C:\\Temp\" --csv \"c:\\temp\" \r\n  \t \r\n  \t    Short options (single letter) are prefixed with a single dash. Long commands are prefixed with two dashes\r\n  \r\n\r\nUsage:\r\n  RBCmd [options]\r\n\r\nOptions:\r\n  -d <d>          Directory to recursively process. Either this or -f is required\r\n  -f <f>          File to process. Either this or -d is r"
+        }
+      ]
+    },
+    {
+      "tool": "LECmd",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/LECmd.md",
+      "inventory_version": "bundled (2023 suite)",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\LECmd.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.5.0.0",
+          "product_version": "1.5.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\LECmd.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 2389,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Description:\r\n  LECmd version 1.5.0.0\r\n  \r\n  Author: Eric Zimmerman (saericzimmerman@gmail.com)\r\n  https://github.com/EricZimmerman/LECmd\r\n  \r\n  Examples: LECmd.exe -f \"C:\\Temp\\foobar.lnk\"\r\n  \t    LECmd.exe -f \"C:\\Temp\\somelink.lnk\" --json \"D:\\jsonOutput\" --pretty\r\n  \t    LECmd.exe -d \"C:\\Temp\" --csv \"c:\\temp\" --html c:\\temp --xml c:\\temp\\xml -q\r\n  \t    LECmd.exe -f \"C:\\Temp\\some other link.lnk\" --nid --neb \r\n  \t    LECmd.exe -d \"C:\\Temp\" --all\r\n  \t\r\n  \t    Short options (single letter) are prefixed with a single dash. Long commands are prefixed with two dashes\r\n  \r\n\r\nUsage:\r\n  LECmd [options]"
+        }
+      ]
+    },
+    {
+      "tool": "JLECmd",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/JLECmd.md",
+      "inventory_version": "bundled (2023 suite)",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\JLECmd.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.5.0.0",
+          "product_version": "1.5.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\JLECmd.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 2812,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Description:\r\n  JLECmd version 1.5.0.0\r\n  \r\n  Author: Eric Zimmerman (saericzimmerman@gmail.com)\r\n  https://github.com/EricZimmerman/JLECmd\r\n  \r\n  Examples: JLECmd.exe -f \"C:\\Temp\\f01b4d95cf55d32a.customDestinations-ms\" --mp\r\n  \t  JLECmd.exe -f \"C:\\Temp\\f01b4d95cf55d32a.automaticDestinations-ms\" --json \"D:\\jsonOutput\" --jsonpretty\r\n  \t  JLECmd.exe -d \"C:\\CustomDestinations\" --csv \"c:\\temp\" --html \"c:\\temp\" -q\r\n  \t  JLECmd.exe -d \"C:\\Users\\e\\AppData\\Roaming\\Microsoft\\Windows\\Recent\" --dt \"ddd yyyy MM dd HH:mm:ss.fff\" \r\n  \t\r\n  \t  Short options (single letter) are prefixed with a single dash. Lon"
+        }
+      ]
+    },
+    {
+      "tool": "SQLECmd",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/SQLECmd.md",
+      "inventory_version": "bundled (2023 suite)",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\SQLECmd\\SQLECmd.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.0.0.0",
+          "product_version": "1.0.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\SQLECmd\\SQLECmd.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 1677,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Description:\r\n  SQLECmd version 1.0.0.0\r\n  \r\n  Author: Eric Zimmerman (saericzimmerman@gmail.com)\r\n  https://github.com/EricZimmerman/SQLECmd\r\n  \r\n  Examples: SQLECmd.exe -f \"C:\\Temp\\someFile.db\" --csv \"c:\\temp\\out\" \r\n  \t    SQLECmd.exe -d \"C:\\Temp\\\" --csv \"c:\\temp\\out\"\r\n  \t    SQLECmd.exe -d \"C:\\Temp\\\" --hunt --csv \"c:\\temp\\out\"\r\n  \t \r\n  \t    Short options (single letter) are prefixed with a single dash. Long commands are prefixed with two dashes\r\n\r\nUsage:\r\n  SQLECmd [options]\r\n\r\nOptions:\r\n  -f <f>          File to process. This or -d is required\r\n  -d <d>          Directory to process that c"
+        }
+      ]
+    },
+    {
+      "tool": "SBECmd",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/SBECmd.md",
+      "inventory_version": "bundled (2023 suite)",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\SBECmd.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "2.0.0.0",
+          "product_version": "2.0.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\SBECmd.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 1573,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Description:\r\n  SBECmd version 2.0.0.0\r\n  \r\n  Author: Eric Zimmerman (saericzimmerman@gmail.com)\r\n  https://github.com/EricZimmerman\r\n  \r\n  Examples: SBECmd.exe -d c:\\temp\\hives --csv c:\\temp\\sbeout\r\n  \t    SBECmd.exe -d c:\\temp\\hives --csv c:\\temp\\sbeout --tz \"US Eastern Standard Time\"\r\n  \t    SBECmd.exe -d c:\\temp\\hives --csv c:\\temp\\sbeout --dedupe\r\n  \t \r\n  \t    Short options (single letter) are prefixed with a single dash. Long commands are prefixed with two dashes\r\n  \r\n\r\nUsage:\r\n  SBECmd [options]\r\n\r\nOptions:\r\n  -d <d>          Directory to look for registry hives. This or -l is required\r"
+        }
+      ]
+    },
+    {
+      "tool": "SrumECmd",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/SrumECmd.md",
+      "inventory_version": "bundled (2023 suite)",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\SrumECmd.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "0.5.1.0",
+          "product_version": "0.5.1.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\SrumECmd.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 1435,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Description:\r\n  SrumECmd version 0.5.1.0\r\n  \r\n  Author: Eric Zimmerman (saericzimmerman@gmail.com)\r\n  https://github.com/EricZimmerman/Srum\r\n  \r\n  Examples: SrumECmd.exe -f \"C:\\Temp\\SRUDB.dat\" -r \"C:\\Temp\\SOFTWARE\" --csv \"C:\\Temp\\\" \r\n  \t    SrumECmd.exe -f \"C:\\Temp\\SRUDB.dat\" --csv \"c:\\temp\"\r\n  \t    SrumECmd.exe -d \"C:\\Temp\" --csv \"c:\\temp\"\r\n  \t \r\n  \t    Short options (single letter) are prefixed with a single dash. Long commands are prefixed with two dashes\r\n  \r\n\r\nUsage:\r\n  SrumECmd [options]\r\n\r\nOptions:\r\n  -f <f>                  SRUDB.dat file to parse\r\n  -r <r>                  SOFTWARE hi"
+        }
+      ]
+    },
+    {
+      "tool": "WxTCmd",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/WxTCmd.md",
+      "inventory_version": "bundled (2023 suite)",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\WxTCmd.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "0.6.0.0",
+          "product_version": "0.6.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\WxTCmd.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 791,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "WxTCmd version 0.6.0.0\r\n\r\nAuthor: Eric Zimmerman (saericzimmerman@gmail.com)\r\nhttps://github.com/EricZimmerman/WxTCmd\r\n\r\n\tf\t\tFile to process. Required\n\tcsv\t\tDirectory to save CSV formatted results to. Be sure to include the full path in double quotes\n\tdt\t\tThe custom date/time format to use when displaying timestamps. See https://goo.gl/CNVq0k for options. Default is: yyyy-MM-dd HH:mm:ss\n\r\nExamples: WxTCmd.exe -f \"C:\\Users\\eric\\AppData\\Local\\ConnectedDevicesPlatform\\L.eric\\ActivitiesCache.db\" --csv c:\\temp\r\n\t \r\n\t  Database files are typically found at 'C:\\Users\\<profile>\\AppData\\Local\\Connected"
+        }
+      ]
+    },
+    {
+      "tool": "RLA",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/RLA.md",
+      "inventory_version": "bundled (2023 suite)",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\rla.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "2.0.0.0",
+          "product_version": "2.0.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\rla.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 1070,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Description:\r\n  rla version 2.0.0.0\r\n  \r\n  Author: Eric Zimmerman (saericzimmerman@gmail.com)\r\n  https://github.com/EricZimmerman/RECmd\r\n  \r\n  Note: Enclose all strings containing spaces with double quotes\r\n  \r\n  Example: rla.exe -f \"C:\\Temp\\UsrClass 1.dat\" --out C:\\temp\r\n  \t   rla.exe -d \"D:\\temp\\\" --out c:\\temp\r\n  \r\n\r\nUsage:\r\n  rla [options]\r\n\r\nOptions:\r\n  -f <f>          Hive to process. -f or -d is required\r\n  -d <d>          Directory to look for hives (recursively). -f or -d is required\r\n  --out <out>     Directory to save updated hives to. Only dirty hives with logs applied will end up "
+        }
+      ]
+    },
+    {
+      "tool": "RegRipper",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/RegRipper.md",
+      "inventory_version": "3.0 (master, 2024 build)",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\RegRipper3.0-master\\rr.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.0.0.0",
+          "product_version": ""
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\RegRipper3.0-master",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\RegRipper3.0-master\\rr.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "timeout",
+          "returncode": null,
+          "stdout_len": null,
+          "stderr_len": null,
+          "note": ""
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\RegRipper3.0-master\\rip.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 1427,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Rip v.3.0 - CLI RegRipper tool\t\r\nRip [-r Reg hive file] [-f profile] [-p plugin] [options]\r\nParse Windows Registry files, using either a single module, or a profile.\r\n\r\nNOTE: This tool does NOT automatically process Registry transaction logs! The tool \r\ndoes check to see if the hive is dirty, but does not automatically process the\r\ntransaction logs.  If you need to incorporate transaction logs, please consider \r\nusing yarp + registryFlush.py, or rla.exe from Eric Zimmerman.\r\n\r\n  -r [hive] .........Registry hive file to parse\r\n  -d ................Check to see if the hive is dirty \r\n  -g ......"
+        }
+      ]
+    },
+    {
+      "tool": "Registry Explorer",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/Registry-Explorer.md",
+      "inventory_version": "bundled (2023 suite)",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\RegistryExplorer\\RegistryExplorer.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.6.0.0",
+          "product_version": "1.6.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "ShellBags Explorer",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/ShellBags-Explorer.md",
+      "inventory_version": "bundled (2023 suite)",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\ShellBagsExplorer\\ShellBagsExplorer.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.4.0.0",
+          "product_version": "1.4.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "Juntei",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/Juntei.md",
+      "inventory_version": "1.3.1",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Juntei\\juntei-1.3.1-win-x64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.3.1",
+          "product_version": "1.3.1"
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Juntei\\juntei-1.3.1-win-x64.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 1040,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "\u001b[0m\u001b[38;2;0;255;0m\n  \u250f\u2533\u2513 \u250f\u2533\u2501\u2513 \u250f\u2533\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2533\u2501\u2501\u2513\n  \u2503\u2503\u2503 \u2503\u2503 \u2517\u2513\u2503\u2503\u250f\u2513\u250f\u2513\u2503\u250f\u2501\u2501\u253b\u2513\u250f\u251b\n  \u2503\u2503\u2503 \u2503\u2503\u250f\u2513\u2517\u251b\u2523\u251b\u2503\u2503\u2517\u252b\u2517\u2501\u2501\u2513\u2503\u2503\n\u250f\u2513\u2503\u2503\u2503 \u2503\u2503\u2503\u2517\u2513 \u2503 \u2503\u2503 \u2503\u250f\u2501\u2501\u251b\u2503\u2503\n\u2503\u2517\u251b\u2503\u2517\u2501\u251b\u2503\u2503 \u2503 \u2503 \u2503\u2503 \u2503\u2517\u2501\u2501\u2533\u251b\u2517\u2513\n\u2517\u2501\u2501\u253b\u2501\u2501\u2501\u253b\u251b \u2517\u2501\u251b \u2517\u251b \u2517\u2501\u2501\u2501\u253b\u2501\u2501\u251b\n   by Yamato Security\n\n\u001b[0mVersion: 1.3.1 (IIS Armageddon Release)\n\nUsage: juntei <COMMAND>\n\nCommands:\n  auto-parse          Discover and parse Windows evidence\n  carve-evtx          Carve event-log chunks from disk images and memory\n  help                Print this message or the help of the given subcommand(s)\n  mount               Mount a VHDX or E01 disk image read-only (FUSE)\n  parse-ese           Parse ESE databases\n"
+        }
+      ]
+    },
+    {
+      "tool": "AppCompatProcessor",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/AppCompatProcessor.md",
+      "inventory_version": "master (2026-12-15)",
+      "readiness": "NEEDS_DEPENDENCY_RESOLUTION",
+      "verification_level": "dependency-blocked (no command verified; Phase 3 git/legacy dependency failure)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\AppCompatProcessor\\AppCompatProcessor.py",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\AppCompatProcessor",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "bmc-tools",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/bmc-tools.md",
+      "inventory_version": "3.05 (script 2026-08-04)",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified (help via Python 3.11)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\bmc-tools\\bmc-tools.py",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\bmc-tools\\bmc-tools.py",
+          "args": [],
+          "kind": "script_read",
+          "status": "read_ok",
+          "returncode": null,
+          "stdout_len": null,
+          "stderr_len": null,
+          "note": "",
+          "source_excerpt": "#!/usr/bin/env python\n# -*- coding: utf-8 -*-\n\nimport argparse, os, os.path, sys\nfrom struct import pack, unpack\n\nclass BMCContainer():\n\tBIN_FILE_HEADER = b\"RDP8bmp\\x00\"\n\tBIN_CONTAINER = b\".BIN\"\n\tBMC_CONTAINER = b\".BMC\"\n\tTILE_HEADER_SIZE = {BMC_CONTAINER: 0x14, BIN_CONTAINER: 0xC}\n\tSTRIPE_WIDTH = 64\n\tLOG_TYPES = [\"[===]\", \"[+++]\", \"[---]\", \"[!!!]\"]\n\tPALETTE = bytes(bytearray((0, 0, 0, 0, 0, 0, 128"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\bmc-tools\\bmc-tools.py",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "error",
+          "returncode": null,
+          "stdout_len": null,
+          "stderr_len": null,
+          "note": ""
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\bmc-tools\\bmc-tools.py",
+          "args": [
+            "C:\\Users\\<USER>\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+            "bmc-tools.py",
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 840,
+          "stderr_len": 0,
+          "note": "manual probe",
+          "output_excerpt": "usage: bmc-tools.py [-h] -s SRC -d DEST [-c COUNT] [-v] [-o] [-b] [-w WIDTH] [-k] (manual capture via Python 3.11; full options in card)"
+        }
+      ]
+    },
+    {
+      "tool": "BrowsingHistoryView",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/BrowsingHistoryView.md",
+      "inventory_version": "2.62",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\BrowsingHistoryView\\BrowsingHistoryView.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "2.62",
+          "product_version": "2.62"
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "Hindsight",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/Hindsight.md",
+      "inventory_version": "v2026.11",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Hindsight\\hindsight.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "2026.11",
+          "product_version": "2026.11"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Hindsight\\hindsight_gui.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "2026.11",
+          "product_version": "2026.11"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Hindsight",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Hindsight\\hindsight.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 5731,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "_                 _             _     _                     \r\n                  | |    *          | |    *      | |   | |                    \r\n                  | |__  _ _ __   __| |___ _  __ _| |__ | |_                   \r\n                  | '_ \\| | '_ \\ / _` / __| |/ _` | '_ \\| __|                  \r\n                  | | | | | | | | (_| \\__ \\ | (_| | | | | |_                   \r\n                  |_| |_|_|_| |_|\\__,_|___/_|\\__, *_| |_|\\__|                  \r\n                                              __/ |                            \r\n                       by ryan@hindsig.ht    |___/  "
+        }
+      ]
+    },
+    {
+      "tool": "DB Browser for SQLite",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/DB-Browser-for-SQLite.md",
+      "inventory_version": "3.13.1",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "C:\\Program Files\\DB Browser for SQLite\\DB Browser for SQLite.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "3.13.1.",
+          "product_version": "3.13.1."
+        },
+        {
+          "path": "C:\\Program Files\\DB Browser for SQLite",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "ESEDatabaseView",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/ESEDatabaseView.md",
+      "inventory_version": "bundled",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\ESEDatabaseView\\ESEDatabaseView.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.62",
+          "product_version": "1.62"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Inquisitor\\bin\\esedatabaseview\\ESEDatabaseView.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.62",
+          "product_version": "1.62"
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "Thumbcache Viewer",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/Thumbcache-Viewer.md",
+      "inventory_version": "bundled",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Inquisitor\\bin\\thumbcache_viewer_64\\thumbcache_viewer.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1, 0, 3, 6",
+          "product_version": "1, 0, 3, 6"
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "USBDeview",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/USBDeview.md",
+      "inventory_version": "3.10",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\USBDeview\\USBDeview.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "3.10",
+          "product_version": "3.10"
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "Dissect",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/Dissect.md",
+      "inventory_version": "dissect.cstruct 3.14",
+      "readiness": "UNKNOWN",
+      "verification_level": "dependency-blocked / unverified (Python import probe ran but version attribute missing; no CLI found)",
+      "paths": [
+        {
+          "path": "C:\\Users\\<USER>\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\dissect",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "C:\\Users\\<USER>\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+          "args": [
+            "-c",
+            "import dissect.cstruct; print(dissect.cstruct.__version__); print(dissect.cstruct.__file__)"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 1,
+          "stdout_len": 0,
+          "stderr_len": 149,
+          "note": "",
+          "output_excerpt": "Traceback (most recent call last):\r\n  File \"<string>\", line 1, in <module>\r\nAttributeError: module 'dissect.cstruct' has no attribute '__version__'"
+        }
+      ]
+    },
+    {
+      "tool": "OneNoteAnalyzer",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/OneNoteAnalyzer.md",
+      "inventory_version": "UNKNOWN",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\OneNoteAnalyzer.lnk",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "EvtxECmd",
+      "category": "05-Windows-Event-Log-Analysis",
+      "card": "references/tools/05-Windows-Event-Log-Analysis/EvtxECmd.md",
+      "inventory_version": "1.5.0.0",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\EvtxECmd\\EvtxECmd.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.5.0.0",
+          "product_version": "1.5.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\EvtxECmd\\EvtxECmd.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 2882,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Description:\r\n  EvtxECmd version 1.5.0.0\r\n  \r\n  Author: Eric Zimmerman (saericzimmerman@gmail.com)\r\n  https://github.com/EricZimmerman/evtx\r\n  \r\n  Examples: EvtxECmd.exe -f \"C:\\Temp\\Application.evtx\" --csv \"c:\\temp\\out\" --csvf MyOutputFile.csv\r\n  \t    EvtxECmd.exe -f \"C:\\Temp\\Application.evtx\" --csv \"c:\\temp\\out\"\r\n  \t    EvtxECmd.exe -f \"C:\\Temp\\Application.evtx\" --json \"c:\\temp\\jsonout\"\r\n  \t \r\n  \t    Short options (single letter) are prefixed with a single dash. Long commands are prefixed with two dashes\r\n\r\nUsage:\r\n  EvtxECmd [options]\r\n\r\nOptions:\r\n  -f <f>           File to process. This or "
+        }
+      ]
+    },
+    {
+      "tool": "Hayabusa",
+      "category": "05-Windows-Event-Log-Analysis",
+      "card": "references/tools/05-Windows-Event-Log-Analysis/Hayabusa.md",
+      "inventory_version": "3.10.0",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\hayabusa-3.10.0-win-x64\\hayabusa-3.10.0-win-x64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        },
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\hayabusa-3.10.0-win-x64",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\hayabusa-3.10.0-win-x64\\hayabusa-3.10.0-win-x64.exe",
+          "args": [
+            "--help"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 2,
+          "stdout_len": 0,
+          "stderr_len": 123,
+          "note": "",
+          "output_excerpt": "error: unexpected argument '--help' found\n\nUsage: hayabusa-3.10.0-win-x64.exe [COMMAND]\n\nFor more information, try 'help'."
+        },
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\hayabusa-3.10.0-win-x64\\hayabusa-3.10.0-win-x64.exe",
+          "args": [
+            "help"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 1499,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Hayabusa v3.10.0 - Independence Day Release\nYamato Security (https://github.com/Yamato-Security/hayabusa - @SecurityYamato)\n\nUsage:\n  hayabusa.exe <COMMAND> [OPTIONS]\n  hayabusa.exe help <COMMAND> or hayabusa.exe <COMMAND> -h\n\nCommands:\n  computer-metrics         Output the total number of events according to computer names\n  config-critical-systems  Find critical systems like domain controllers and file servers\n  csv-timeline             Create a DFIR timeline and save it in CSV format\n  eid-metrics              Output event ID metrics\n  expand-list              Extract expand placeholders fr"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\hayabusa-3.10.0-win-x64\\hayabusa-3.10.0-win-x64.exe",
+          "args": [
+            "csv-timeline",
+            "--help"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 5897,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Hayabusa v3.10.0 - Independence Day Release\nYamato Security (https://github.com/Yamato-Security/hayabusa - @SecurityYamato)\n\nUsage:\n  hayabusa.exe csv-timeline <INPUT> [OPTIONS]\n\nInput:\n  -d, --directory <DIR>  Directory of multiple .evtx files\n  -f, --file <FILE>      File path to one .evtx file\n  -l, --live-analysis    Analyze the local C:\\Windows\\System32\\winevt\\Logs folder\n\nGeneral Options:\n  -C, --clobber                        Overwrite files when saving\n  -h, --help                           Show the help menu\n  -J, --JSON-input                     Scan JSON formatted logs instead of .e"
+        }
+      ]
+    },
+    {
+      "tool": "Takajo",
+      "category": "05-Windows-Event-Log-Analysis",
+      "card": "references/tools/05-Windows-Event-Log-Analysis/Takajo.md",
+      "inventory_version": "2.17.0",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\Takajo\\takajo-2.17.0-win-x64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\Takajo\\takajo-2.17.0-win-x64.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 7674,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Version: 2.17.0 - Momoji Release\r\nUsage: takajo.exe <COMMAND>\r\n\r\nCommands:\r\n  help                           print comprehensive or per-cmd help\n  automagic                      automatically executes as many commands as\n                                 possible and output results to a new folder\n  convert-flatten-json           convert a Hayabusa JSONL timeline to a\n                                 flattened JSONL timeline\n  extract-credentials            extract plaintext credentials from the\n                                 command-line auditing\n  extract-scriptblocks           extract and "
+        }
+      ]
+    },
+    {
+      "tool": "Chainsaw",
+      "category": "05-Windows-Event-Log-Analysis",
+      "card": "references/tools/05-Windows-Event-Log-Analysis/Chainsaw.md",
+      "inventory_version": "2.18.1",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\Chainsaw\\chainsaw.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\Chainsaw\\chainsaw.exe",
+          "args": [
+            "--help"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 1341,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Rapidly work with Forensic Artefacts\n\nUsage: chainsaw.exe [OPTIONS] <COMMAND>\n\nCommands:\n  dump     Dump artefacts into a different format\n  hunt     Hunt through artefacts using detection rules for threat detection\n  lint     Lint provided rules to ensure that they load correctly\n  search   Search through forensic artefacts for keywords or patterns\n  analyse  Perform various analyses on artefacts\n  help     Print this message or the help of the given subcommand(s)\n\nOptions:\n      --no-banner                  Hide Chainsaw's banner\n      --num-threads <NUM_THREADS>  Limit the thread number (de"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\Chainsaw\\chainsaw.exe",
+          "args": [
+            "--version"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 16,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "chainsaw 2.18.1"
+        }
+      ]
+    },
+    {
+      "tool": "APT-Hunter",
+      "category": "05-Windows-Event-Log-Analysis",
+      "card": "references/tools/05-Windows-Event-Log-Analysis/APT-Hunter.md",
+      "inventory_version": "V4.0",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\APT-Hunter\\APT-Hunter.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\APT-Hunter\\APT-Hunter.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 6181,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "/$$$$$$  /$$$$$$$  /$$$$$$$$         /$$   /$$                       /$$\r\n /$$__  $$| $$__  $$|__  $$__/        | $$  | $$                      | $$\r\n| $$  \\ $$| $$  \\ $$   | $$           | $$  | $$ /$$   /$$ /$$$$$$$  /$$$$$$    /$$$$$$   /$$$$$$\r\n| $$$$$$$$| $$$$$$$/   | $$    /$$$$$$| $$$$$$$$| $$  | $$| $$__  $$|_  $$_/   /$$__  $$ /$$__  $$\r\n| $$__  $$| $$____/    | $$   |______/| $$__  $$| $$  | $$| $$  \\ $$  | $$    | $$$$$$$$| $$  \\__/\r\n| $$  | $$| $$         | $$           | $$  | $$| $$  | $$| $$  | $$  | $$ /$$| $$_____/| $$\r\n| $$  | $$| $$         | $$           | $$  | $$|  $$$$$$"
+        }
+      ]
+    },
+    {
+      "tool": "Zircolite",
+      "category": "05-Windows-Event-Log-Analysis",
+      "card": "references/tools/05-Windows-Event-Log-Analysis/Zircolite.md",
+      "inventory_version": "4.11.0",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\Zircolite\\Zircolite.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\Zircolite\\Zircolite.exe",
+          "args": [
+            "--help"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 15292,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Usage: Zircolite.exe [-e PATH] [options]\r\n\r\nExamples (from the source checkout)\r\n  Zircolite.exe -e tests/fixtures/sample_bitsadmin.evtx\r\n  Zircolite.exe -e tests/fixtures -r rules/rules_windows_sysmon.json\r\n  Zircolite.exe -e tests/fixtures/sample_bitsadmin.evtx --timeline\r\n\r\nOptions:\r\n  -h, --help            show this help message and exit\r\n\r\nInput Files And Filtering:\r\n  -e, --evtx, --events EVTX\r\n                        Log file or directory. Scan each input format\r\n                        separately\r\n  -s, --select SELECT [SELECT ...]\r\n                        Process only files with filen"
+        }
+      ]
+    },
+    {
+      "tool": "WELA",
+      "category": "05-Windows-Event-Log-Analysis",
+      "card": "references/tools/05-Windows-Event-Log-Analysis/WELA.md",
+      "inventory_version": "3.1.0",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "source-inspected (script parameter block/help comment read; script not executed)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\WELA\\WELA.ps1",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\WELA\\WELA.ps1",
+          "args": [],
+          "kind": "script_read",
+          "status": "read_ok",
+          "returncode": null,
+          "stdout_len": null,
+          "stderr_len": null,
+          "note": "",
+          "source_excerpt": "\ufeffparam (\r\n    [string]$Cmd,\r\n    [string]$OutType = \"std\",\r\n    [switch]$Debug,\r\n    [string]$Baseline,\r\n    [switch]$Auto,\r\n    [switch]$Help,\r\n    [string]$Action = \"Configure\",\r\n    [string[]]$Control,\r\n    [string]$Backup,\r\n    [switch]$IncludeNoisy,\r\n    [switch]$MigrateServiceAuditing\r\n)\r\n\r\n$WELAVersion     = \"3.1.0\"\r\n$WELAReleaseName = \"IIS Armageddon Release\"\r\n\r\n# \u5b9f\u884c\u6642\u306e\u30ab\u30ec\u30f3\u30c8\u30c7\u30a3\u30ec\u30af\u30c8\u30ea\u306b\u4f9d\u5b58\u3057\u306a\u3044\u3088\u3046\u3001\u3059\u3079"
+        }
+      ]
+    },
+    {
+      "tool": "FullEventLogView",
+      "category": "05-Windows-Event-Log-Analysis",
+      "card": "references/tools/05-Windows-Event-Log-Analysis/FullEventLogView.md",
+      "inventory_version": "1.81",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\FullEventLogView\\FullEventLogView.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.81",
+          "product_version": "1.81"
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "Event Log Explorer",
+      "category": "05-Windows-Event-Log-Analysis",
+      "card": "references/tools/05-Windows-Event-Log-Analysis/Event-Log-Explorer.md",
+      "inventory_version": "5.1",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "C:\\Program Files (x86)\\Event Log Explorer\\elex.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "5.1.5.4395",
+          "product_version": "5.1.0.0"
+        },
+        {
+          "path": "C:\\Program Files (x86)\\Event Log Explorer",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "Autoruns",
+      "category": "06-Persistence",
+      "card": "references/tools/06-Persistence/Autoruns.md",
+      "inventory_version": "Sysinternals (bundled)",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\Autoruns64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "14.09",
+          "product_version": "14.09"
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "Autorunsc",
+      "category": "06-Persistence",
+      "card": "references/tools/06-Persistence/Autorunsc.md",
+      "inventory_version": "Sysinternals (bundled)",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\autorunsc64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "14.09",
+          "product_version": "14.09"
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\autorunsc64.exe",
+          "args": [
+            "-accepteula",
+            "-?"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 4294967295,
+          "stdout_len": 282,
+          "stderr_len": 2261,
+          "note": "",
+          "output_excerpt": "\ufffd\ufffd\r\nSysinternals Autoruns v14.09 - Autostart program viewer\r\nCopyright (C) 2002-2022 Mark Russinovich\r\nSysinternals - www.sysinternals.com\r\n\r\n\nAutorunsc shows programs configured to autostart during boot.\r\n\r\nUsage: autorunsc [-a <*|bdeghiklmoprsw>] [-c|-ct] [-h] [-m] [-s] [-u] [-vt] [-o <output file>] [[-z <systemroot> <userprofile>] | [user]]]\r\n  -a   Autostart entry selection:\r\n     *    All.\r\n     b    Boot execute.\r\n     c    Codecs.\r\n     d    Appinit DLLs.\r\n     e    Explorer addons.\r\n     g    Sidebar gadgets (Vista and higher)\r\n     h    Image hijacks.\r\n     i    Internet Explorer addo"
+        }
+      ]
+    },
+    {
+      "tool": "Registry Hunter",
+      "category": "06-Persistence",
+      "card": "references/tools/06-Persistence/Registry-Hunter.md",
+      "inventory_version": "v0.7.5 (exe); repo main 2026-12-15",
+      "readiness": "STAGED_ONLY",
+      "verification_level": "invocation-verified (help only; STAGED_ONLY not operationally validated)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\06-Persistence\\Registry-Hunter\\reg_hunter.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        },
+        {
+          "path": "D:\\DFIR-Tools\\06-Persistence\\Registry-Hunter",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\06-Persistence\\Registry-Hunter\\reg_hunter.exe",
+          "args": [
+            "--help"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 6903,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Reg Hunter\n    Author: Brian Kellogg\n    License: MIT\n    Many thanks: @Hexacorn and @SBousseaden\n    Disclaimer: \n        This tool comes with no warranty or support. \n        If anyone chooses to use it, you accept all responsibility and liability.\n\nUsage:\n    reg_hunter --help\n    reg_hunter [options]\n    reg_hunter --explicit -f -n [--ip <ip> --port <port>]\n    reg_hunter --all [-bcefimnorsuwyz] [--ip <ip> --port <port>] [--limit]\n    reg_hunter --all [-bcefimnorsuwyz] [--outfile <file>] [--limit]\n    reg_hunter -a --regex <regex> --path --name --value\n    reg_hunter -a -y [--start <start_"
+        }
+      ]
+    },
+    {
+      "tool": "PersistenceSniper",
+      "category": "06-Persistence",
+      "card": "references/tools/06-Persistence/PersistenceSniper.md",
+      "inventory_version": "1.17.1 (PowerShell module); folder copy PersistenceSniper-main",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "source-inspected (script parameter block/help comment read; script not executed)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\06-Persistence\\PersistenceSniper-main\\PersistenceSniper\\PersistenceSniper.psm1",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        },
+        {
+          "path": "D:\\DFIR-Tools\\06-Persistence\\PersistenceSniper-main",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\06-Persistence\\PersistenceSniper-main\\PersistenceSniper\\PersistenceSniper.psm1",
+          "args": [],
+          "kind": "script_read",
+          "status": "read_ok",
+          "returncode": null,
+          "stdout_len": null,
+          "stderr_len": null,
+          "note": "",
+          "source_excerpt": "<#PSScriptInfo\n\n    .VERSION 1.17.1\n\n    .GUID 3ce01128-01f1-4503-8f7f-2e50deb56ebc\n\n    .AUTHOR Federico @last0x00 Lagrasta\n\n    .DESCRIPTION This module tries to enumerate all the persistence techniques implanted on a compromised machine.\n\n    .COPYRIGHT Commons Clause\n\n    .TAGS Windows Registry Persistence Detection Blue Purple Red Team Incident Response DFIR IR Forensics AMSI Powershell Ghost"
+        }
+      ]
+    },
+    {
+      "tool": "WMI Explorer",
+      "category": "06-Persistence",
+      "card": "references/tools/06-Persistence/WMI-Explorer.md",
+      "inventory_version": "2.0.0.2",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\06-Persistence\\WMI-Explorer\\WmiExplorer.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "2.0.0.2",
+          "product_version": "2.0.0.2"
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "Plaso / log2timeline",
+      "category": "07-Forensic-Timeline-Analysis",
+      "card": "references/tools/07-Forensic-Timeline-Analysis/Plaso-log2timeline.md",
+      "inventory_version": "bundled 2018 build (plaso-20180818-amd64)",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\plaso\\plaso-20180818-amd64\\log2timeline.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        },
+        {
+          "path": "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\plaso\\plaso-20180818-amd64",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\plaso\\plaso-20180818-amd64\\log2timeline.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 1,
+          "stdout_len": 15091,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "usage: log2timeline.exe [-h] [-V] [--artifact_definitions PATH]\r\n                        [--custom_artifact_definitions PATH] [--data PATH]\r\n                        [--artifact_filters ARTIFACT_FILTERS]\r\n                        [--artifact_filters_file PATH] [--preferred_year YEAR]\r\n                        [--process_archives] [--skip_compressed_streams]\r\n                        [-f FILE_FILTER] [--hasher_file_size_limit SIZE]\r\n                        [--hashers HASHER_LIST] [--parsers PARSER_LIST]\r\n                        [--yara_rules PATH] [--partitions PARTITIONS]\r\n                        "
+        },
+        {
+          "path": "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\plaso\\plaso-20180818-amd64\\psort.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 6750,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "usage: psort.exe [-h] [-V] [--analysis PLUGIN_LIST]\r\n                 [--temporary_directory DIRECTORY] [--disable_zeromq]\r\n                 [--worker-memory-limit SIZE] [--logfile FILENAME] [-d] [-q]\r\n                 [--status_view TYPE] [--slice DATE] [--slice_size SLICE_SIZE]\r\n                 [--slicer] [--data PATH] [-a] [--language LANGUAGE]\r\n                 [-z TIMEZONE] [-o FORMAT] [-w OUTPUT_FILE] [--fields FIELDS]\r\n                 [--additional_fields ADDITIONAL_FIELDS]\r\n                 [--profilers PROFILERS_LIST]\r\n                 [--profiling_directory DIRECTORY]\r\n            "
+        }
+      ]
+    },
+    {
+      "tool": "Timeline Explorer",
+      "category": "07-Forensic-Timeline-Analysis",
+      "card": "references/tools/07-Forensic-Timeline-Analysis/Timeline-Explorer.md",
+      "inventory_version": "bundled in Zimmerman suite",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\TimelineExplorer\\TimelineExplorer.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.3.0.0",
+          "product_version": "1.3.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "IRFlow Timeline Windows",
+      "category": "07-Forensic-Timeline-Analysis",
+      "card": "references/tools/07-Forensic-Timeline-Analysis/IRFlow-Timeline-Windows.md",
+      "inventory_version": "1.0.16",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\07-Forensic-Timeline-Analysis\\IRFlow-Timeline-Windows\\IRFlow Timeline.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "43.3.0",
+          "product_version": "43.3.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\07-Forensic-Timeline-Analysis\\IRFlow-Timeline-Windows",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "srum-dump",
+      "category": "07-Forensic-Timeline-Analysis",
+      "card": "references/tools/07-Forensic-Timeline-Analysis/srum-dump.md",
+      "inventory_version": "bundled script/exe",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\07-Forensic-Timeline-Analysis\\srum-dump\\srum_dump.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        },
+        {
+          "path": "D:\\DFIR-Tools\\07-Forensic-Timeline-Analysis\\srum-dump",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\07-Forensic-Timeline-Analysis\\srum-dump\\srum_dump.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 1171,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "usage: srum_dump.exe [-h] [--SRUM_INFILE SRUM_INFILE]\r\n                     [--XLSX_OUTFILE XLSX_OUTFILE]\r\n                     [--XLSX_TEMPLATE XLSX_TEMPLATE] [--REG_HIVE REGHIVE]\r\n                     [--quiet]\r\n\r\nGiven an SRUM database it will create an XLS spreadsheet with analysis of the\r\ndata in the database.\r\n\r\noptional arguments:\r\n  -h, --help            show this help message and exit\r\n  --SRUM_INFILE SRUM_INFILE, -i SRUM_INFILE\r\n                        Specify the ESE (.dat) file to analyze. Provide a\r\n                        valid path to the file.\r\n  --XLSX_OUTFILE XLSX_OUTFILE, -o"
+        }
+      ]
+    },
+    {
+      "tool": "THOR Lite",
+      "category": "08-Compromise-Assessment",
+      "card": "references/tools/08-Compromise-Assessment/THOR-Lite.md",
+      "inventory_version": "10.7.17 (Lite pack); full THOR 10.7.17 also present",
+      "readiness": "DUPLICATE",
+      "verification_level": "path/version verified only (duplicate status; not executed)",
+      "paths": [],
+      "probes": []
+    },
+    {
+      "tool": "Loki",
+      "category": "08-Compromise-Assessment",
+      "card": "references/tools/08-Compromise-Assessment/Loki.md",
+      "inventory_version": "0.51.0",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\08-Compromise-Assessment\\Loki\\loki.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\08-Compromise-Assessment\\Loki\\loki.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 3400,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "usage: loki.exe [-h] [-p path] [-s kilobyte] [-l log-file] [-r remote-loghost]\r\n                [-t remote-syslog-port] [-a alert-level] [-w warning-level]\r\n                [-n notice-level] [--allhds] [--alldrives] [--printall]\r\n                [--allreasons] [--noprocscan] [--nofilescan] [--vulnchecks]\r\n                [--nolevcheck] [--scriptanalysis] [--rootkit] [--noindicator]\r\n                [--dontwait] [--intense] [--csv] [--onlyrelevant] [--nolog]\r\n                [--update] [--debug] [--maxworkingset MAXWORKINGSET]\r\n                [--syslogtcp] [--logfolder log-folder] [--nopesieve"
+        }
+      ]
+    },
+    {
+      "tool": "HollowsHunter",
+      "category": "08-Compromise-Assessment",
+      "card": "references/tools/08-Compromise-Assessment/HollowsHunter.md",
+      "inventory_version": "0.4.1.1",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\08-Compromise-Assessment\\HollowsHunter\\hollows_hunter.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "0.4.1.1",
+          "product_version": "0.4.1.1"
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\08-Compromise-Assessment\\HollowsHunter\\hollows_hunter.exe",
+          "args": [
+            "/help"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 6718,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "@@@  @@@  @@@@@@  @@@      @@@       @@@@@@  @@@  @@@  @@@  @@@@@@\r\n@@!  @@@ @@!  @@@ @@!      @@!      @@!  @@@ @@!  @@!  @@! !@@    \r\n@!@!@!@! @!@  !@! @!!      @!!      @!@  !@! @!!  !!@  @!@  !@@!! \r\n!!:  !!! !!:  !!! !!:      !!:      !!:  !!!  !:  !!:  !!      !:!\r\n :   : :  : :. :  : ::.: : : ::.: :  : :. :    ::.:  :::   ::.: : \r\n       @@@  @@@ @@@  @@@ @@@  @@@ @@@@@@@ @@@@@@@@ @@@@@@@        \r\n       @@!  @@@ @@!  @@@ @@!@!@@@   @!!   @@!      @@!  @@@       \r\n       @!@!@!@! @!@  !@! @!@@!!@!   @!!   @!!!:!   @!@!!@!        \r\n       !!:  !!! !!:  !!! !!:  !!!   !!:   !!:      !!: :"
+        }
+      ]
+    },
+    {
+      "tool": "Moneta",
+      "category": "08-Compromise-Assessment",
+      "card": "references/tools/08-Compromise-Assessment/Moneta.md",
+      "inventory_version": "1.0",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\08-Compromise-Assessment\\Moneta\\Moneta64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\08-Compromise-Assessment\\Moneta\\Moneta64.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 3291,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "_____                        __          \r\n  /     \\   ____   ____   _____/  |______   \r\n /  \\ /  \\ /  _ \\ /    \\_/ __ \\   __\\__  \\  \r\n/    Y    (  <_> )   |  \\  ___/|  |  / __ \\_\r\n\\____|__  /\\____/|___|  /\\___  >__| (____  /\r\n        \\/            \\/     \\/          \\/ \r\n\r\nMoneta v1.0 | Forrest Orr | 2020\r\n\r\nREQUIRED\r\n\r\n-m {*|region|referenced|ioc}\r\n-p {*|PID}\r\n\r\nOPTIONAL\r\n\r\n-v {detail|debug|surface}\r\n-d\r\n--option {from-base|statistics}\r\n--filter {unsigned-module|clr-prvx|clr-heap|metadata-modules}\r\n--address <memory address>\r\n--region-size <memory region size>\r\n\r\n\r\n-m                  The me"
+        }
+      ]
+    },
+    {
+      "tool": "PE-sieve",
+      "category": "08-Compromise-Assessment",
+      "card": "references/tools/08-Compromise-Assessment/PE-sieve.md",
+      "inventory_version": "0.4.1.1",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\08-Compromise-Assessment\\PE-sieve\\pe-sieve.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "0.4.1.1",
+          "product_version": "0.4.1.1"
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\08-Compromise-Assessment\\PE-sieve\\pe-sieve.exe",
+          "args": [
+            "/help"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 5529,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": ".______    _______           _______. __   ___________    ____  _______ \r\n|   _  \\  |   ____|         /       ||  | |   ____\\   \\  /   / |   ____|\r\n|  |_)  | |  |__    ______ |   (----`|  | |  |__   \\   \\/   /  |  |__   \r\n|   ___/  |   __|  |______| \\   \\    |  | |   __|   \\      /   |   __|  \r\n|  |      |  |____      .----)   |   |  | |  |____   \\    /    |  |____ \r\n| _|      |_______|     |_______/    |__| |_______|   \\__/     |_______|\r\n  _        _______       _______      __   _______     __       _______ \r\n________________________________________________________________________\r\n\r\nVersio"
+        }
+      ]
+    },
+    {
+      "tool": "YARA",
+      "category": "08-Compromise-Assessment",
+      "card": "references/tools/08-Compromise-Assessment/YARA.md",
+      "inventory_version": "yara-python 4.5.4 / plyara 2.2.8 / yarac64.exe (Autopsy)",
+      "readiness": "NEEDS_DEPENDENCY_RESOLUTION",
+      "verification_level": "invocation-verified (Python package import/version probe only; no CLI entry verified)",
+      "paths": [
+        {
+          "path": "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\yara\\yarac64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "C:\\Users\\<USER>\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+          "args": [
+            "-c",
+            "import yara; print(getattr(yara,\"__version__\",\"unknown\")); print(yara.__file__)"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 103,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "4.5.4\r\nC:\\Users\\<USER>\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\yara.cp311-win_amd64.pyd"
+        }
+      ]
+    },
+    {
+      "tool": "YARA-X",
+      "category": "08-Compromise-Assessment",
+      "card": "references/tools/08-Compromise-Assessment/YARA-X.md",
+      "inventory_version": "1.22.1",
+      "readiness": "NEEDS_DEPENDENCY_RESOLUTION",
+      "verification_level": "invocation-verified (Python package import/version probe only; no CLI entry verified)",
+      "paths": [
+        {
+          "path": "C:\\Users\\<USER>\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\yara_x",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "C:\\Users\\<USER>\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+          "args": [
+            "-c",
+            "import yara_x; print(getattr(yara_x,\"__version__\",\"unknown\")); print(yara_x.__file__)"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 99,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "unknown\r\nC:\\Users\\<USER>\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\yara_x\\__init__.py"
+        }
+      ]
+    },
+    {
+      "tool": "Process Explorer",
+      "category": "08-Compromise-Assessment",
+      "card": "references/tools/08-Compromise-Assessment/Process-Explorer.md",
+      "inventory_version": "Sysinternals (bundled)",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\procexp64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "17.02",
+          "product_version": "17.02"
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "Process Monitor",
+      "category": "08-Compromise-Assessment",
+      "card": "references/tools/08-Compromise-Assessment/Process-Monitor.md",
+      "inventory_version": "Sysinternals (bundled)",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\Procmon64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "3.93",
+          "product_version": "3.93"
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "TCPView",
+      "category": "08-Compromise-Assessment",
+      "card": "references/tools/08-Compromise-Assessment/TCPView.md",
+      "inventory_version": "Sysinternals (bundled)",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\tcpview64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "4.17",
+          "product_version": "4.17"
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "Iwatobi",
+      "category": "09-Linux-Forensics",
+      "card": "references/tools/09-Linux-Forensics/Iwatobi.md",
+      "inventory_version": "1.0.0",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\09-Linux-Forensics\\Iwatobi\\iwatobi-1.0.0-win-x64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\09-Linux-Forensics\\Iwatobi\\iwatobi-1.0.0-win-x64.exe",
+          "args": [
+            "--version"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 34,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "iwatobi 1.0.0 (CODE BLUE Release)"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\09-Linux-Forensics\\Iwatobi\\iwatobi-1.0.0-win-x64.exe",
+          "args": [
+            "--help"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 589,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "\u001b[0m\u001b[38;2;0;255;0m\n\u250f\u2501\u2501\u2533\u2513\u250f\u2513\u250f\u2533\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2533\u2501\u2501\u2513\u250f\u2501\u2501\u2513\n\u2517\u2513\u250f\u252b\u2503\u2503\u2503\u2503\u2503\u250f\u2501\u2513\u2503\u250f\u2513\u250f\u2513\u2503\u250f\u2501\u2513\u2503\u250f\u2513\u2503\u2517\u2513\u250f\u251b\n \u2503\u2503\u2503\u2503\u2503\u2503\u2503\u2503\u2503 \u2503\u2523\u251b\u2503\u2503\u2517\u252b\u2503 \u2503\u2503\u2517\u251b\u2517\u2513\u2503\u2503\n \u2503\u2503\u2503\u2517\u251b\u2517\u251b\u2503\u2517\u2501\u251b\u2503 \u2503\u2503 \u2503\u2503 \u2503\u2503\u250f\u2501\u2513\u2503\u2503\u2503\n\u250f\u251b\u2517\u254b\u2513\u250f\u2513\u250f\u252b\u250f\u2501\u2513\u2503 \u2503\u2503 \u2503\u2517\u2501\u251b\u2503\u2517\u2501\u251b\u2523\u251b\u2517\u2513\n\u2517\u2501\u2501\u251b\u2517\u251b\u2517\u251b\u2517\u251b \u2517\u251b \u2517\u251b \u2517\u2501\u2501\u2501\u253b\u2501\u2501\u2501\u253b\u2501\u2501\u251b\n   by Yamato Security \n\u001b[0m\nVersion: 1.0.0 (CODE BLUE Release)\n\nLinux Log Threat Detection and Fast Forensics\n\nUsage: iwatobi <COMMAND>\n\nCommands:\n  dfir-timeline  Creates a DFIR timeline from Linux logs\n  list-profiles  Lists the output profiles\n  help           Print this message or the help of the given subcommand(s)\n\nOptions:\n  -h, --help     Print help\n  -V, --version  Print version"
+        }
+      ]
+    },
+    {
+      "tool": "UAC",
+      "category": "09-Linux-Forensics",
+      "card": "references/tools/09-Linux-Forensics/UAC.md",
+      "inventory_version": "UNKNOWN",
+      "readiness": "EXCLUDED_BY_USER",
+      "verification_level": "excluded \u2014 no executable/path or commands verified",
+      "paths": [],
+      "probes": []
+    },
+    {
+      "tool": "AVML",
+      "category": "09-Linux-Forensics",
+      "card": "references/tools/09-Linux-Forensics/AVML.md",
+      "inventory_version": "UNKNOWN",
+      "readiness": "EXCLUDED_BY_USER",
+      "verification_level": "excluded \u2014 no executable/path or commands verified",
+      "paths": [],
+      "probes": []
+    },
+    {
+      "tool": "LiME",
+      "category": "09-Linux-Forensics",
+      "card": "references/tools/09-Linux-Forensics/LiME.md",
+      "inventory_version": "UNKNOWN",
+      "readiness": "EXCLUDED_BY_USER",
+      "verification_level": "excluded \u2014 no executable/path or commands verified",
+      "paths": [],
+      "probes": []
+    },
+    {
+      "tool": "Suzaku",
+      "category": "10-Cloud-Forensics",
+      "card": "references/tools/10-Cloud-Forensics/Suzaku.md",
+      "inventory_version": "3.1.1",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\10-Cloud-Forensics\\Suzaku\\suzaku-3.1.1-win-x64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\10-Cloud-Forensics\\Suzaku\\suzaku-3.1.1-win-x64.exe",
+          "args": [
+            "--version"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 28,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "suzaku 3.1.1 Winter Release"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\10-Cloud-Forensics\\Suzaku\\suzaku-3.1.1-win-x64.exe",
+          "args": [
+            "--help"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 849,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "\u001b[0m\u001b[38;2;0;255;0m\r\n\u250f\u2501\u2501\u2501\u2533\u2513 \u250f\u2533\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2533\u2513\u250f\u2501\u2533\u2513 \u250f\u2513\r\n\u2503\u250f\u2501\u2513\u2503\u2503 \u2503\u2523\u2501\u2501\u2513 \u2503\u250f\u2501\u2513\u2503\u2503\u2503\u250f\u252b\u2503 \u2503\u2503\r\n\u2503\u2517\u2501\u2501\u252b\u2503 \u2503\u2503 \u250f\u251b\u250f\u252b\u2503 \u2503\u2503\u2517\u251b\u251b\u2503\u2503 \u2503\u2503\r\n\u2517\u2501\u2501\u2513\u2503\u2503 \u2503\u2503\u250f\u251b\u250f\u251b\u2503\u2517\u2501\u251b\u2503\u250f\u2513\u2513\u2503\u2503 \u2503\u2503\r\n\u2503\u2517\u2501\u251b\u2503\u2517\u2501\u251b\u2523\u251b \u2517\u2501\u252b\u250f\u2501\u2513\u2503\u2503\u2503\u2517\u252b\u2517\u2501\u251b\u2503\r\n\u2517\u2501\u2501\u2501\u253b\u2501\u2501\u2501\u253b\u2501\u2501\u2501\u2501\u253b\u251b \u2517\u253b\u251b\u2517\u2501\u253b\u2501\u2501\u2501\u251b\r\n   by Yamato Security \n\n\u001b[0mVersion: 3.1.1 (Winter Release)\n\nCloud Log Threat Detection and Fast Forensics\n\nUsage: suzaku <COMMAND>\n\nCommands:\n  aws-ct-timeline  Creates an AWS CloudTrail DFIR timeline\n  aws-ct-search    Search AWS CloudTrail logs\n  aws-ct-metrics   Generates metrics from AWS CloudTrail logs\n  aws-ct-summary   Generates summary from AWS CloudTrail logs\n  azure-timeline   Creates an Azure DFI"
+        }
+      ]
+    },
+    {
+      "tool": "Senrigan",
+      "category": "10-Cloud-Forensics",
+      "card": "references/tools/10-Cloud-Forensics/Senrigan.md",
+      "inventory_version": "v1.1.0 repo main (images built locally)",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "documented-only (Phase 3 container status; not re-run in 4D)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\10-Cloud-Forensics\\Senrigan",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "Microsoft-Extractor-Suite",
+      "category": "10-Cloud-Forensics",
+      "card": "references/tools/10-Cloud-Forensics/Microsoft-Extractor-Suite.md",
+      "inventory_version": "4.1.0",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "module path-verified only (no cmdlet/cloud call run)",
+      "paths": [
+        {
+          "path": "C:\\Users\\<USER>\\Documents\\WindowsPowerShell\\Modules\\Microsoft-Extractor-Suite\\4.1.0",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "Hawk",
+      "category": "10-Cloud-Forensics",
+      "card": "references/tools/10-Cloud-Forensics/Hawk.md",
+      "inventory_version": "4.0",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "module path-verified only (no cmdlet/cloud call run)",
+      "paths": [
+        {
+          "path": "C:\\Users\\<USER>\\Documents\\WindowsPowerShell\\Modules\\HAWK\\4.0",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "Untitled Goose Tool",
+      "category": "10-Cloud-Forensics",
+      "card": "references/tools/10-Cloud-Forensics/Untitled-Goose-Tool.md",
+      "inventory_version": "2.0.4 (develop snapshot)",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\10-Cloud-Forensics\\Untitled-Goose-Tool\\.venv\\Scripts\\goosey.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\10-Cloud-Forensics\\Untitled-Goose-Tool\\.venv\\Scripts\\goosey.exe",
+          "args": [
+            "--help"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 0,
+          "stderr_len": 627,
+          "note": "",
+          "output_excerpt": "INFO: Showing help with the command 'goosey -- --help'.\r\n\r\nNAME\r\n    goosey\r\n\r\nSYNOPSIS\r\n    goosey COMMAND\r\n\r\nCOMMANDS\r\n    COMMAND is one of the following:\r\n\r\n     auth\r\n       Untitled Goose Tool Authentication\r\n\r\n     honk\r\n       Untitled Goose Tool Information Gathering\r\n\r\n     autohonk\r\n       Untitled Goose Tool Information Gathering. With auto authentication! This will never stop until you tell it to.\r\n\r\n     conf\r\n       Generate Configuration Files for Goose\r\n\r\n     d4iot\r\n       Gather d4iot Information\r\n\r\n     csv\r\n       Create csv files mapping GUIDs to text\r\n\r\n     --version\r\n "
+        }
+      ]
+    },
+    {
+      "tool": "CyberChef",
+      "category": "11-Investigation-and-Case-Management",
+      "card": "references/tools/11-Investigation-and-Case-Management/CyberChef.md",
+      "inventory_version": "11.7.0",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\11-Investigation-and-Case-Management\\CyberChef\\CyberChef_v11.7.0.html",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "Wireshark",
+      "category": "12-Network-Forensics",
+      "card": "references/tools/12-Network-Forensics/Wireshark.md",
+      "inventory_version": "4.6.3",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "C:\\Program Files\\Wireshark\\Wireshark.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "4.6.3",
+          "product_version": "4.6.3"
+        },
+        {
+          "path": "C:\\Program Files\\Wireshark",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "TShark",
+      "category": "12-Network-Forensics",
+      "card": "references/tools/12-Network-Forensics/TShark.md",
+      "inventory_version": "4.6.3",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "C:\\Program Files\\Wireshark\\tshark.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "4.6.3",
+          "product_version": "4.6.3"
+        }
+      ],
+      "probes": [
+        {
+          "path": "C:\\Program Files\\Wireshark\\tshark.exe",
+          "args": [
+            "--version"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 1462,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "TShark (Wireshark) 4.6.3 (v4.6.3-0-g648f69f3e168).\r\n\r\nCopyright 1998-2026 Gerald Combs <gerald@wireshark.org> and contributors.\r\nLicensed under the terms of the GNU General Public License (version 2 or later).\r\nThis is free software; see the file named COPYING in the distribution. There is\r\nNO WARRANTY; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.\r\n\r\nCompile-time info:\r\n Bit width: 64-bit\r\n  Compiler: Microsoft Visual Studio 2022 (VC++ 14.44, build 35221)\r\n      GLib: 2.84.2\r\n With:\r\n  +brotli                     +MaxMind\r\n  +Gcrypt 1.11.2-unknown      +nghttp2 1.65.0\r\n  +"
+        },
+        {
+          "path": "C:\\Program Files\\Wireshark\\tshark.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 10375,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "TShark (Wireshark) 4.6.3 (v4.6.3-0-g648f69f3e168)\r\nDump and analyze network traffic.\r\nSee https://www.wireshark.org for more information.\r\n\r\nUsage: tshark [options] ...\r\n\r\nCapture interface:\r\n  -i <interface>, --interface <interface>\r\n                           name or idx of interface (def: first non-loopback)\r\n  -f <capture filter>      packet filter in libpcap filter syntax\r\n  -s <snaplen>, --snapshot-length <snaplen>\r\n                           packet snapshot length (def: appropriate maximum)\r\n  -p, --no-promiscuous-mode\r\n                           don't capture in promiscuous mode\r\n  -I,"
+        }
+      ]
+    },
+    {
+      "tool": "NetworkMiner",
+      "category": "12-Network-Forensics",
+      "card": "references/tools/12-Network-Forensics/NetworkMiner.md",
+      "inventory_version": "3.2.0",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\12-Network-Forensics\\NetworkMiner\\NetworkMiner.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "3.2.0",
+          "product_version": "3.2.0"
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "Zui",
+      "category": "12-Network-Forensics",
+      "card": "references/tools/12-Network-Forensics/Zui.md",
+      "inventory_version": "1.18.0",
+      "readiness": "DEFERRED",
+      "verification_level": "deferred \u2014 no installed path verified; no commands",
+      "paths": [],
+      "probes": []
+    },
+    {
+      "tool": "Zodiarc",
+      "category": "12-Network-Forensics",
+      "card": "references/tools/12-Network-Forensics/Zodiarc.md",
+      "inventory_version": "v1.0.0",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "verification_level": "path/version verified only (GUI; not launched)",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\12-Network-Forensics\\Zodiarc\\zodiarc.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        },
+        {
+          "path": "D:\\DFIR-Tools\\12-Network-Forensics\\Zodiarc",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": []
+    },
+    {
+      "tool": "oletools",
+      "category": "14-Email-and-Document-Forensics",
+      "card": "references/tools/14-Email-and-Document-Forensics/oletools.md",
+      "inventory_version": "0.60.2",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\14-Email-and-Document-Forensics\\oletools\\.venv\\Scripts\\olevba.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\14-Email-and-Document-Forensics\\oletools\\.venv\\Scripts\\olevba.exe",
+          "args": [
+            "--help"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 2422,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "usage: usage: olevba [options] <filename> [filename2 ...]\r\n\r\npositional arguments:\r\n  filenames             Files to analyze\r\n\r\noptions:\r\n  -h, --help            show this help message and exit\r\n  -r                    find files recursively in subdirectories.\r\n  -z ZIP_PASSWORD, --zip ZIP_PASSWORD\r\n                        if the file is a zip archive, open all files from it,\r\n                        using the provided password.\r\n  -p PASSWORD, --password PASSWORD\r\n                        if encrypted office files are encountered, try\r\n                        decryption with this password. May"
+        }
+      ]
+    },
+    {
+      "tool": "oledump",
+      "category": "14-Email-and-Document-Forensics",
+      "card": "references/tools/14-Email-and-Document-Forensics/oledump.md",
+      "inventory_version": "0.0.85",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\14-Email-and-Document-Forensics\\oledump\\oledump.py",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\14-Email-and-Document-Forensics\\oledump\\oledump.py",
+          "args": [],
+          "kind": "script_read",
+          "status": "read_ok",
+          "returncode": null,
+          "stdout_len": null,
+          "stderr_len": null,
+          "note": "",
+          "source_excerpt": "#!/usr/bin/env python\n\n__description__ = 'Analyze OLE files (Compound Binary Files)'\n__author__ = 'Didier Stevens'\n__version__ = '0.0.85'\n__date__ = '2026/03/16'\n\n\"\"\"\n\nSource code put in public domain by Didier Stevens, no Copyright\nhttps://DidierStevens.com\nUse at your own risk\n\n# http://www.wordarticles.com/Articles/Formats/StreamCompression.php\n\nHistory:\n  2014/08/21: start\n  2014/08/22: added "
+        },
+        {
+          "path": "D:\\DFIR-Tools\\14-Email-and-Document-Forensics\\oledump\\.venv\\Scripts\\python.exe",
+          "args": [
+            "D:\\DFIR-Tools\\14-Email-and-Document-Forensics\\oledump\\oledump.py",
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 2873,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Usage: oledump.py [options] [file]\r\nAnalyze OLE files (Compound Binary Files)\r\n\r\nOptions:\r\n  --version             show program's version number and exit\r\n  -h, --help            show this help message and exit\r\n  -m, --man             Print manual\r\n  -s SELECT, --select=SELECT\r\n                        select item nr for dumping (a for all)\r\n  -d, --dump            perform dump\r\n  -x, --hexdump         perform hex dump\r\n  -a, --asciidump       perform ascii dump\r\n  -A, --asciidumprle    perform ascii dump with RLE\r\n  -S, --strings         perform strings dump\r\n  -T, --headtail        do head &"
+        }
+      ]
+    },
+    {
+      "tool": "PDFiD",
+      "category": "14-Email-and-Document-Forensics",
+      "card": "references/tools/14-Email-and-Document-Forensics/PDFiD.md",
+      "inventory_version": "0.2.10",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\14-Email-and-Document-Forensics\\PDFiD\\pdfid.py",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\14-Email-and-Document-Forensics\\PDFiD\\pdfid.py",
+          "args": [],
+          "kind": "script_read",
+          "status": "read_ok",
+          "returncode": null,
+          "stdout_len": null,
+          "stderr_len": null,
+          "note": "",
+          "source_excerpt": "#!/usr/bin/env python\n\n__description__ = 'Tool to test a PDF file'\n__author__ = 'Didier Stevens'\n__version__ = '0.2.10'\n__date__ = '2025/03/05'\n\n\"\"\"\n\nTool to test a PDF file\n\nSource code put in public domain by Didier Stevens, no Copyright\nhttps://DidierStevens.com\nUse at your own risk\n\nHistory:\n  2009/03/27: start\n  2009/03/28: scan option\n  2009/03/29: V0.0.2: xml output\n  2009/03/31: V0.0.3: /O"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\14-Email-and-Document-Forensics\\PDFiD\\.venv\\Scripts\\python.exe",
+          "args": [
+            "D:\\DFIR-Tools\\14-Email-and-Document-Forensics\\PDFiD\\pdfid.py",
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 1740,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Usage: pdfid.py [options] [pdf-file|zip-file|url|@file] ...\r\nTool to test a PDF file\r\n\r\nArguments:\r\npdf-file and zip-file can be a single file, several files, and/or @file\r\n@file: run PDFiD on each file listed in the text file specified\r\nwildcards are supported\r\n\r\nSource code put in the public domain by Didier Stevens, no Copyright\r\nUse at your own risk\r\nhttps://DidierStevens.com\r\n\r\nOptions:\r\n  --version             show program's version number and exit\r\n  -h, --help            show this help message and exit\r\n  -s, --scan            scan the given directory\r\n  -a, --all             display a"
+        }
+      ]
+    },
+    {
+      "tool": "pdf-parser",
+      "category": "14-Email-and-Document-Forensics",
+      "card": "references/tools/14-Email-and-Document-Forensics/pdf-parser.md",
+      "inventory_version": "0.7.14",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\14-Email-and-Document-Forensics\\pdf-parser\\pdf-parser.py",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\14-Email-and-Document-Forensics\\pdf-parser\\pdf-parser.py",
+          "args": [],
+          "kind": "script_read",
+          "status": "read_ok",
+          "returncode": null,
+          "stdout_len": null,
+          "stderr_len": null,
+          "note": "",
+          "source_excerpt": "#!/usr/bin/env python\n\n__description__ = 'pdf-parser, use it to parse a PDF document'\n__author__ = 'Didier Stevens'\n__version__ = '0.7.14'\n__date__ = '2026/03/07'\n__minimum_python_version__ = (2, 5, 1)\n__maximum_python_version__ = (3, 13, 9)\n\n\"\"\"\nSource code put in public domain by Didier Stevens, no Copyright\nhttps://DidierStevens.com\nUse at your own risk\n\nHistory:\n  2008/05/02: continue\n  2008/0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\14-Email-and-Document-Forensics\\pdf-parser\\.venv\\Scripts\\python.exe",
+          "args": [
+            "D:\\DFIR-Tools\\14-Email-and-Document-Forensics\\pdf-parser\\pdf-parser.py",
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 2919,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Usage: pdf-parser.py [options] pdf-file|zip-file|url\r\npdf-parser, use it to parse a PDF document\r\n\r\nOptions:\r\n  --version             show program's version number and exit\r\n  -h, --help            show this help message and exit\r\n  -m, --man             Print manual\r\n  -s SEARCH, --search=SEARCH\r\n                        string to search in indirect objects (except streams)\r\n  -f, --filter          pass stream object through filters (FlateDecode,\r\n                        ASCIIHexDecode, ASCII85Decode, LZWDecode and\r\n                        RunLengthDecode only)\r\n  -o OBJECT, --object=OBJECT\r\n "
+        }
+      ]
+    },
+    {
+      "tool": "libpff",
+      "category": "14-Email-and-Document-Forensics",
+      "card": "references/tools/14-Email-and-Document-Forensics/libpff.md",
+      "inventory_version": "UNKNOWN",
+      "readiness": "EXCLUDED_BY_USER",
+      "verification_level": "excluded \u2014 no executable/path or commands verified",
+      "paths": [],
+      "probes": []
+    },
+    {
+      "tool": "ExifTool",
+      "category": "14-Email-and-Document-Forensics",
+      "card": "references/tools/14-Email-and-Document-Forensics/ExifTool.md",
+      "inventory_version": "bundled with ShareX",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "C:\\Program Files\\ShareX\\exiftool.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.6",
+          "product_version": "13.29"
+        }
+      ],
+      "probes": [
+        {
+          "path": "C:\\Program Files\\ShareX\\exiftool.exe",
+          "args": [
+            "-ver"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 7,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "13.29"
+        },
+        {
+          "path": "C:\\Program Files\\ShareX\\exiftool.exe",
+          "args": [
+            "-a",
+            "-G1",
+            "D:\\DFIR-Cases\\_validation\\phase4c-20261215\\synthetic_sources\\synthetic_small.bin"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 1,
+          "stdout_len": 664,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "[ExifTool]      ExifTool Version Number         : 13.29\r\n[ExifTool]      Error                           : Unknown file type\r\n[System]        File Name                       : synthetic_small.bin\r\n[System]        Directory                       : D:/DFIR-Cases/_validation/phase4c-20261215/synthetic_sources\r\n[System]        File Size                       : 1045 bytes\r\n[System]        File Modification Date/Time     : 2026:12:15 23:34:51+08:00\r\n[System]        File Access Date/Time           : 2026:12:15 23:38:47+08:00\r\n[System]        File Creation Date/Time         : 2026:12:15 23:34:51+08:00"
+        }
+      ]
+    },
+    {
+      "tool": "TrID",
+      "category": "15-File-Analysis-and-Data-Recovery",
+      "card": "references/tools/15-File-Analysis-and-Data-Recovery/TrID.md",
+      "inventory_version": "2.24",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "synthetic-processing-validated + invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\15-File-Analysis-and-Data-Recovery\\TrID\\trid.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\15-File-Analysis-and-Data-Recovery\\TrID\\trid.exe",
+          "args": [
+            "-?"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 1,
+          "stdout_len": 681,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "TrID/32 - File Identifier v2.24 - (C) 2003-16 By M.Pontello\r\n\r\nUsage: TrID <[path]filespec(s)...> [-ae|-ce] [-d:file] [-ns] [-n:nn]\r\n                                   [-@] [-v] [-w] [-?]\r\n\r\nWhere: <filespec> Files to identify/analyze\r\n       -ae        Add guessed extension to filename\r\n       -ce        Change filename extension\r\n       -d:file    Use the specified defs package\r\n       -ns        Disable unique strings check\r\n       -n:nn      Number of matches to show (default: 5)\r\n       -@         Read file list from stdin\r\n       -v         Verbose mode - display def name, author, etc.\r\n"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\15-File-Analysis-and-Data-Recovery\\TrID\\trid.exe",
+          "args": [
+            "D:\\DFIR-Cases\\_validation\\phase4c-20261215\\synthetic_sources\\synthetic_small.bin"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 362,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "TrID/32 - File Identifier v2.24 - (C) 2003-16 By M.Pontello\r\nDefinitions found:  22930\r\nAnalyzing...\r\n\r\nCollecting data from file: D:\\DFIR-Cases\\_validation\\phase4c-20261215\\synthetic_sources\\synthetic_small.bin\r\n 41.6% (.SYN) FL Studio SimSynth Preset (5000/1)\r\n 33.3% (.) Future Composer SynthSound (4000/1)\r\n 25.0% (.SNG) Synder SNG-Player module (3000/1)"
+        }
+      ]
+    },
+    {
+      "tool": "Binwalk",
+      "category": "15-File-Analysis-and-Data-Recovery",
+      "card": "references/tools/15-File-Analysis-and-Data-Recovery/Binwalk.md",
+      "inventory_version": "UNKNOWN",
+      "readiness": "EXCLUDED_BY_USER",
+      "verification_level": "excluded \u2014 no executable/path or commands verified",
+      "paths": [],
+      "probes": []
+    },
+    {
+      "tool": "hashdeep",
+      "category": "15-File-Analysis-and-Data-Recovery",
+      "card": "references/tools/15-File-Analysis-and-Data-Recovery/hashdeep.md",
+      "inventory_version": "4.4",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "synthetic-processing-validated + invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\15-File-Analysis-and-Data-Recovery\\hashdeep\\hashdeep64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\15-File-Analysis-and-Data-Recovery\\hashdeep\\hashdeep64.exe",
+          "args": [
+            "-h"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 1299,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "hashdeep64.exe version 4.4 by Jesse Kornblum and Simson Garfinkel.\r\nC:\\> hashdeep64.exe [OPTION]... [FILES]...\r\n-c <alg1,[alg2]> - Compute hashes only. Defaults are MD5 and SHA-256\r\n                   legal values: md5,sha1,sha256,tiger,whirlpool,\r\n-p <size> - piecewise mode. Files are broken into blocks for hashing\r\n-r        - recursive mode. All subdirectories are traversed\r\n-d        - output in DFXML (Digital Forensics XML)\r\n-k <file> - add a file of known hashes\r\n-a        - audit mode. Validates FILES against known hashes. Requires -k\r\n-m        - matching mode. Requires -k\r\n-x        -"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\15-File-Analysis-and-Data-Recovery\\hashdeep\\hashdeep64.exe",
+          "args": [
+            "-c",
+            "sha256",
+            "D:\\DFIR-Cases\\_validation\\phase4c-20261215\\synthetic_sources\\synthetic_small.bin"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 506,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "%%%% HASHDEEP-1.0\r\n%%%% size,sha256,filename\r\n## Invoked from: D:\\DFIR-Tools\\15-File-Analysis-and-Data-Recovery\\hashdeep\r\n## D:\\DFIR-Tools\\15-File-Analysis-and-Data-Recovery\\hashdeep> D:\\DFIR-Tools\\15-File-Analysis-and-Data-Recovery\\hashdeep\\hashdeep64.exe -c sha256 D:\\DFIR-Cases\\_validation\\phase4c-20261215\\synthetic_sources\\synthetic_small.bin\r\n## \r\n1045,348069adc64cd54804b85f8d3f0a057c3c0238d71af1a7618062c868d8a49ac3,D:\\DFIR-Cases\\_validation\\phase4c-20261215\\synthetic_sources\\synthetic_small.bin"
+        }
+      ]
+    },
+    {
+      "tool": "ssdeep",
+      "category": "15-File-Analysis-and-Data-Recovery",
+      "card": "references/tools/15-File-Analysis-and-Data-Recovery/ssdeep.md",
+      "inventory_version": "2.14.1",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "synthetic-processing-validated + invocation-verified",
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\15-File-Analysis-and-Data-Recovery\\ssdeep\\ssdeep.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "D:\\DFIR-Tools\\15-File-Analysis-and-Data-Recovery\\ssdeep\\ssdeep.exe",
+          "args": [
+            "-V"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 9,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "2.14.1"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\15-File-Analysis-and-Data-Recovery\\ssdeep\\ssdeep.exe",
+          "args": [
+            "D:\\DFIR-Cases\\_validation\\phase4c-20261215\\synthetic_sources\\synthetic_small.bin"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 224,
+          "stderr_len": 75,
+          "note": "",
+          "output_excerpt": "ssdeep,1.1--blocksize:hash:hash,filename\r\r\n12:H6dlv88Smj1MKbRiohf5Te9TogKbnnkZgtq/kuDcUlezO67Uc9wcYVfEWx89qalB:HcTyKbdhM98gKbnkKMDc9LwqQib,\"D:\\DFIR-Cases\\_validation\\phase4c-20261215\\synthetic_sources\\synthetic_small.bin\"\r\r\n\nssdeep: Did not process files large enough to produce meaningful results"
+        }
+      ]
+    },
+    {
+      "tool": "TLSH",
+      "category": "15-File-Analysis-and-Data-Recovery",
+      "card": "references/tools/15-File-Analysis-and-Data-Recovery/TLSH.md",
+      "inventory_version": "py-tlsh 5.0.0",
+      "readiness": "NEEDS_DEPENDENCY_RESOLUTION",
+      "verification_level": "invocation-verified (Python package import/version probe only; no CLI entry verified)",
+      "paths": [
+        {
+          "path": "C:\\Users\\<USER>\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\tlsh",
+          "exists": false,
+          "kind": "",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "C:\\Users\\<USER>\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+          "args": [
+            "-c",
+            "import tlsh; print(tlsh.__file__)"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 96,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "C:\\Users\\<USER>\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\tlsh.cp311-win_amd64.pyd"
+        }
+      ]
+    },
+    {
+      "tool": "ripgrep",
+      "category": "17-Utilities-and-Dependencies",
+      "card": "references/tools/17-Utilities-and-Dependencies/ripgrep.md",
+      "inventory_version": "bundled (VS Code / Antigravity)",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "synthetic-processing-validated + invocation-verified",
+      "paths": [
+        {
+          "path": "C:\\Program Files\\Microsoft VS Code\\resources\\app\\node_modules\\@vscode\\ripgrep\\bin\\rg.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        },
+        {
+          "path": "C:\\Users\\<USER>\\AppData\\Local\\Programs\\Antigravity IDE\\resources\\app\\node_modules\\@vscode\\ripgrep\\bin\\rg.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "C:\\Program Files\\Microsoft VS Code\\resources\\app\\node_modules\\@vscode\\ripgrep\\bin\\rg.exe",
+          "args": [
+            "--version"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 75,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "ripgrep 13.0.0 (rev af6b6c543b)\n-SIMD -AVX (compiled)\n+SIMD +AVX (runtime)"
+        },
+        {
+          "path": "C:\\Program Files\\Microsoft VS Code\\resources\\app\\node_modules\\@vscode\\ripgrep\\bin\\rg.exe",
+          "args": [
+            "-n",
+            "SYNTHETIC",
+            "D:\\DFIR-Cases\\_validation\\phase4c-20261215\\synthetic_sources\\synthetic_small.bin"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 56,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "binary file matches (found \"\\0\" byte around offset 243)"
+        }
+      ]
+    },
+    {
+      "tool": "7-Zip",
+      "category": "17-Utilities-and-Dependencies",
+      "card": "references/tools/17-Utilities-and-Dependencies/7-Zip.md",
+      "inventory_version": "25.01",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "C:\\Program Files\\7-Zip\\7z.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "25.01",
+          "product_version": "25.01"
+        },
+        {
+          "path": "C:\\Program Files\\7-Zip",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "C:\\Program Files\\7-Zip\\7z.exe",
+          "args": [],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 2916,
+          "stderr_len": 0,
+          "note": "no args help",
+          "output_excerpt": "7-Zip 25.01 (x64) : Copyright (c) 1999-2025 Igor Pavlov : 2025-08-03\r\n\r\nUsage: 7z <command> [<switches>...] <archive_name> [<file_names>...] [@listfile]\r\n\r\n<Commands>\r\n  a : Add files to archive\r\n  b : Benchmark\r\n  d : Delete files from archive\r\n  e : Extract files from archive (without using directory names)\r\n  h : Calculate hash values for files\r\n  i : Show information about supported formats\r\n  l : List contents of archive\r\n  rn : Rename files in archive\r\n  t : Test integrity of archive\r\n  u : Update files to archive\r\n  x : eXtract files with full paths\r\n\r\n<Switches>\r\n  -- : Stop switches a"
+        },
+        {
+          "path": "C:\\Program Files\\7-Zip\\7z.exe",
+          "args": [
+            "l",
+            "D:\\DFIR-Cases\\_validation\\phase4c-20261215\\synthetic_sources\\synthetic_small.bin"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 2,
+          "stdout_len": 252,
+          "stderr_len": 129,
+          "note": "",
+          "output_excerpt": "7-Zip 25.01 (x64) : Copyright (c) 1999-2025 Igor Pavlov : 2025-08-03\r\n\r\nScanning the drive for archives:\r\n1 file, 1045 bytes (2 KiB)\r\n\r\nListing archive: D:\\DFIR-Cases\\_validation\\phase4c-20261215\\synthetic_sources\\synthetic_small.bin\r\n\r\n\r\nErrors: 1\r\n\n\r\nERROR: D:\\DFIR-Cases\\_validation\\phase4c-20261215\\synthetic_sources\\synthetic_small.bin : Cannot open the file as archive"
+        }
+      ]
+    },
+    {
+      "tool": "Splunk Community",
+      "category": "17-Utilities-and-Dependencies",
+      "card": "references/tools/17-Utilities-and-Dependencies/Splunk-Community.md",
+      "inventory_version": "Splunk Enterprise 10.4.0.0",
+      "readiness": "READY_FOR_AUTOMATION",
+      "verification_level": "invocation-verified",
+      "paths": [
+        {
+          "path": "C:\\Program Files\\Splunk\\bin\\splunk.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "10.4.0",
+          "product_version": "10.4.0 (Build f798d4d49089)"
+        },
+        {
+          "path": "C:\\Program Files\\Splunk",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "probes": [
+        {
+          "path": "C:\\Program Files\\Splunk\\bin\\splunk.exe",
+          "args": [
+            "--version"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 36,
+          "stderr_len": 0,
+          "note": "",
+          "output_excerpt": "Splunk 10.4.0 (build f798d4d49089)"
+        },
+        {
+          "path": "C:\\Program Files\\Splunk\\bin\\splunk.exe",
+          "args": [
+            "help"
+          ],
+          "kind": "exe",
+          "status": "ran",
+          "returncode": 0,
+          "stdout_len": 2817,
+          "stderr_len": 130,
+          "note": "",
+          "output_excerpt": "Welcome to Splunk's Command Line Interface (CLI).\r\r\n\r\r\n    Type these commands for more help:\r\r\n\r\r\n        help [command]             type a command name to access its help page\r\r\n        help [object]              type an object name to access its help page\r\r\n        help [topic]               type a topic keyword to get help on a topic\r\r\n        help commands              display a full list of CLI commands\r\r\n        help clustering            commands that can be used to configure the clustering setup\r\r\n        help shclustering          commands that can be used to configure the Search Hea"
+        }
+      ]
+    }
+  ]
+}

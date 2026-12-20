@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "windows-dfir-phase5f-reasoning.v1",
+  "title": "Phase 5F forensic reasoning assessment",
+  "type": "object",
+  "required": ["schema", "case_id", "question_id", "question", "conclusion_status", "confidence", "observations", "evidence_refs", "artifact_interpretations", "corroboration", "contradictions", "benign_explanations", "missing_evidence", "proposed_pivots", "hypothesis_update"],
+  "properties": {
+    "schema": {"const": "windows-dfir.phase5f-reasoning.v1"},
+    "conclusion_status": {"enum": ["insufficient_evidence", "observed_requires_corroboration", "supported_by_evidence", "contested_needs_review", "not_observed_in_available_evidence"]},
+    "confidence": {"enum": ["none", "low", "medium", "high"]},
+    "hypothesis_update": {"type": "object", "properties": {"confirmed_finding": {"const": false}}},
+    "model_interpretation": {"type": ["object", "null"]}
+  }
+}

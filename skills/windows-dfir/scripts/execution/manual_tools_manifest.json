@@ -1,0 +1,312 @@
+{
+  "schema": "windows-dfir.manual-tools-manifest.v1",
+  "root": "D:\\DFIR-Tools\\Manual Tools",
+  "exclude_from": [
+    "auto_discovery",
+    "reference_loading",
+    "tool_selection",
+    "automated_execution"
+  ],
+  "migrated_at": "2026-12-17T05:11:50Z",
+  "tools": [
+    {
+      "tool_id": "ftk-imager",
+      "name": "FTK Imager",
+      "kind": "dir",
+      "original_path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\FTK Imager",
+      "manual_path": "D:\\DFIR-Tools\\Manual Tools\\FTK Imager",
+      "moved": true,
+      "verified": true,
+      "file_count": 77,
+      "size_bytes": 135079201
+    },
+    {
+      "tool_id": "magnet-ram-capture",
+      "name": "Magnet RAM Capture",
+      "kind": "file",
+      "original_path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\MRCv120.exe",
+      "manual_path": "D:\\DFIR-Tools\\Manual Tools\\Magnet RAM Capture\\MRCv120.exe",
+      "moved": true,
+      "verified": true,
+      "file_count": 1,
+      "size_bytes": 351584
+    },
+    {
+      "tool_id": "arsenal-image-mounter",
+      "name": "Arsenal Image Mounter",
+      "kind": "dir",
+      "original_path": "D:\\DFIR-Tools\\02-Disk-Forensics\\Arsenal-Image-Mounter",
+      "manual_path": "D:\\DFIR-Tools\\Manual Tools\\Arsenal Image Mounter",
+      "moved": true,
+      "verified": true,
+      "file_count": 161,
+      "size_bytes": 64878900
+    },
+    {
+      "tool_id": "volatility-workbench",
+      "name": "Volatility Workbench",
+      "kind": "dir",
+      "original_path": "D:\\DFIR-Tools\\03-Memory-Analysis\\VolatilityWorkbench",
+      "manual_path": "D:\\DFIR-Tools\\Manual Tools\\Volatility Workbench",
+      "moved": true,
+      "verified": true,
+      "file_count": 11,
+      "size_bytes": 16881293
+    },
+    {
+      "tool_id": "browsinghistoryview",
+      "name": "BrowsingHistoryView",
+      "kind": "dir",
+      "original_path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\BrowsingHistoryView",
+      "manual_path": "D:\\DFIR-Tools\\Manual Tools\\BrowsingHistoryView",
+      "moved": true,
+      "verified": true,
+      "file_count": 3,
+      "size_bytes": 525022
+    },
+    {
+      "tool_id": "usbdeview",
+      "name": "USBDeview",
+      "kind": "dir",
+      "original_path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\USBDeview",
+      "manual_path": "D:\\DFIR-Tools\\Manual Tools\\USBDeview",
+      "moved": true,
+      "verified": true,
+      "file_count": 3,
+      "size_bytes": 258212
+    },
+    {
+      "tool_id": "fulleventlogview",
+      "name": "FullEventLogView",
+      "kind": "dir",
+      "original_path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\FullEventLogView",
+      "manual_path": "D:\\DFIR-Tools\\Manual Tools\\FullEventLogView",
+      "moved": true,
+      "verified": true,
+      "file_count": 3,
+      "size_bytes": 223695
+    },
+    {
+      "tool_id": "wmi-explorer",
+      "name": "WMI Explorer",
+      "kind": "dir",
+      "original_path": "D:\\DFIR-Tools\\06-Persistence\\WMI-Explorer",
+      "manual_path": "D:\\DFIR-Tools\\Manual Tools\\WMI Explorer",
+      "moved": true,
+      "verified": true,
+      "file_count": 1,
+      "size_bytes": 612864
+    },
+    {
+      "tool_id": "irflow-timeline-windows",
+      "name": "IRFlow Timeline Windows",
+      "kind": "dir",
+      "original_path": "D:\\DFIR-Tools\\07-Forensic-Timeline-Analysis\\IRFlow-Timeline-Windows",
+      "manual_path": "D:\\DFIR-Tools\\Manual Tools\\IRFlow Timeline Windows",
+      "moved": true,
+      "verified": true,
+      "file_count": 5538,
+      "size_bytes": 601058486
+    },
+    {
+      "tool_id": "cyberchef",
+      "name": "CyberChef",
+      "kind": "dir",
+      "original_path": "D:\\DFIR-Tools\\11-Investigation-and-Case-Management\\CyberChef",
+      "manual_path": "D:\\DFIR-Tools\\Manual Tools\\CyberChef",
+      "moved": true,
+      "verified": true,
+      "file_count": 132,
+      "size_bytes": 83506579
+    },
+    {
+      "tool_id": "networkminer",
+      "name": "NetworkMiner",
+      "kind": "dir",
+      "original_path": "D:\\DFIR-Tools\\12-Network-Forensics\\NetworkMiner",
+      "manual_path": "D:\\DFIR-Tools\\Manual Tools\\NetworkMiner",
+      "moved": true,
+      "verified": true,
+      "file_count": 49,
+      "size_bytes": 13532470
+    },
+    {
+      "tool_id": "zodiarc",
+      "name": "Zodiarc",
+      "kind": "dir",
+      "original_path": "D:\\DFIR-Tools\\12-Network-Forensics\\Zodiarc",
+      "manual_path": "D:\\DFIR-Tools\\Manual Tools\\Zodiarc",
+      "moved": true,
+      "verified": true,
+      "file_count": 1051,
+      "size_bytes": 289984464
+    }
+  ],
+  "shortcuts": [
+    {
+      "tool_id": "autopsy",
+      "name": "Autopsy",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\Autopsy.lnk",
+      "target": "C:\\Program Files\\Autopsy-4.22.1\\bin\\autopsy64.exe",
+      "working_directory": "C:\\Program Files\\Autopsy-4.22.1\\bin",
+      "action": "preserve_installed_or_shared_create_shortcut",
+      "shortcut_exists": true,
+      "target_exists": true
+    },
+    {
+      "tool_id": "hxd",
+      "name": "HxD",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\HxD.lnk",
+      "target": "C:\\Program Files\\HxD\\HxD.exe",
+      "working_directory": "C:\\Program Files\\HxD",
+      "action": "preserve_installed_or_shared_create_shortcut",
+      "shortcut_exists": true,
+      "target_exists": true
+    },
+    {
+      "tool_id": "registry-explorer",
+      "name": "Registry Explorer",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\Registry Explorer.lnk",
+      "target": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\RegistryExplorer\\RegistryExplorer.exe",
+      "working_directory": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\RegistryExplorer",
+      "action": "preserve_installed_or_shared_create_shortcut",
+      "shortcut_exists": true,
+      "target_exists": true
+    },
+    {
+      "tool_id": "shellbags-explorer",
+      "name": "ShellBags Explorer",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\ShellBags Explorer.lnk",
+      "target": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\ShellBagsExplorer\\ShellBagsExplorer.exe",
+      "working_directory": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\ShellBagsExplorer",
+      "action": "preserve_installed_or_shared_create_shortcut",
+      "shortcut_exists": true,
+      "target_exists": true
+    },
+    {
+      "tool_id": "db-browser-for-sqlite",
+      "name": "DB Browser for SQLite",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\DB Browser for SQLite.lnk",
+      "target": "C:\\Program Files\\DB Browser for SQLite\\DB Browser for SQLite.exe",
+      "working_directory": "C:\\Program Files\\DB Browser for SQLite",
+      "action": "preserve_installed_or_shared_create_shortcut",
+      "shortcut_exists": true,
+      "target_exists": true
+    },
+    {
+      "tool_id": "esedatabaseview",
+      "name": "ESEDatabaseView",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\ESEDatabaseView.lnk",
+      "target": "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\ESEDatabaseView\\ESEDatabaseView.exe",
+      "working_directory": "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\ESEDatabaseView",
+      "action": "preserve_installed_or_shared_create_shortcut",
+      "shortcut_exists": true,
+      "target_exists": true
+    },
+    {
+      "tool_id": "thumbcache-viewer",
+      "name": "Thumbcache Viewer",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\Thumbcache Viewer.lnk",
+      "target": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Inquisitor\\bin\\thumbcache_viewer_64\\thumbcache_viewer.exe",
+      "working_directory": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Inquisitor\\bin\\thumbcache_viewer_64",
+      "action": "preserve_installed_or_shared_create_shortcut",
+      "shortcut_exists": true,
+      "target_exists": true
+    },
+    {
+      "tool_id": "event-log-explorer",
+      "name": "Event Log Explorer",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\Event Log Explorer.lnk",
+      "target": "C:\\Program Files (x86)\\Event Log Explorer\\elex.exe",
+      "working_directory": "C:\\Program Files (x86)\\Event Log Explorer",
+      "action": "preserve_installed_or_shared_create_shortcut",
+      "shortcut_exists": true,
+      "target_exists": true
+    },
+    {
+      "tool_id": "autoruns",
+      "name": "Autoruns",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\Autoruns.lnk",
+      "target": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\Autoruns64.exe",
+      "working_directory": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite",
+      "action": "preserve_installed_or_shared_create_shortcut",
+      "shortcut_exists": true,
+      "target_exists": true
+    },
+    {
+      "tool_id": "timeline-explorer",
+      "name": "Timeline Explorer",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\Timeline Explorer.lnk",
+      "target": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\TimelineExplorer\\TimelineExplorer.exe",
+      "working_directory": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\TimelineExplorer",
+      "action": "preserve_installed_or_shared_create_shortcut",
+      "shortcut_exists": true,
+      "target_exists": true
+    },
+    {
+      "tool_id": "process-explorer",
+      "name": "Process Explorer",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\Process Explorer.lnk",
+      "target": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\procexp64.exe",
+      "working_directory": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite",
+      "action": "preserve_installed_or_shared_create_shortcut",
+      "shortcut_exists": true,
+      "target_exists": true
+    },
+    {
+      "tool_id": "process-monitor",
+      "name": "Process Monitor",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\Process Monitor.lnk",
+      "target": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\Procmon64.exe",
+      "working_directory": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite",
+      "action": "preserve_installed_or_shared_create_shortcut",
+      "shortcut_exists": true,
+      "target_exists": true
+    },
+    {
+      "tool_id": "tcpview",
+      "name": "TCPView",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\TCPView.lnk",
+      "target": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\tcpview64.exe",
+      "working_directory": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite",
+      "action": "preserve_installed_or_shared_create_shortcut",
+      "shortcut_exists": true,
+      "target_exists": true
+    },
+    {
+      "tool_id": "wireshark",
+      "name": "Wireshark",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\Wireshark.lnk",
+      "target": "C:\\Program Files\\Wireshark\\Wireshark.exe",
+      "working_directory": "C:\\Program Files\\Wireshark",
+      "action": "preserve_installed_or_shared_create_shortcut",
+      "shortcut_exists": true,
+      "target_exists": true
+    }
+  ],
+  "broken_references": [
+    {
+      "tool_id": "onenoteanalyzer",
+      "name": "OneNoteAnalyzer",
+      "shortcut": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\OneNoteAnalyzer.lnk",
+      "shortcut_exists": true,
+      "target": "C:\\Users\\mare\\AppData\\Local\\Programs\\retoolkit\\Malicious Document and LNK\\OneNoteAnalyzer\\OneNoteAnalyzer.bat",
+      "target_exists": false,
+      "action": "flag_broken_not_migrated"
+    }
+  ],
+  "installed_apps_preserved": [
+    "Autopsy 4.22.1",
+    "HxD",
+    "DB Browser for SQLite",
+    "Event Log Explorer",
+    "Wireshark/TShark/Npcap"
+  ],
+  "shared_suites_preserved": [
+    "Zimmerman",
+    "SysinternalsSuite",
+    "Inquisitor",
+    "Autopsy",
+    "Wireshark"
+  ]
+}

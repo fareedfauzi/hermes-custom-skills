@@ -1,0 +1,48 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Phase 5E multi-tool finding reconciliation",
+  "type": "object",
+  "required": [
+    "schema",
+    "counts",
+    "per_tool",
+    "questions"
+  ],
+  "properties": {
+    "schema": {
+      "const": "windows-dfir.phase5e-reconciliation.v1"
+    },
+    "counts": {
+      "type": "object"
+    },
+    "per_tool": {
+      "type": "object"
+    },
+    "finding_records": {
+      "type": "integer"
+    },
+    "tools_observed_in_detection_records": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "independence_caveat": {
+      "type": "string"
+    },
+    "questions": {
+      "type": "object"
+    },
+    "limits": {
+      "type": "object",
+      "properties": {
+        "original_records_deleted": {
+          "const": false
+        },
+        "auto_confirms_findings": {
+          "const": false
+        }
+      }
+    }
+  }
+}

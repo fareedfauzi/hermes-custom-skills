@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "phase5d-investigation.schema.json",
+  "title": "Windows DFIR Phase 5D state v2",
+  "type": "object",
+  "required": [
+    "schema", "schema_version", "revision", "case_id", "investigation_id",
+    "objective", "actor", "status", "hypotheses", "evidence_gaps",
+    "contradictions", "hunts", "pivots", "checkpoints", "history",
+    "created_at", "updated_at"
+  ],
+  "properties": {
+    "schema": {"const": "windows-dfir-phase5d-investigation-state.v2"},
+    "schema_version": {"const": "2.0"},
+    "revision": {"type": "integer", "minimum": 0},
+    "case_id": {"type": "string", "minLength": 1},
+    "investigation_id": {"type": "string", "pattern": "^INV-\\d{8}-\\d{6}-[a-f0-9]{6}$"},
+    "objective": {"type": "string", "minLength": 1},
+    "actor": {"type": "string", "minLength": 1},
+    "status": {"enum": ["in_progress", "interrupted", "stopped", "completed"]},
+    "active_hypothesis_id": {"type": ["string", "null"]},
+    "stop_reason": {
+      "type": ["object", "null"],
+      "required": ["code", "detail", "recorded_at"],
+      "properties": {
+        "code": {"enum": ["user_cancelled", "step_bound_reached", "max_results_reached", "no_remaining_evidence", "source_evidence_unavailable", "contradiction_unresolved", "investigation_complete", "authorization_boundary", "manual_input_required", "interruption_checkpoint"]},
+        "detail": {"type": "string"},
+        "recorded_at": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "hypotheses": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["hypothesis_id", "statement", "claim_scope", "status", "confidence", "support", "support_summary", "alternatives"],
+        "properties": {
+          "hypothesis_id": {"type": "string", "pattern": "^H-\\d{3,}$"},
+          "statement": {"type": "string", "minLength": 1},
+          "claim_scope": {"type": "string", "minLength": 1},
+          "status": {"enum": ["unverified_hypothesis", "supported_by_evidence", "needs_more_evidence", "refuted_by_evidence"]},
+          "confidence": {"enum": ["none", "low", "medium", "high"]},
+          "support": {"type": "array", "items": {"type": "object", "required": ["record_ref", "source_family", "evidence_id", "independence_group"]}},
+          "support_summary": {"type": "object", "required": ["record_count", "independent_group_count", "source_families"]},
+          "alternatives": {"type": "array", "items": {"type": "string"}},
+          "contradiction_ids": {"type": "array", "items": {"type": "string"}},
+          "evidence_gap_ids": {"type": "array", "items": {"type": "string"}}
+        },
+        "additionalProperties": true
+      }
+    },
+    "evidence_gaps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["gap_id", "missing_item", "question", "priority", "status", "hypothesis_ids"],
+        "properties": {
+          "gap_id": {"type": "string", "pattern": "^GAP-\\d{3,}$"},
+          "missing_item": {"type": "string", "minLength": 1},
+          "question": {"type": "string", "minLength": 1},
+          "priority": {"enum": ["critical", "high", "medium", "low"]},
+          "status": {"enum": ["open", "resolved", "waived"]},
+          "hypothesis_ids": {"type": "array", "items": {"type": "string"}}
+        },
+        "additionalProperties": true
+      }
+    },
+    "contradictions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["contradiction_id", "hypothesis_id", "record_refs", "description", "status"],
+        "properties": {
+          "contradiction_id": {"type": "string", "pattern": "^CON-\\d{3,}$"},
+          "hypothesis_id": {"type": "string"},
+          "record_refs": {"type": "array", "minItems": 2, "uniqueItems": true, "items": {"type": "string"}},
+          "description": {"type": "string", "minLength": 1},
+          "status": {"enum": ["unresolved", "resolved"]},
+          "resolution": {"type": ["string", "null"]}
+        },
+        "additionalProperties": true
+      }
+    },
+    "hunts": {"type": "array", "items": {"type": "object"}},
+    "pivots": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["pivot_id", "hypothesis_id", "kind", "allowed", "status", "actions"],
+        "properties": {
+          "pivot_id": {"type": "string", "pattern": "^PIV-\\d{3,}$"},
+          "hypothesis_id": {"type": "string"},
+          "kind": {"type": "string", "minLength": 1},
+          "allowed": {"type": "boolean"},
+          "status": {"enum": ["proposed", "rejected", "recorded"]},
+          "actions": {"type": "array", "maxItems": 0}
+        },
+        "additionalProperties": true
+      }
+    },
+    "checkpoints": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["checkpoint_id", "phase", "cursor", "reason", "status"],
+        "properties": {
+          "checkpoint_id": {"type": "string", "pattern": "^CP-\\d{3,}$"},
+          "phase": {"type": "string", "minLength": 1},
+          "cursor": {"type": "object"},
+          "reason": {"type": "string", "minLength": 1},
+          "status": {"enum": ["resumable", "paused", "consumed"]}
+        },
+        "additionalProperties": true
+      }
+    },
+    "history": {"type": "array", "items": {"type": "object"}},
+    "created_at": {"type": "string"},
+    "updated_at": {"type": "string"}
+  },
+  "additionalProperties": true
+}

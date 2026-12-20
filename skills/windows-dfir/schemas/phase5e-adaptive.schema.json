@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Phase 5E adaptive investigation summary",
+  "type": "object",
+  "required": [
+    "schema",
+    "case_id",
+    "investigation_id",
+    "objective",
+    "status",
+    "hypotheses",
+    "evidence_gaps",
+    "contradictions",
+    "pivots_executed"
+  ],
+  "properties": {
+    "schema": {
+      "const": "windows-dfir.phase5e-adaptive-summary.v1"
+    },
+    "case_id": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "in_progress",
+        "stopped",
+        "interrupted"
+      ]
+    },
+    "stop_reason": {
+      "type": [
+        "object",
+        "null"
+      ]
+    },
+    "hypotheses": {
+      "type": "array"
+    },
+    "evidence_gaps": {
+      "type": "array"
+    },
+    "contradictions": {
+      "type": "array"
+    },
+    "pivots_executed": {
+      "type": "array"
+    },
+    "confirmed_findings_auto_created": {
+      "const": false
+    },
+    "untrusted_evidence_boundary": {
+      "type": "string"
+    }
+  }
+}

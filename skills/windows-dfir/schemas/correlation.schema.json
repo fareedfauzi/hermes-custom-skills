@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "correlation.schema.json",
+  "title": "Windows DFIR Phase 4I correlation result",
+  "type": "object",
+  "required": ["schema", "case_id", "generated_at", "inputs", "entities", "identity_clusters", "evidence_independence", "relationships", "contradictions", "host_pivots", "evidence_gaps", "unsupported_correlations"],
+  "properties": {
+    "schema": {"const": "windows-dfir-phase4i-correlation.v1"},
+    "case_id": {"type": "string"},
+    "generated_at": {"type": "string"},
+    "generated_by": {"type": "string"},
+    "inputs": {"type": "object", "additionalProperties": true},
+    "options": {"type": "object", "additionalProperties": true},
+    "rules": {"type": "object", "additionalProperties": true},
+    "entities": {"type": "object", "required": ["count", "items"], "properties": {"count": {"type": "integer"}, "by_type": {"type": "object"}, "items": {"type": "array", "items": {"type": "object", "required": ["entity_id", "entity_type", "value_normalized", "record_ids"]}}}, "additionalProperties": true},
+    "identity_clusters": {"type": "array", "items": {"type": "object", "required": ["cluster_id", "member_entity_keys", "basis", "confidence", "human_attribution"]}},
+    "evidence_independence": {"type": "object", "required": ["evidence_groups", "duplicate_evidence_groups", "duplicate_source_groups"], "additionalProperties": true},
+    "relationships": {"type": "array", "items": {"type": "object", "required": ["relationship_id", "relationship_type", "status", "corroboration", "confidence", "confidence_factors", "causation_claimed", "basis", "limitations", "supporting_records"]}},
+    "relationship_counts": {"type": "object"},
+    "host_pivots": {"type": "array"},
+    "entity_correlations": {"type": "array"},
+    "contradictions": {"type": "array", "items": {"type": "object", "required": ["contradiction_id", "contradiction_type", "record_ids", "status"]}},
+    "pid_reuse_observations": {"type": "array"},
+    "evidence_coverage": {"type": "object"},
+    "evidence_gaps": {"type": "array", "items": {"type": "object", "required": ["gap_id", "scope", "status", "note"]}},
+    "unsupported_correlations": {"type": "array"},
+    "notes": {"type": "array", "items": {"type": "string"}}
+  },
+  "additionalProperties": true
+}

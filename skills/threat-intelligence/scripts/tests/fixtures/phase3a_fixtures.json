@@ -1,0 +1,1532 @@
+[
+ {
+  "name": "vt_file_report",
+  "provider": "virustotal",
+  "operation": "file_report",
+  "entity": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+  "options": {},
+  "payload": {
+   "data": {
+    "id": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+    "type": "file",
+    "attributes": {
+     "sha256": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+     "size": 68,
+     "type_description": "DOS Executable",
+     "last_analysis_stats": {
+      "harmless": 1,
+      "malicious": 0
+     },
+     "popular_threat_classification": {
+      "suggested_threat_label": "test"
+     },
+     "tags": [
+      "test"
+     ],
+     "first_submission_date": 1700000000,
+     "sandbox_verdicts": {
+      "s": {
+       "category": "harmless"
+      }
+     },
+     "sigma_analysis_summary": {},
+     "crowdsourced_ids_results": []
+    }
+   }
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "vt_domain_report",
+  "provider": "virustotal",
+  "operation": "domain_report",
+  "entity": "example.com",
+  "options": {},
+  "payload": {
+   "data": {
+    "id": "example.com",
+    "type": "domain",
+    "attributes": {
+     "reputation": 0,
+     "categories": {
+      "test": "information technology"
+     },
+     "last_analysis_stats": {
+      "harmless": 80
+     },
+     "last_dns_records": [
+      {
+       "type": "A",
+       "value": "93.184.216.34",
+       "ttl": 3600,
+       "timestamp": 1700000000
+      }
+     ],
+     "tags": [
+      "test"
+     ],
+     "creation_date": 1700000000
+    }
+   }
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "vt_ip_report",
+  "provider": "virustotal",
+  "operation": "ip_report",
+  "entity": "8.8.8.8",
+  "options": {},
+  "payload": {
+   "data": {
+    "id": "8.8.8.8",
+    "type": "ip_address",
+    "attributes": {
+     "asn": 15169,
+     "as_owner": "Google LLC",
+     "network": "8.8.8.0/24",
+     "country": "US",
+     "reputation": 0,
+     "last_analysis_stats": {
+      "harmless": 50
+     },
+     "tags": [
+      "dns"
+     ]
+    }
+   }
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "vt_domain_resolutions",
+  "provider": "virustotal",
+  "operation": "domain_resolutions",
+  "entity": "example.com",
+  "options": {},
+  "payload": {
+   "data": [
+    {
+     "id": "r1",
+     "type": "resolution",
+     "attributes": {
+      "host_name": "example.com",
+      "ip_address": "93.184.216.34",
+      "date": 1700000000
+     }
+    }
+   ],
+   "meta": {
+    "cursor": "c2"
+   },
+   "links": {
+    "next": "https://www.virustotal.com/api/v3/domains/example.com/resolutions?cursor=c2"
+   }
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "vt_intelligence_search",
+  "provider": "virustotal",
+  "operation": "intelligence_search",
+  "entity": null,
+  "options": {
+   "query": "entity:file p:5+",
+   "limit": 1
+  },
+  "payload": {
+   "data": [
+    {
+     "id": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+     "type": "file",
+     "attributes": {
+      "sha256": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f"
+     }
+    }
+   ],
+   "meta": {
+    "total_hits": 1,
+    "cursor": "c2"
+   }
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "vt_collections_search",
+  "provider": "virustotal",
+  "operation": "collections_search",
+  "entity": null,
+  "options": {
+   "limit": 1
+  },
+  "payload": {
+   "data": [
+    {
+     "id": "col1",
+     "type": "collection",
+     "attributes": {
+      "name": "Sliver",
+      "collection_type": "collection",
+      "origin": "Partner",
+      "targeted_industries": [
+       "finance"
+      ],
+      "malware_roles": [
+       "backdoor"
+      ],
+      "counters": {
+       "files": 10
+      }
+     }
+    }
+   ],
+   "meta": {
+    "cursor": "c2"
+   }
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "etugen_search",
+  "provider": "etugen",
+  "operation": "search",
+  "entity": "8.8.8.8",
+  "options": {},
+  "payload": {
+   "detectedKind": "ip",
+   "hostIntel": {
+    "ip": "8.8.8.8",
+    "asn": 15169,
+    "asnName": "GOOGLE",
+    "country": "US",
+    "dnsNames": [
+     "dns.google"
+    ],
+    "openPorts": [
+     53,
+     443
+    ],
+    "services": [
+     {
+      "port": 443,
+      "protocol": "tcp",
+      "product": "nginx"
+     }
+    ]
+   },
+   "items": [
+    {
+     "id": "i1",
+     "source": "threats",
+     "ip": "8.8.8.8",
+     "hostname": "dns.google",
+     "countryCode": "US",
+     "severity": "high",
+     "riskScore": 50,
+     "tags": [
+      "dns"
+     ]
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "etugen_host_context",
+  "provider": "etugen",
+  "operation": "host_context",
+  "entity": "8.8.8.8",
+  "options": {},
+  "payload": {
+   "ip": "8.8.8.8",
+   "asn": 15169,
+   "asnName": "GOOGLE",
+   "city": "Mountain View",
+   "country": "US",
+   "dnsNames": [
+    "dns.google"
+   ],
+   "labels": [
+    "dns"
+   ],
+   "openPorts": [
+    53,
+    443
+   ],
+   "services": [
+    {
+     "port": 443,
+     "protocol": "tcp",
+     "hostname": "dns.google"
+    }
+   ],
+   "threatId": "t1",
+   "trashpileFiles": 0,
+   "trashpilePorts": []
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "etugen_threats",
+  "provider": "etugen",
+  "operation": "threats",
+  "entity": null,
+  "options": {
+   "limit": 1
+  },
+  "payload": {
+   "items": [
+    {
+     "ip": "203.0.113.10",
+     "asn": 64500,
+     "malware": "TestLoader",
+     "severity": "high",
+     "confidence": 90,
+     "riskScore": 88,
+     "riskBand": "critical",
+     "tags": [
+      "c2"
+     ],
+     "actors": [
+      "APT-Test"
+     ],
+     "ttp": [
+      "T1071"
+     ],
+     "openPorts": [
+      443
+     ],
+     "countryCode": "DE",
+     "firstSeen": "2026-12-01T00:00:00Z",
+     "lastSeen": "2026-12-19T00:00:00Z"
+    }
+   ],
+   "total": 1,
+   "limit": 1,
+   "offset": 0
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "etugen_trashpile",
+  "provider": "etugen",
+  "operation": "trashpile",
+  "entity": null,
+  "options": {
+   "limit": 1
+  },
+  "payload": {
+   "items": [
+    {
+     "ip": "203.0.113.10",
+     "ports": [
+      80,
+      443
+     ],
+     "threatCategories": [
+      "webshell"
+     ],
+     "threatTags": [
+      "test"
+     ],
+     "rules": [
+      "r1"
+     ],
+     "fileCount": 3,
+     "totalSize": 1000,
+     "rootUrl": "http://203.0.113.10/",
+     "roots": [
+      "/"
+     ],
+     "inThreats": true,
+     "langs": [
+      "php"
+     ],
+     "locked": false,
+     "canLock": true,
+     "canVirusTotal": true
+    }
+   ],
+   "total": 1,
+   "cap": 0,
+   "planLimited": false
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "etugen_whois",
+  "provider": "etugen",
+  "operation": "whois_domain",
+  "entity": "example.com",
+  "options": {},
+  "payload": {
+   "domain": "example.com",
+   "snapshots": [
+    {
+     "domain_name": "example.com",
+     "registrar": "Example Registrar",
+     "created": "2020-01-01",
+     "updated": "2026-01-01",
+     "indexed_at": "2026-12-19T00:00:00Z"
+    }
+   ],
+   "latest": {
+    "domain_name": "example.com",
+    "registrar": "Example Registrar",
+    "created": "2020-01-01",
+    "nameservers": [
+     "a.iana-servers.net"
+    ]
+   },
+   "history": []
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "etugen_sql",
+  "provider": "etugen",
+  "operation": "sql",
+  "entity": null,
+  "options": {
+   "sql": "SELECT 1 AS ok"
+  },
+  "payload": {
+   "columns": [
+    "ok"
+   ],
+   "columnTypes": [
+    "Int"
+   ],
+   "rows": [
+    [
+     1
+    ]
+   ],
+   "durationMs": 1,
+   "rowCount": 1,
+   "truncated": false
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "etugen_loot",
+  "provider": "etugen",
+  "operation": "loot",
+  "entity": null,
+  "options": {
+   "limit": 1
+  },
+  "payload": {
+   "items": [
+    {
+     "kind": "api_key",
+     "value": "SYNTHETIC_SECRET_VALUE",
+     "sourceIp": "203.0.113.10",
+     "sourcePort": 443,
+     "file": "leak.txt",
+     "hostCount": 2,
+     "fileCount": 1,
+     "family": "TestLoader",
+     "countryCode": "DE",
+     "asnName": "TEST",
+     "riskScore": 70
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "etugen_facets",
+  "provider": "etugen",
+  "operation": "threat_facets",
+  "entity": null,
+  "options": {},
+  "payload": {
+   "malware": [
+    {
+     "name": "TestLoader",
+     "count": 1
+    }
+   ],
+   "hosting": [
+    {
+     "name": "TestHost",
+     "count": 2
+    }
+   ],
+   "countries": [
+    {
+     "name": "DE",
+     "count": 3
+    }
+   ],
+   "ports": [
+    {
+     "name": 443,
+     "count": 4
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "kaspersky_zonelookup",
+  "provider": "kaspersky_tip",
+  "operation": "zonelookup",
+  "entity": "8.8.8.8",
+  "options": {},
+  "payload": {
+   "LicenseInfo": {
+    "AccessType": "Commercial",
+    "DayQuota": 50000,
+    "DayRequests": 1
+   },
+   "Zone": "Green",
+   "IpGeneralInfo": {
+    "Status": "Clean",
+    "CountryCode": "US",
+    "HitsCount": 1,
+    "ThreatScore": 0,
+    "Ip": "8.8.8.8",
+    "Categories": [
+     "DNS"
+    ],
+    "CategoriesWithZone": {},
+    "HasApt": false,
+    "RelatedAptReports": []
+   }
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "kaspersky_ip_lookup",
+  "provider": "kaspersky_tip",
+  "operation": "ip_lookup",
+  "entity": "8.8.8.8",
+  "options": {
+   "sections": "IpGeneralInfo,IpDnsResolutions,HostedUrls"
+  },
+  "payload": {
+   "LicenseInfo": {
+    "AccessType": "Commercial"
+   },
+   "Zone": 1,
+   "IpGeneralInfo": {
+    "Status": "Clean",
+    "CountryCode": "US",
+    "ThreatScore": 0,
+    "Ip": "8.8.8.8"
+   },
+   "IpDnsResolutions": [
+    {
+     "DomainName": "dns.google",
+     "IP": "8.8.8.8"
+    }
+   ],
+   "HostedUrls": [
+    {
+     "Url": "https://dns.google/"
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "kaspersky_hash_lookup",
+  "provider": "kaspersky_tip",
+  "operation": "hash_lookup",
+  "entity": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+  "options": {
+   "sections": "FileGeneralInfo,FileNames,DetectionsInfo,Actors"
+  },
+  "payload": {
+   "LicenseInfo": {},
+   "FileGeneralInfo": {
+    "FileSize": 68,
+    "FileType": "DOS Executable",
+    "Md5": "44d88612fea8a8f36de82e1278abb02f"
+   },
+   "FileNames": [
+    "eicar.com"
+   ],
+   "DetectionsInfo": [
+    {
+     "DetectionName": "EICAR-Test"
+    }
+   ],
+   "Actors": []
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "kaspersky_search",
+  "provider": "kaspersky_tip",
+  "operation": "search",
+  "entity": null,
+  "options": {
+   "query": "example.com",
+   "count": 1
+  },
+  "payload": {
+   "results": [
+    {
+     "title": "APT Test Report",
+     "domain": "example.com",
+     "ip": "93.184.216.34",
+     "source": "reporting"
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "otx_indicator",
+  "provider": "otx",
+  "operation": "indicator_general",
+  "entity": "8.8.8.8",
+  "options": {},
+  "payload": {
+   "reputation": 0,
+   "base_indicator": {
+    "id": 1,
+    "type": "IPv4",
+    "indicator": "8.8.8.8"
+   },
+   "pulse_info": {
+    "count": 1,
+    "pulses": [
+     {
+      "id": "p1",
+      "name": "Test Pulse",
+      "author_name": "analyst",
+      "modified": "2026-12-19T00:00:00Z",
+      "tags": [
+       "test"
+      ],
+      "adversary": "APT-Test",
+      "malware_families": [
+       "TestLoader"
+      ]
+     }
+    ],
+    "next": null
+   }
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "otx_passive_dns",
+  "provider": "otx",
+  "operation": "passive_dns",
+  "entity": "example.com",
+  "options": {},
+  "payload": {
+   "passive_dns": [
+    {
+     "hostname": "example.com",
+     "address": "93.184.216.34",
+     "record_type": "A",
+     "first": "2020-01-01",
+     "last": "2026-12-19"
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "abuseipdb_check",
+  "provider": "abuseipdb",
+  "operation": "check",
+  "entity": "8.8.8.8",
+  "options": {},
+  "payload": {
+   "data": {
+    "ipAddress": "8.8.8.8",
+    "isPublic": true,
+    "abuseConfidenceScore": 0,
+    "countryCode": "US",
+    "usageType": "Data Center",
+    "isp": "Google",
+    "hostnames": [
+     "dns.google"
+    ],
+    "totalReports": 1,
+    "lastReportedAt": "2026-12-19T00:00:00Z"
+   }
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "pulsedive_indicator",
+  "provider": "pulsedive",
+  "operation": "indicator",
+  "entity": "8.8.8.8",
+  "options": {},
+  "payload": {
+   "indicator": "8.8.8.8",
+   "type": "ip",
+   "risk": "low",
+   "summary": "test",
+   "stamp_seen": "2026-12-19T00:00:00Z",
+   "attributes": {
+    "asn": "AS15169"
+   },
+   "properties": {
+    "ptr": "dns.google"
+   },
+   "threats": [],
+   "feeds": []
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "threatbook_ip",
+  "provider": "threatbook",
+  "operation": "ip_query",
+  "entity": "8.8.8.8",
+  "options": {},
+  "payload": {
+   "response_code": 0,
+   "data": {
+    "ip": "8.8.8.8",
+    "judgement": "clean",
+    "severity": "info",
+    "confidence_level": "high",
+    "tags": [
+     "dns"
+    ],
+    "asn": {
+     "number": 15169,
+     "name": "GOOGLE"
+    }
+   }
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "malwarebazaar_hash",
+  "provider": "malwarebazaar",
+  "operation": "hash_lookup",
+  "entity": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+  "options": {},
+  "payload": {
+   "query_status": "ok",
+   "data": [
+    {
+     "sha256_hash": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+     "md5_hash": "44d88612fea8a8f36de82e1278abb02f",
+     "sha1_hash": "3395856ce81f2b7382dee72602f798b642f14140",
+     "file_name": "eicar.com",
+     "file_type": "exe",
+     "signature": "EICAR-Test-File",
+     "first_seen": "2024-01-01",
+     "tags": [
+      "test"
+     ]
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "threatfox_search",
+  "provider": "threatfox",
+  "operation": "search_ioc",
+  "entity": "8.8.8.8",
+  "options": {},
+  "payload": {
+   "query_status": "ok",
+   "data": [
+    {
+     "id": "i1",
+     "ioc": "8.8.8.8:443",
+     "ioc_type": "ip:port",
+     "threat_type": "botnet_cc",
+     "malware": "testloader",
+     "malware_printable": "TestLoader",
+     "confidence_level": 75,
+     "first_seen": "2026-12-01",
+     "last_seen": "2026-12-19",
+     "tags": [
+      "c2"
+     ]
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "urlhaus_url",
+  "provider": "urlhaus",
+  "operation": "url_lookup",
+  "entity": "http://example.com/bad.exe",
+  "options": {},
+  "payload": {
+   "query_status": "ok",
+   "url": "http://example.com/bad.exe",
+   "host": "example.com",
+   "port": 80,
+   "url_status": "online",
+   "threat": "malware_download",
+   "date_added": "2026-12-19",
+   "tags": [
+    "exe"
+   ],
+   "payloads": [
+    {
+     "sha256_hash": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f"
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "yaraify_recent",
+  "provider": "yaraify",
+  "operation": "recent_yararules",
+  "entity": null,
+  "options": {
+   "query": "recent_yararules"
+  },
+  "payload": {
+   "query_status": "ok",
+   "data": [
+    {
+     "id": "y1",
+     "name": "TestRule",
+     "description": "test",
+     "author": "analyst",
+     "sha256": "abc",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "triage_search",
+  "provider": "triage",
+  "operation": "search",
+  "entity": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+  "options": {},
+  "payload": {
+   "data": [
+    {
+     "id": "sample1",
+     "status": "completed",
+     "kind": "file",
+     "family": "TestLoader",
+     "target": "eicar.com",
+     "score": 50,
+     "tags": [
+      "test"
+     ]
+    }
+   ],
+   "next": null
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "hybrid_search",
+  "provider": "hybrid_analysis",
+  "operation": "search_hash",
+  "entity": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+  "options": {},
+  "payload": [
+   {
+    "job_id": "j1",
+    "sha256": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+    "verdict": "no specific threat",
+    "threat_score": 0,
+    "family": "",
+    "tags": [
+     "test"
+    ],
+    "analysis_start_time": "2026-12-19T00:00:00Z"
+   }
+  ],
+  "expect_obs": true
+ },
+ {
+  "name": "malshare_hash",
+  "provider": "malshare",
+  "operation": "hashlookup",
+  "entity": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+  "options": {},
+  "payload": {
+   "md5": "44d88612fea8a8f36de82e1278abb02f",
+   "sha1": "3395856ce81f2b7382dee72602f798b642f14140",
+   "sha256": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+   "typename": "exe",
+   "source": "test",
+   "date": "2026-12-19"
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "circl_lookup",
+  "provider": "circl_hashlookup",
+  "operation": "lookup",
+  "entity": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+  "options": {},
+  "payload": {
+   "FileName": "eicar.com",
+   "FileSize": 68,
+   "KnownMalicious": "Test",
+   "MD5": "44d88612fea8a8f36de82e1278abb02f",
+   "SHA1": "3395856ce81f2b7382dee72602f798b642f14140",
+   "SHA256": "275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f",
+   "ssdeep": "3:test:test"
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "shodan_host",
+  "provider": "shodan",
+  "operation": "host",
+  "entity": "8.8.8.8",
+  "options": {},
+  "payload": {
+   "ip_str": "8.8.8.8",
+   "ports": [
+    53,
+    443
+   ],
+   "hostnames": [
+    "dns.google"
+   ],
+   "domains": [
+    "google.com"
+   ],
+   "org": "Google LLC",
+   "isp": "Google",
+   "asn": "AS15169",
+   "country_code": "US",
+   "city": "Mountain View",
+   "tags": [
+    "dns"
+   ],
+   "data": [
+    {
+     "port": 443,
+     "transport": "tcp",
+     "product": "nginx",
+     "version": "1.0",
+     "ssl": {
+      "cert": {
+       "subject": {
+        "CN": "dns.google"
+       },
+       "issuer": {
+        "CN": "Test CA"
+       },
+       "fingerprint": "abc"
+      }
+     }
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "shodan_search",
+  "provider": "shodan",
+  "operation": "host_search",
+  "entity": null,
+  "options": {
+   "query": "port:443",
+   "page": 1
+  },
+  "payload": {
+   "total": 1,
+   "matches": [
+    {
+     "ip_str": "8.8.8.8",
+     "port": 443,
+     "transport": "tcp",
+     "product": "nginx",
+     "org": "Google LLC",
+     "asn": "AS15169",
+     "country_code": "US",
+     "hostnames": [
+      "dns.google"
+     ]
+    }
+   ],
+   "facets": {
+    "country": [
+     {
+      "value": "US",
+      "count": 1
+     }
+    ]
+   }
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "shodan_dns",
+  "provider": "shodan",
+  "operation": "dns_domain",
+  "entity": "example.com",
+  "options": {},
+  "payload": {
+   "domain": "example.com",
+   "subdomains": [
+    "www"
+   ],
+   "records": [],
+   "tags": []
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "censys_host",
+  "provider": "censys",
+  "operation": "host_lookup",
+  "entity": "8.8.8.8",
+  "options": {},
+  "payload": {
+   "result": {
+    "ip": "8.8.8.8",
+    "name": "dns.google",
+    "names": [
+     "dns.google"
+    ],
+    "autonomous_system": {
+     "asn": 15169,
+     "name": "GOOGLE"
+    },
+    "location": {
+     "country": "US",
+     "city": "Mountain View"
+    },
+    "services": [
+     {
+      "port": 443,
+      "protocol": "TCP",
+      "service_name": "HTTPS"
+     }
+    ],
+    "labels": [
+     "dns"
+    ]
+   }
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "censys_search",
+  "provider": "censys",
+  "operation": "search_query",
+  "entity": null,
+  "options": {
+   "query": "host.ip: 8.8.8.8",
+   "page_size": 1
+  },
+  "payload": {
+   "result": {
+    "hits": [
+     {
+      "id": "h1",
+      "resource": {
+       "ip": "8.8.8.8",
+       "host_id": "8.8.8.8"
+      }
+     }
+    ],
+    "total": 1,
+    "next_page_token": "t2"
+   }
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "fofa_search",
+  "provider": "fofa",
+  "operation": "search",
+  "entity": null,
+  "options": {
+   "query": "domain=\"example.com\"",
+   "fields": "host,ip,port,title,domain",
+   "size": 1,
+   "page": 1
+  },
+  "payload": {
+   "error": false,
+   "size": 1,
+   "page": 1,
+   "results": [
+    [
+     "https://example.com",
+     "93.184.216.34",
+     "443",
+     "Example Domain",
+     "example.com"
+    ]
+   ],
+   "consumed_fpoint": 0
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "zoomeye_search",
+  "provider": "zoomeye",
+  "operation": "search",
+  "entity": null,
+  "options": {
+   "query": "ip=\"8.8.8.8\"",
+   "page": 1,
+   "pagesize": 1
+  },
+  "payload": {
+   "code": 60000,
+   "data": {
+    "total": 1,
+    "matches": [
+     {
+      "ip": "8.8.8.8",
+      "port": 443,
+      "domain": "dns.google",
+      "product": "nginx",
+      "update_time": "2026-12-19"
+     }
+    ],
+    "pagination": {
+     "page": 1,
+     "page_size": 1,
+     "has_next": false
+    }
+   }
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "netlas_host",
+  "provider": "netlas",
+  "operation": "host_summary",
+  "entity": "8.8.8.8",
+  "options": {},
+  "payload": {
+   "ip": "8.8.8.8",
+   "ports": [
+    {
+     "port": 443,
+     "protocol": "tcp"
+    }
+   ],
+   "domains": [
+    "dns.google"
+   ],
+   "whois": {
+    "net": {
+     "name": "GOOGLE"
+    }
+   },
+   "geo": {
+    "country": "US"
+   },
+   "software": [
+    {
+     "name": "nginx"
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "netlas_responses",
+  "provider": "netlas",
+  "operation": "responses_search",
+  "entity": null,
+  "options": {
+   "query": "ip:8.8.8.8",
+   "fields": "ip,port,protocol"
+  },
+  "payload": {
+   "items": [
+    {
+     "_id": "n1",
+     "ip": "8.8.8.8",
+     "port": 443,
+     "protocol": "tcp"
+    }
+   ],
+   "total": 1
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "leakix_domain",
+  "provider": "leakix",
+  "operation": "domain",
+  "entity": "example.com",
+  "options": {},
+  "payload": {
+   "Services": [
+    {
+     "event_type": "service",
+     "event_source": "test",
+     "ip": "93.184.216.34",
+     "host": "example.com",
+     "port": 443,
+     "protocol": "https",
+     "service": {
+      "name": "http"
+     },
+     "time": "2026-12-19T00:00:00Z",
+     "leak": {
+      "credentials": [
+       "SYNTHETIC_SECRET_VALUE"
+      ]
+     }
+    }
+   ],
+   "Leaks": []
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "validin_dns",
+  "provider": "validin",
+  "operation": "dns_history",
+  "entity": "example.com",
+  "options": {},
+  "payload": {
+   "status": "finished",
+   "records": [
+    {
+     "host": "example.com",
+     "ip": "93.184.216.34",
+     "first_seen": "2020-01-01",
+     "last_seen": "2026-12-19",
+     "type": "A"
+    }
+   ],
+   "records_returned": 1,
+   "limited": false,
+   "query_key": "example.com"
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "urlscan_search",
+  "provider": "urlscan",
+  "operation": "search",
+  "entity": null,
+  "options": {
+   "query": "domain:example.com",
+   "size": 1
+  },
+  "payload": {
+   "results": [
+    {
+     "_id": "u1",
+     "sort": [
+      1
+     ],
+     "page": {
+      "domain": "example.com",
+      "ip": "93.184.216.34",
+      "url": "https://example.com/"
+     },
+     "task": {
+      "url": "https://example.com/",
+      "domain": "example.com"
+     },
+     "stats": {
+      "requests": 1
+     }
+    }
+   ],
+   "total": 1,
+   "has_more": false
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "urlscan_result",
+  "provider": "urlscan",
+  "operation": "result",
+  "entity": null,
+  "options": {
+   "uuid": "u1"
+  },
+  "payload": {
+   "page": {
+    "domain": "example.com",
+    "ip": "93.184.216.34",
+    "url": "https://example.com/"
+   },
+   "task": {
+    "url": "https://example.com/",
+    "domain": "example.com"
+   },
+   "stats": {
+    "requests": 1
+   },
+   "lists": {
+    "domains": [
+     "example.com"
+    ],
+    "ips": [
+     "93.184.216.34"
+    ]
+   }
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "silentpush_domain",
+  "provider": "silentpush",
+  "operation": "domain_info",
+  "entity": "example.com",
+  "options": {},
+  "payload": {
+   "response": {
+    "domain": "example.com",
+    "records": [
+     {
+      "type": "A",
+      "value": "93.184.216.34"
+     }
+    ]
+   }
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "driftnet_protocols",
+  "provider": "driftnet",
+  "operation": "scan_protocols",
+  "entity": "8.8.8.8",
+  "options": {},
+  "payload": {
+   "ip": "8.8.8.8",
+   "protocols": [
+    {
+     "port": 443,
+     "protocol": "tcp",
+     "service": "https"
+    }
+   ],
+   "token": "SYNTHETIC_SECRET_VALUE"
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "dnsdumpster_domain",
+  "provider": "dnsdumpster",
+  "operation": "domain",
+  "entity": "example.com",
+  "options": {},
+  "payload": {
+   "a": [
+    {
+     "host": "example.com",
+     "ip": "93.184.216.34"
+    }
+   ],
+   "mx": [
+    "mail.example.com"
+   ],
+   "ns": [
+    "a.iana-servers.net"
+   ],
+   "txt": [
+    "v=spf1 -all"
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "rdap_ip",
+  "provider": "rdap",
+  "operation": "ip_lookup",
+  "entity": "8.8.8.8",
+  "options": {},
+  "payload": {
+   "handle": "NET-8-8-8-0-1",
+   "name": "GOOGLE",
+   "type": "NETWORK",
+   "events": [
+    {
+     "eventAction": "registration",
+     "eventDate": "2014-03-14T00:00:00Z"
+    }
+   ],
+   "nameservers": [
+    {
+     "ldhName": "NS1.GOOGLE.COM"
+    }
+   ],
+   "entities": [
+    {
+     "handle": "GOGL",
+     "roles": [
+      "registrant"
+     ]
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "whois_domain",
+  "provider": "whois",
+  "operation": "domain",
+  "entity": "example.com",
+  "options": {},
+  "payload": {
+   "ldhName": "example.com",
+   "handle": "D1",
+   "events": [
+    {
+     "eventAction": "registration",
+     "eventDate": "1995-08-14T00:00:00Z"
+    }
+   ],
+   "nameservers": [
+    {
+     "ldhName": "A.IANA-SERVERS.NET"
+    }
+   ],
+   "entities": [
+    {
+     "handle": "R1",
+     "roles": [
+      "registrar"
+     ]
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "dns_resolve",
+  "provider": "dns",
+  "operation": "resolve",
+  "entity": "example.com",
+  "options": {},
+  "payload": {
+   "Status": 0,
+   "TC": false,
+   "RD": true,
+   "RA": true,
+   "Answer": [
+    {
+     "name": "example.com",
+     "type": 1,
+     "TTL": 300,
+     "data": "93.184.216.34"
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "certspotter_issuances",
+  "provider": "certspotter",
+  "operation": "issuances",
+  "entity": "example.com",
+  "options": {},
+  "payload": [
+   {
+    "id": "cs1",
+    "tbs_sha256": "tbs",
+    "cert_sha256": "cert",
+    "dns_names": [
+     "example.com",
+     "www.example.com"
+    ],
+    "not_before": "2026-01-01T00:00:00Z",
+    "not_after": "2026-04-01T00:00:00Z",
+    "ca": "Test CA",
+    "revoked": false
+   }
+  ],
+  "expect_obs": true
+ },
+ {
+  "name": "crtsh_search",
+  "provider": "crt_sh",
+  "operation": "search",
+  "entity": "example.com",
+  "options": {},
+  "payload": [
+   {
+    "id": 1,
+    "issuer_name": "CN=Test CA",
+    "common_name": "example.com",
+    "name_value": "example.com\nwww.example.com",
+    "entry_timestamp": "2026-12-19T00:00:00Z",
+    "not_before": "2026-01-01T00:00:00Z",
+    "not_after": "2026-04-01T00:00:00Z",
+    "serial_number": "abc"
+   }
+  ],
+  "expect_obs": true
+ },
+ {
+  "name": "cve_lookup",
+  "provider": "cve_services",
+  "operation": "cve_lookup",
+  "entity": "CVE-2024-3400",
+  "options": {},
+  "payload": {
+   "cveMetadata": {
+    "cveId": "CVE-2024-3400",
+    "state": "PUBLISHED",
+    "datePublished": "2024-04-12T00:00:00Z"
+   },
+   "containers": {
+    "cna": {
+     "title": "Test CVE",
+     "descriptions": [
+      {
+       "lang": "en",
+       "value": "Test description"
+      }
+     ],
+     "affected": [
+      {
+       "product": "test",
+       "versions": [
+        {
+         "version": "1.0"
+        }
+       ]
+      }
+     ],
+     "references": [
+      {
+       "url": "https://example.com/advisory"
+      }
+     ]
+    }
+   }
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "epss_lookup",
+  "provider": "first_epss",
+  "operation": "epss",
+  "entity": "CVE-2024-3400",
+  "options": {},
+  "payload": {
+   "status": "OK",
+   "total": 1,
+   "data": [
+    {
+     "cve": "CVE-2024-3400",
+     "epss": "0.95",
+     "percentile": "0.99",
+     "date": "2026-12-19"
+    }
+   ]
+  },
+  "expect_obs": true
+ }
+]

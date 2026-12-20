@@ -1,0 +1,53 @@
+{
+  "schema_version": "hermes-ti.detection/1.0",
+  "detections": [
+    {
+      "format": "sigma",
+      "name": "Case-scoped detection name",
+      "description": "Evidence-driven description",
+      "detection_objective": "Detect documented suspicious behavior",
+      "targeted_behavior": "Behavior tied to validated evidence",
+      "evidence_refs": [
+        "claim_..."
+      ],
+      "context": "Case-scoped observation; not actor attribution",
+      "telemetry": [
+        "Required telemetry source"
+      ],
+      "attack_mappings": [
+        "T1059.001"
+      ],
+      "logic": "title: Replace with validated Sigma rule\nid: 00000000-0000-4000-8000-000000000000\nstatus: experimental\ndescription: Replace\nlogsource:\n  category: process_creation\n  product: windows\ndetection:\n  selection:\n    Image|endswith: '\\REPLACE\\stage.exe'\n  condition: selection\nfalsepositives:\n  - None\nlevel: medium\n",
+      "field_assumptions": [
+        "Field mapping assumption"
+      ],
+      "expected_positive": "Controlled positive fixture",
+      "potential_false_positives": [
+        "Benign administrative overlap"
+      ],
+      "benign_explanations": [
+        "Authorized software"
+      ],
+      "limitations": [
+        "Single observation; no production claim"
+      ],
+      "blind_spots": [
+        "Hosts without telemetry"
+      ],
+      "tuning_recommendations": [
+        "Baseline in target environment"
+      ],
+      "severity": "medium",
+      "tags": [
+        "case-scoped"
+      ],
+      "confidence": "low",
+      "fixtures": {
+        "positive_events": [],
+        "negative_events": [],
+        "product": "windows",
+        "category": "process_creation"
+      }
+    }
+  ]
+}

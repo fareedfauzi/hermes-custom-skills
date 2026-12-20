@@ -1,0 +1,25 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Phase 5E hunt registry",
+  "type": "object",
+  "required": [
+    "schema",
+    "hunts",
+    "priority_order"
+  ],
+  "properties": {
+    "schema": {
+      "const": "windows-dfir-phase5e-hunts.v1"
+    },
+    "hunts": {
+      "type": "array",
+      "minItems": 20
+    },
+    "priority_order": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    }
+  }
+}

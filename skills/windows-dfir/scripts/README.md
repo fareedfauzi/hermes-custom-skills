@@ -1,0 +1,12 @@
+# Scripts
+
+- `case-management/` — implemented Phase 4C (`dfir_case.py`): case/evidence manifest, hashing, custody, processing provenance.
+- `execution/` — implemented Phase 4F/4F.2 (`dfir_exec.py`, `adapters.py`, `dfir_remote.py`, `tool_catalog.json`, `manual_only_tools.json`): safe allowlisted execution, manual-only rejection, isolated staging/run dirs, lifecycle/recovery, provenance.
+- `parsers/` — implemented Phase 4G: explicit registry and streaming parser engine for the 35 processing-validated tools. Registry status after Phase 5C.2: 34 `fixture_validated`, 0 `parser_defined`, 1 `unsupported_opaque` (`rla`; Plaso raw storage opaque while psort JSONL is normalized). See `parsers/README.md`.
+- `normalization/` — implemented Phase 4G: per-case SQLite ingestion/query layer with immutable JSONL/parse packages, migrations, backups/recovery, and bounded structured queries. SQLite only; DuckDB unsupported. See `normalization/README.md`.
+- `workflow/` — implemented Phase 4H; Phase 4I integration adds `correlate`, `timeline-build`, `timeline-query`, `finding-add`, `finding-promote`, `report`, `report-verify`: investigation workflow engine (`dfir_workflow.py`) for playbook selection, evidence-driven planning, conditional steps, persistent step/note/hypothesis/pivot state, resume, bounded SQLite query/source and safe reuse/execution of validated adapters. See `workflow/README.md` and `../playbooks/catalog.json`.
+- `correlation/` — implemented Phase 4I: correlation engine, entity resolution/evidence independence, timeline builder/query/annotations/exports and CLI `dfir_correlate.py`. Outputs case-local `correlation/` and `timeline/`. See `correlation/README.md`, `../references/correlation.md`.
+- `reporting/` — implemented Phase 4I: findings store/promotion rules and DFIR report generator/verifier (14-section Markdown, structured JSON, CSV exports). See `reporting/README.md`, `../references/reporting.md`.
+- `../benchmarks/phase4j/` — Phase 4J end-to-end benchmark harness: scenario runner, blind candidate generator, offline scorer, dataset manifest and 100K/500K/1M scale benchmark. See `../references/benchmarking.md`.
+
+See `../references/normalization.md`, `../schemas/normalized-db.md`, `../schemas/contracts.md`, `../references/execution-framework.md`, `../references/manual-only-tools.md`, `../references/correlation.md`, `../references/reporting.md`, and `../references/case-management.md`.

@@ -1,0 +1,14 @@
+{
+  "pages": {
+    "p1": {"items": [{"id": 1}, {"id": 2}], "next_cursor": "p2"},
+    "p2": {"items": [{"id": 3}], "next_cursor": null}
+  },
+  "partial": {
+    "p1": {"items": [{"id": 1}], "next_cursor": "p2"},
+    "p2": {"error": "HTTP 500 partial failure"}
+  },
+  "duplicate_cursor": {
+    "p1": {"items": [{"id": 1}], "next_cursor": "same"},
+    "same": {"items": [{"id": 2}], "next_cursor": "same"}
+  }
+}

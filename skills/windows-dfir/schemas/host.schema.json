@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DFIR Host",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "host_id",
+    "case_id",
+    "hostname",
+    "added_at",
+    "added_by"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "host_id": {
+      "type": "string",
+      "pattern": "^H-\\d{3,}$"
+    },
+    "case_id": {
+      "type": "string"
+    },
+    "hostname": {
+      "type": "string",
+      "minLength": 1
+    },
+    "label": {
+      "type": "string"
+    },
+    "os": {
+      "type": "string"
+    },
+    "role": {
+      "type": "string"
+    },
+    "ip": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "added_at": {
+      "type": "string"
+    },
+    "added_by": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": true
+}

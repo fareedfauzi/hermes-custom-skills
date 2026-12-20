@@ -1,0 +1,11 @@
+# `scripts/parsers` — Phase 4G
+
+Tool-output parsing engine and explicit registry for the 35 processing-validated execution tools after Phase 5C.2 (contract §3; full reference `../../references/normalization.md`).
+
+- `registry.py` — source of truth: 35 tool registrations. Status after Phase 5C.2: 34 `fixture_validated`, 0 `parser_defined`, 1 `unsupported_opaque` (`rla`); Phase 5C.2 adds `volatility3_json_v1`, `srumecmd_csv_v1`, `wxtcmd_csv_bundle_v1`, and `oledump_json_v1` (using new `json_items` reader strategy for `{"items":[...]}`); Plaso raw storage opaque and `psort` JSONL normalized. Output selectors are role/glob based; opaque outputs are provenance-only and `resolve_for_job` fails closed with `UNSUPPORTED_OUTPUT_ROLE`.
+- `base.py`, `engine.py`, `readers.py`, `timestamps.py` — deterministic IDs, streaming CSV/TSV/JSON/JSONL/XML/SQLite/text readers plus bounded relaxed-JSON reader for LECmd/JLECmd, per-tool mappings, parse reports/rejections, conservative timestamp handling (unknown timezone leaves UTC null; field names explicitly ending `Utc` use UTC; numeric epoch fields are marked in the mapping). Chainsaw nested `document.data.Event` fields and Hayabusa JSONL `Details`/`ExtraFieldInfo` are promoted into pivot fields while raw attributes remain intact.
+- `selftest.py`, `integration_selftest.py` — deterministic checks using constructed inputs; fixture validation in Phase 4G.1 used the retained Windows Phase 4F/4F.2 raw outputs (28 successful runs covering all 25 supported tools; 477 checks passed).
+
+Constraints: ingest only finished registered execution runs through normalization; never accept arbitrary paths; never modify raw outputs; never emit `confirmed_finding`. No parser coverage is claimed for manual-only or adapter-defined-only tools. Unsupported `rla`/`plaso-log2timeline` outputs are not forced into event schemas: RLA recovered hives can be registered as derived evidence for RECmd/RegRipper, and Plaso storage is exported with psort before future normalization.
+
+Run from the skill directory: `python3 scripts/parsers/selftest.py` and `python3 scripts/parsers/integration_selftest.py`. Static/contract checks: `python3 tests/phase4g_normalization_validation.py`.

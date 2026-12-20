@@ -1,0 +1,126 @@
+{
+  "schema": "windows-dfir.manual-tools-rollback.v1",
+  "target_root": "D:\\DFIR-Tools\\Manual Tools",
+  "inventory_backup": "D:\\DFIR-Tools\\Manual Tools\\rollback\\TOOL-INVENTORY.pre-migration.json",
+  "moves": [
+    {
+      "tool_id": "ftk-imager",
+      "from": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\FTK Imager",
+      "to": "D:\\DFIR-Tools\\Manual Tools\\FTK Imager"
+    },
+    {
+      "tool_id": "magnet-ram-capture",
+      "from": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\MRCv120.exe",
+      "to": "D:\\DFIR-Tools\\Manual Tools\\Magnet RAM Capture\\MRCv120.exe"
+    },
+    {
+      "tool_id": "arsenal-image-mounter",
+      "from": "D:\\DFIR-Tools\\02-Disk-Forensics\\Arsenal-Image-Mounter",
+      "to": "D:\\DFIR-Tools\\Manual Tools\\Arsenal Image Mounter"
+    },
+    {
+      "tool_id": "volatility-workbench",
+      "from": "D:\\DFIR-Tools\\03-Memory-Analysis\\VolatilityWorkbench",
+      "to": "D:\\DFIR-Tools\\Manual Tools\\Volatility Workbench"
+    },
+    {
+      "tool_id": "browsinghistoryview",
+      "from": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\BrowsingHistoryView",
+      "to": "D:\\DFIR-Tools\\Manual Tools\\BrowsingHistoryView"
+    },
+    {
+      "tool_id": "usbdeview",
+      "from": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\USBDeview",
+      "to": "D:\\DFIR-Tools\\Manual Tools\\USBDeview"
+    },
+    {
+      "tool_id": "fulleventlogview",
+      "from": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\FullEventLogView",
+      "to": "D:\\DFIR-Tools\\Manual Tools\\FullEventLogView"
+    },
+    {
+      "tool_id": "wmi-explorer",
+      "from": "D:\\DFIR-Tools\\06-Persistence\\WMI-Explorer",
+      "to": "D:\\DFIR-Tools\\Manual Tools\\WMI Explorer"
+    },
+    {
+      "tool_id": "irflow-timeline-windows",
+      "from": "D:\\DFIR-Tools\\07-Forensic-Timeline-Analysis\\IRFlow-Timeline-Windows",
+      "to": "D:\\DFIR-Tools\\Manual Tools\\IRFlow Timeline Windows"
+    },
+    {
+      "tool_id": "cyberchef",
+      "from": "D:\\DFIR-Tools\\11-Investigation-and-Case-Management\\CyberChef",
+      "to": "D:\\DFIR-Tools\\Manual Tools\\CyberChef"
+    },
+    {
+      "tool_id": "networkminer",
+      "from": "D:\\DFIR-Tools\\12-Network-Forensics\\NetworkMiner",
+      "to": "D:\\DFIR-Tools\\Manual Tools\\NetworkMiner"
+    },
+    {
+      "tool_id": "zodiarc",
+      "from": "D:\\DFIR-Tools\\12-Network-Forensics\\Zodiarc",
+      "to": "D:\\DFIR-Tools\\Manual Tools\\Zodiarc"
+    }
+  ],
+  "shortcuts": [
+    {
+      "tool_id": "autopsy",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\Autopsy.lnk"
+    },
+    {
+      "tool_id": "hxd",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\HxD.lnk"
+    },
+    {
+      "tool_id": "registry-explorer",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\Registry Explorer.lnk"
+    },
+    {
+      "tool_id": "shellbags-explorer",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\ShellBags Explorer.lnk"
+    },
+    {
+      "tool_id": "db-browser-for-sqlite",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\DB Browser for SQLite.lnk"
+    },
+    {
+      "tool_id": "esedatabaseview",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\ESEDatabaseView.lnk"
+    },
+    {
+      "tool_id": "thumbcache-viewer",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\Thumbcache Viewer.lnk"
+    },
+    {
+      "tool_id": "event-log-explorer",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\Event Log Explorer.lnk"
+    },
+    {
+      "tool_id": "autoruns",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\Autoruns.lnk"
+    },
+    {
+      "tool_id": "timeline-explorer",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\Timeline Explorer.lnk"
+    },
+    {
+      "tool_id": "process-explorer",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\Process Explorer.lnk"
+    },
+    {
+      "tool_id": "process-monitor",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\Process Monitor.lnk"
+    },
+    {
+      "tool_id": "tcpview",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\TCPView.lnk"
+    },
+    {
+      "tool_id": "wireshark",
+      "shortcut": "D:\\DFIR-Tools\\Manual Tools\\Shortcuts\\Wireshark.lnk"
+    }
+  ],
+  "instructions": "Run rollback_manual_tools.py with Python 3.11; it moves each manual_path back to original_path after collision checks, verifies hashes, removes created shortcuts, and restores TOOL-INVENTORY.json."
+}

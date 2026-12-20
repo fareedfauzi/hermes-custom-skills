@@ -1,0 +1,80 @@
+{
+  "provider_results": [
+    {
+      "schema_version": "hermes-ti/1.0",
+      "provider": "virustotal",
+      "query_id": "q_demo_vt",
+      "status": "ok",
+      "observations": [
+        {
+          "schema_version": "hermes-ti/1.0",
+          "query_id": "q_demo_vt",
+          "provider": "virustotal",
+          "entity": {"schema_version": "hermes-ti/1.0", "type": "domain", "value": "example.com", "canonical": "example.com", "valid": true, "reason": ""},
+          "attribute": "reputation",
+          "value": "clean",
+          "observation_type": "enrichment",
+          "verdict": "benign",
+          "confidence": "moderate",
+          "first_seen": "2024-01-01T00:00:00Z",
+          "last_seen": "2026-12-19T00:00:00Z",
+          "retrieved_at": "2026-12-20T10:00:00Z",
+          "provider_fields": {"last_analysis_stats": {"harmless": 90, "malicious": 0}},
+          "evidence_refs": [{"provider": "virustotal", "query_id": "q_demo_vt", "observed_at": "2026-12-20T10:00:00Z", "raw_ref": "case/vt.json", "digest": "abc123"}]
+        },
+        {
+          "schema_version": "hermes-ti/1.0",
+          "query_id": "q_demo_vt",
+          "provider": "virustotal",
+          "entity": {"schema_version": "hermes-ti/1.0", "type": "domain", "value": "example.com", "canonical": "example.com", "valid": true, "reason": ""},
+          "attribute": "reputation",
+          "value": "clean",
+          "observation_type": "enrichment",
+          "verdict": "benign",
+          "confidence": "moderate",
+          "first_seen": "2024-06-01T00:00:00Z",
+          "last_seen": "2026-12-20T00:00:00Z",
+          "retrieved_at": "2026-12-20T10:05:00Z",
+          "provider_fields": {"categories": ["informational"]},
+          "evidence_refs": [{"provider": "virustotal", "query_id": "q_demo_vt", "observed_at": "2026-12-20T10:05:00Z", "raw_ref": "case/vt2.json", "digest": "def456"}]
+        }
+      ],
+      "relationships": [
+        {"schema_version": "hermes-ti/1.0", "provider": "virustotal", "query_id": "q_demo_vt",
+         "source": {"type": "domain", "canonical": "example.com", "valid": true},
+         "relation": "resolves_to",
+         "target": {"type": "ipv4", "canonical": "93.184.216.34", "valid": true},
+         "confidence": "moderate", "retrieved_at": "2026-12-20T10:00:00Z", "evidence_refs": []}
+      ],
+      "error": null,
+      "provider_meta": {"source": "fixture"}
+    },
+    {
+      "schema_version": "hermes-ti/1.0",
+      "provider": "etugen",
+      "query_id": "q_demo_etugen",
+      "status": "ok",
+      "observations": [
+        {
+          "schema_version": "hermes-ti/1.0",
+          "query_id": "q_demo_etugen",
+          "provider": "etugen",
+          "entity": {"schema_version": "hermes-ti/1.0", "type": "domain", "value": "example.com", "canonical": "example.com", "valid": true, "reason": ""},
+          "attribute": "reputation",
+          "value": "suspicious",
+          "observation_type": "enrichment",
+          "verdict": "suspicious",
+          "confidence": "low",
+          "first_seen": null,
+          "last_seen": null,
+          "retrieved_at": "2026-12-20T10:01:00Z",
+          "provider_fields": {"riskScore": 70, "riskBand": "medium"},
+          "evidence_refs": [{"provider": "etugen", "query_id": "q_demo_etugen", "observed_at": "2026-12-20T10:01:00Z", "raw_ref": "case/etugen.json", "digest": "ghi789"}]
+        }
+      ],
+      "relationships": [],
+      "error": null,
+      "provider_meta": {"source": "fixture"}
+    }
+  ]
+}

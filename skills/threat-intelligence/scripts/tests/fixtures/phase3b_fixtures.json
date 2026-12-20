@@ -1,0 +1,1240 @@
+[
+ {
+  "name": "ransomware_live_stats",
+  "provider": "ransomware_live",
+  "operation": "stats",
+  "entity": null,
+  "options": {},
+  "payload": {
+   "client": "SYNTHETIC_SECRET_VALUE",
+   "stats": {
+    "groups": 10,
+    "victims": 100
+   },
+   "last_update": "2026-12-20"
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "ransomware_live_groups",
+  "provider": "ransomware_live",
+  "operation": "groups",
+  "entity": null,
+  "options": {},
+  "payload": {
+   "client": "SYNTHETIC_SECRET_VALUE",
+   "count": 2,
+   "groups": [
+    {
+     "group": "lockbit3",
+     "altname": null,
+     "victims": 100
+    },
+    {
+     "group": "akira",
+     "altname": "Akira",
+     "victims": 50
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "ransomware_live_group_detail",
+  "provider": "ransomware_live",
+  "operation": "group_detail",
+  "entity": null,
+  "options": {
+   "group": "lockbit3"
+  },
+  "payload": {
+   "client": "SYNTHETIC_SECRET_VALUE",
+   "group": "lockbit3",
+   "description": "Test group",
+   "added_date": "2022-06-29",
+   "victims": 100,
+   "firstseen": "2021-12-26T00:00:00+00:00",
+   "lastseen": "2026-12-05T10:16:00+00:00",
+   "ttps": [
+    "T1486"
+   ],
+   "vulnerabilities": [
+    "CVE-2024-3400"
+   ],
+   "tools": {
+    "CredentialTheft": [
+     "Mimikatz"
+    ]
+   },
+   "locations": [
+    {
+     "fqdn": "lockbit.onion",
+     "title": "Blog",
+     "slug": "http://lockbit.onion",
+     "type": "DLS",
+     "available": false,
+     "seized": false,
+     "captcha": false
+    }
+   ],
+   "has_negotiations": true,
+   "negotiation_count": 2,
+   "has_ransomnote": true,
+   "ransomnotes_count": 1,
+   "url": "https://www.ransomware.live/group/lockbit3"
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "ransomware_live_victims_recent",
+  "provider": "ransomware_live",
+  "operation": "victims_recent",
+  "entity": null,
+  "options": {
+   "order": "discovered"
+  },
+  "payload": {
+   "client": "SYNTHETIC_SECRET_VALUE",
+   "count": 1,
+   "order": "discovered",
+   "victims": [
+    {
+     "id": "WmFsdXRza3kgJiBQaW5za2ksIEx0ZEBwZWFy",
+     "discovered": "2026-12-20T11:14:37.894827+00:00",
+     "website": "example.com",
+     "country": "US",
+     "activity": "Healthcare",
+     "description": "SYNTHETIC_SECRET_VALUE description",
+     "post_url": "http://example.onion/Companies/example",
+     "ransom": null,
+     "data_size": null,
+     "screenshot": "https://images.example/shot.png",
+     "infostealer": "SYNTHETIC_SECRET_VALUE infostealer record",
+     "press": "https://news.example/article",
+     "permalink": "https://www.ransomware.live/id/abc",
+     "attackdate": "2026-12-17T00:00:00+00:00",
+     "victim": "Example Health Corp",
+     "group": "lockbit3"
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "ransomware_live_victims_search",
+  "provider": "ransomware_live",
+  "operation": "victims_search",
+  "entity": null,
+  "options": {
+   "query": "Example",
+   "country": "US"
+  },
+  "payload": {
+   "client": "SYNTHETIC_SECRET_VALUE",
+   "count": 1,
+   "victims": [
+    {
+     "id": "WmFsdXRza3kgJiBQaW5za2ksIEx0ZEBwZWFy",
+     "discovered": "2026-12-20T11:14:37.894827+00:00",
+     "website": "example.com",
+     "country": "US",
+     "activity": "Healthcare",
+     "description": "SYNTHETIC_SECRET_VALUE description",
+     "post_url": "http://example.onion/Companies/example",
+     "ransom": null,
+     "data_size": null,
+     "screenshot": "https://images.example/shot.png",
+     "infostealer": "SYNTHETIC_SECRET_VALUE infostealer record",
+     "press": "https://news.example/article",
+     "permalink": "https://www.ransomware.live/id/abc",
+     "attackdate": "2026-12-17T00:00:00+00:00",
+     "victim": "Example Health Corp",
+     "group": "lockbit3"
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "ransomware_live_victims_filter",
+  "provider": "ransomware_live",
+  "operation": "victims_filter",
+  "entity": null,
+  "options": {
+   "sector": "Healthcare",
+   "country": "US",
+   "year": "2026",
+   "month": "12"
+  },
+  "payload": {
+   "client": "SYNTHETIC_SECRET_VALUE",
+   "count": 1,
+   "victims": [
+    {
+     "id": "WmFsdXRza3kgJiBQaW5za2ksIEx0ZEBwZWFy",
+     "discovered": "2026-12-20T11:14:37.894827+00:00",
+     "website": "example.com",
+     "country": "US",
+     "activity": "Healthcare",
+     "description": "SYNTHETIC_SECRET_VALUE description",
+     "post_url": "http://example.onion/Companies/example",
+     "ransom": null,
+     "data_size": null,
+     "screenshot": "https://images.example/shot.png",
+     "infostealer": "SYNTHETIC_SECRET_VALUE infostealer record",
+     "press": "https://news.example/article",
+     "permalink": "https://www.ransomware.live/id/abc",
+     "attackdate": "2026-12-17T00:00:00+00:00",
+     "victim": "Example Health Corp",
+     "group": "lockbit3"
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "ransomware_live_victim_detail",
+  "provider": "ransomware_live",
+  "operation": "victim_detail",
+  "entity": null,
+  "options": {
+   "id": "WmFsdXRza3kgJiBQaW5za2ksIEx0ZEBwZWFy"
+  },
+  "payload": {
+   "client": "SYNTHETIC_SECRET_VALUE",
+   "victim": {
+    "id": "WmFsdXRza3kgJiBQaW5za2ksIEx0ZEBwZWFy",
+    "discovered": "2026-12-20T11:14:37.894827+00:00",
+    "website": "example.com",
+    "country": "US",
+    "activity": "Healthcare",
+    "description": "SYNTHETIC_SECRET_VALUE description",
+    "post_url": "http://example.onion/Companies/example",
+    "ransom": null,
+    "data_size": null,
+    "screenshot": "https://images.example/shot.png",
+    "infostealer": "SYNTHETIC_SECRET_VALUE infostealer record",
+    "press": "https://news.example/article",
+    "permalink": "https://www.ransomware.live/id/abc",
+    "attackdate": "2026-12-17T00:00:00+00:00",
+    "victim": "Example Health Corp",
+    "group": "lockbit3"
+   }
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "ransomware_live_iocs_groups",
+  "provider": "ransomware_live",
+  "operation": "iocs_groups",
+  "entity": null,
+  "options": {},
+  "payload": {
+   "client": "SYNTHETIC_SECRET_VALUE",
+   "count": 1,
+   "groups": [
+    {
+     "group": "lockbit3",
+     "ioc_types": {
+      "md5": 4,
+      "ip": 2
+     }
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "ransomware_live_iocs_group",
+  "provider": "ransomware_live",
+  "operation": "iocs_group",
+  "entity": null,
+  "options": {
+   "group": "lockbit3"
+  },
+  "payload": {
+   "group": "lockbit3",
+   "iocs": {
+    "md5": [
+     "44d88612fea8a8f36de82e1278abb02f"
+    ],
+    "ip": [
+     "203.0.113.10"
+    ]
+   }
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "ransomware_live_negotiations_groups",
+  "provider": "ransomware_live",
+  "operation": "negotiations_groups",
+  "entity": null,
+  "options": {},
+  "payload": {
+   "client": "SYNTHETIC_SECRET_VALUE",
+   "count": 1,
+   "groups": [
+    {
+     "group": "Akira",
+     "chats": 76
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "ransomware_live_negotiations_group",
+  "provider": "ransomware_live",
+  "operation": "negotiations_group",
+  "entity": null,
+  "options": {
+   "group": "Akira"
+  },
+  "payload": {
+   "chats": [
+    {
+     "chat_id": "c1",
+     "date": "2026-01-01",
+     "messages": 5
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "ransomware_live_ransomnotes_groups",
+  "provider": "ransomware_live",
+  "operation": "ransomnotes_groups",
+  "entity": null,
+  "options": {},
+  "payload": {
+   "client": "SYNTHETIC_SECRET_VALUE",
+   "count": 1,
+   "groups": [
+    {
+     "group": ".git",
+     "ransomnotes_count": 7
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "ransomware_live_ransomnotes_group",
+  "provider": "ransomware_live",
+  "operation": "ransomnotes_group",
+  "entity": null,
+  "options": {
+   "group": ".git"
+  },
+  "payload": {
+   "ransomnotes": [
+    "note1.txt",
+    {
+     "name": "note2.txt"
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "ransomware_live_yara_groups",
+  "provider": "ransomware_live",
+  "operation": "yara_groups",
+  "entity": null,
+  "options": {},
+  "payload": {
+   "client": "SYNTHETIC_SECRET_VALUE",
+   "count": 1,
+   "groups": [
+    {
+     "group": "0apt",
+     "yara_count": 1
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "ransomware_live_yara_group",
+  "provider": "ransomware_live",
+  "operation": "yara_group",
+  "entity": null,
+  "options": {
+   "group": "0apt"
+  },
+  "payload": {
+   "yara": [
+    {
+     "name": "rule1",
+     "description": "test rule"
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "ransomware_live_press_recent",
+  "provider": "ransomware_live",
+  "operation": "press_recent",
+  "entity": null,
+  "options": {
+   "country": "US"
+  },
+  "payload": {
+   "count": 1,
+   "results": [
+    {
+     "date": "2026-12-19",
+     "victim": "Example Corp",
+     "domain": "example.com",
+     "country": "US",
+     "title": "Example incident",
+     "summary": "Reported incident summary"
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "ransomware_live_sectors",
+  "provider": "ransomware_live",
+  "operation": "sectors",
+  "entity": null,
+  "options": {},
+  "payload": {
+   "client": "SYNTHETIC_SECRET_VALUE",
+   "count": 1,
+   "sectors": [
+    {
+     "sector": "Healthcare",
+     "count": 10
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "ransomlook_posts",
+  "provider": "ransomlook",
+  "operation": "posts",
+  "entity": null,
+  "options": {
+   "days": 1
+  },
+  "payload": {
+   "posts": [
+    {
+     "group_name": "lockbit3",
+     "post_title": "Example Corp",
+     "discovered": "2026-12-19T12:18:13.596323Z"
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "ransomlook_groups",
+  "provider": "ransomlook",
+  "operation": "groups",
+  "entity": null,
+  "options": {},
+  "payload": [
+   "lockbit3",
+   "akira"
+  ],
+  "expect_obs": true
+ },
+ {
+  "name": "ransomlook_group_detail",
+  "provider": "ransomlook",
+  "operation": "group_detail",
+  "entity": null,
+  "options": {
+   "group": "lockbit3"
+  },
+  "payload": [
+   {
+    "captcha": false,
+    "parser": false,
+    "meta": "",
+    "locations": [
+     {
+      "slug": "http://lockbit.onion",
+      "fqdn": "lockbit.onion",
+      "title": "Blog",
+      "version": 2,
+      "available": false,
+      "updated": "2026-12-19",
+      "lastscrape": "2026-12-19",
+      "fs": false,
+      "chat": false
+     }
+    ],
+    "profile": "test",
+    "ransomware_galaxy_value": "lockbit",
+    "jabber": "",
+    "mail": "",
+    "matrix": "",
+    "session": "",
+    "telegram": "https://t.me/example",
+    "tox": "",
+    "other": ""
+   }
+  ],
+  "expect_obs": true
+ },
+ {
+  "name": "ransomlook_actors",
+  "provider": "ransomlook",
+  "operation": "actors",
+  "entity": null,
+  "options": {},
+  "payload": [
+   {
+    "name": "avers",
+    "aliases": [],
+    "has_wanted": false
+   }
+  ],
+  "expect_obs": true
+ },
+ {
+  "name": "ransomlook_crypto",
+  "provider": "ransomlook",
+  "operation": "crypto",
+  "entity": null,
+  "options": {},
+  "payload": [
+   {
+    "name": "7ev3n",
+    "aliases": []
+   }
+  ],
+  "expect_obs": true
+ },
+ {
+  "name": "ransomlook_notes",
+  "provider": "ransomlook",
+  "operation": "notes",
+  "entity": null,
+  "options": {},
+  "payload": [
+   {
+    "name": "0apt",
+    "aliases": []
+   }
+  ],
+  "expect_obs": true
+ },
+ {
+  "name": "ransomlook_stats",
+  "provider": "ransomlook",
+  "operation": "stats",
+  "entity": null,
+  "options": {},
+  "payload": {
+   "groups": 676,
+   "posts_24h": 24
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "cisa_kev_catalog",
+  "provider": "cisa_kev",
+  "operation": "catalog",
+  "entity": null,
+  "options": {
+   "cve": "CVE-2024-3400"
+  },
+  "payload": "cveID,vendorProject,product,vulnerabilityName,dateAdded,shortDescription,requiredAction,dueDate,knownRansomwareCampaignUse,notes,cwes\nCVE-2024-3400,Palo Alto Networks,GlobalProtect,Test PAN-OS Command Injection,2024-04-12,Test description,Apply mitigations,2024-05-01,Known,Test note,CWE-77\nCVE-2026-152070,Acronis,Acronis Backup,Test Improper Authorization,2026-12-18,Test second,Apply mitigations,2027-01-01,Unknown,,CWE-285\n",
+  "expect_obs": true
+ },
+ {
+  "name": "cisa_kev_filter_vendor",
+  "provider": "cisa_kev",
+  "operation": "catalog",
+  "entity": null,
+  "options": {
+   "vendor": "Acronis",
+   "ransomware": false
+  },
+  "payload": "cveID,vendorProject,product,vulnerabilityName,dateAdded,shortDescription,requiredAction,dueDate,knownRansomwareCampaignUse,notes,cwes\nCVE-2024-3400,Palo Alto Networks,GlobalProtect,Test PAN-OS Command Injection,2024-04-12,Test description,Apply mitigations,2024-05-01,Known,Test note,CWE-77\nCVE-2026-152070,Acronis,Acronis Backup,Test Improper Authorization,2026-12-18,Test second,Apply mitigations,2027-01-01,Unknown,,CWE-285\n",
+  "expect_obs": true
+ },
+ {
+  "name": "nvd_cve_lookup",
+  "provider": "nvd",
+  "operation": "cve_lookup",
+  "entity": "CVE-2024-3400",
+  "options": {
+   "cveId": "CVE-2024-3400"
+  },
+  "payload": {
+   "resultsPerPage": 1,
+   "startIndex": 0,
+   "totalResults": 1,
+   "format": "NVD_CVE",
+   "version": "2.0",
+   "timestamp": "2026-12-20T00:00:00.000",
+   "vulnerabilities": [
+    {
+     "cve": {
+      "id": "CVE-2024-3400",
+      "sourceIdentifier": "psirt@paloaltonetworks.com",
+      "published": "2024-04-12T10:15:00.000",
+      "lastModified": "2024-04-18T00:00:00.000",
+      "vulnStatus": "Analyzed",
+      "descriptions": [
+       {
+        "lang": "en",
+        "value": "Test PAN-OS vulnerability"
+       }
+      ],
+      "metrics": {
+       "cvssMetricV31": [
+        {
+         "source": "cna",
+         "type": "Primary",
+         "cvssData": {
+          "version": "3.1",
+          "baseScore": 10.0,
+          "baseSeverity": "CRITICAL",
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+         }
+        }
+       ]
+      },
+      "weaknesses": [
+       {
+        "description": [
+         {
+          "lang": "en",
+          "value": "CWE-77"
+         }
+        ]
+       }
+      ],
+      "references": [
+       {
+        "url": "https://example.com/advisory",
+        "source": "test",
+        "tags": [
+         "Vendor Advisory"
+        ]
+       }
+      ],
+      "configurations": []
+     }
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "nvd_search",
+  "provider": "nvd",
+  "operation": "cve_search",
+  "entity": null,
+  "options": {
+   "query": "PAN-OS",
+   "resultsPerPage": 1
+  },
+  "payload": {
+   "resultsPerPage": 1,
+   "startIndex": 0,
+   "totalResults": 2,
+   "format": "NVD_CVE",
+   "version": "2.0",
+   "timestamp": "2026-12-20T00:00:00.000",
+   "vulnerabilities": [
+    {
+     "cve": {
+      "id": "CVE-2024-3400",
+      "sourceIdentifier": "psirt@paloaltonetworks.com",
+      "published": "2024-04-12T10:15:00.000",
+      "lastModified": "2024-04-18T00:00:00.000",
+      "vulnStatus": "Analyzed",
+      "descriptions": [
+       {
+        "lang": "en",
+        "value": "Test PAN-OS vulnerability"
+       }
+      ],
+      "metrics": {
+       "cvssMetricV31": [
+        {
+         "source": "cna",
+         "type": "Primary",
+         "cvssData": {
+          "version": "3.1",
+          "baseScore": 10.0,
+          "baseSeverity": "CRITICAL",
+          "vectorString": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:C/C:H/I:H/A:H"
+         }
+        }
+       ]
+      },
+      "weaknesses": [
+       {
+        "description": [
+         {
+          "lang": "en",
+          "value": "CWE-77"
+         }
+        ]
+       }
+      ],
+      "references": [
+       {
+        "url": "https://example.com/advisory",
+        "source": "test",
+        "tags": [
+         "Vendor Advisory"
+        ]
+       }
+      ],
+      "configurations": []
+     }
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "osv_query_package",
+  "provider": "osv",
+  "operation": "query_package",
+  "entity": null,
+  "options": {
+   "ecosystem": "npm",
+   "package": "event-stream",
+   "version": "3.3.6"
+  },
+  "payload": {
+   "vulns": [
+    {
+     "id": "GHSA-mh6f-8j2x-4483",
+     "aliases": [
+      "CVE-2018-1000132"
+     ],
+     "summary": "Critical severity vulnerability that affects event-stream",
+     "details": "Test details",
+     "modified": "2024-01-01T00:00:00Z",
+     "published": "2018-03-26T00:00:00Z",
+     "database_specific": {
+      "severity": "CRITICAL"
+     },
+     "references": [
+      {
+       "type": "ADVISORY",
+       "url": "https://example.com"
+      }
+     ],
+     "affected": [
+      {
+       "package": {
+        "ecosystem": "npm",
+        "name": "event-stream"
+       },
+       "ranges": [
+        {
+         "type": "SEMVER",
+         "events": [
+          {
+           "introduced": "0"
+          }
+         ]
+        }
+       ],
+       "versions": [
+        "3.3.6"
+       ]
+      }
+     ],
+     "severity": [
+      {
+       "type": "CVSS_V3",
+       "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+      }
+     ]
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "osv_vuln_lookup",
+  "provider": "osv",
+  "operation": "vuln_lookup",
+  "entity": null,
+  "options": {
+   "id": "GHSA-mh6f-8j2x-4483"
+  },
+  "payload": {
+   "id": "GHSA-mh6f-8j2x-4483",
+   "aliases": [
+    "CVE-2018-1000132"
+   ],
+   "summary": "Critical severity vulnerability that affects event-stream",
+   "details": "Test details",
+   "modified": "2024-01-01T00:00:00Z",
+   "published": "2018-03-26T00:00:00Z",
+   "database_specific": {
+    "severity": "CRITICAL"
+   },
+   "references": [
+    {
+     "type": "ADVISORY",
+     "url": "https://example.com"
+    }
+   ],
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "npm",
+      "name": "event-stream"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        }
+       ]
+      }
+     ],
+     "versions": [
+      "3.3.6"
+     ]
+    }
+   ],
+   "severity": [
+    {
+     "type": "CVSS_V3",
+     "score": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "openssf_malicious_vuln_lookup",
+  "provider": "openssf_malicious",
+  "operation": "vuln_lookup",
+  "entity": null,
+  "options": {
+   "id": "MAL-2024-1"
+  },
+  "payload": {
+   "id": "MAL-2024-1",
+   "summary": "Malicious code in squaredev-next-online-payments-example (npm)",
+   "details": "Test malicious package details",
+   "modified": "2024-01-01T00:00:00Z",
+   "published": "2024-01-01T00:00:00Z",
+   "database_specific": {
+    "severity": "HIGH"
+   },
+   "references": [
+    {
+     "type": "ADVISORY",
+     "url": "https://example.com"
+    }
+   ],
+   "affected": [
+    {
+     "package": {
+      "ecosystem": "npm",
+      "name": "squaredev-next-online-payments-example"
+     },
+     "ranges": [
+      {
+       "type": "SEMVER",
+       "events": [
+        {
+         "introduced": "0"
+        }
+       ]
+      }
+     ],
+     "versions": [
+      "1.0.0"
+     ]
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "openssf_query",
+  "provider": "openssf_malicious",
+  "operation": "query_package",
+  "entity": null,
+  "options": {
+   "ecosystem": "npm",
+   "package": "squaredev-next-online-payments-example",
+   "version": "1.0.0"
+  },
+  "payload": {
+   "vulns": [
+    {
+     "id": "MAL-2024-1",
+     "summary": "Malicious code in squaredev-next-online-payments-example (npm)",
+     "details": "Test malicious package details",
+     "modified": "2024-01-01T00:00:00Z",
+     "published": "2024-01-01T00:00:00Z",
+     "database_specific": {
+      "severity": "HIGH"
+     },
+     "references": [
+      {
+       "type": "ADVISORY",
+       "url": "https://example.com"
+      }
+     ],
+     "affected": [
+      {
+       "package": {
+        "ecosystem": "npm",
+        "name": "squaredev-next-online-payments-example"
+       },
+       "ranges": [
+        {
+         "type": "SEMVER",
+         "events": [
+          {
+           "introduced": "0"
+          }
+         ]
+        }
+       ],
+       "versions": [
+        "1.0.0"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "ghsa_list_advisories",
+  "provider": "ghsa",
+  "operation": "list_advisories",
+  "entity": null,
+  "options": {},
+  "payload": [
+   {
+    "ghsa_id": "GHSA-xxxx-yyyy-zzzz",
+    "cve_id": "CVE-2024-3400",
+    "url": "https://api.github.com/advisories/GHSA-xxxx-yyyy-zzzz",
+    "html_url": "https://github.com/advisories/GHSA-xxxx-yyyy-zzzz",
+    "summary": "Test advisory",
+    "description": "Test description",
+    "type": "reviewed",
+    "severity": "critical",
+    "repository_advisory_url": null,
+    "source_code_location": "https://github.com/example/repo",
+    "identifiers": [
+     {
+      "type": "GHSA",
+      "value": "GHSA-xxxx-yyyy-zzzz"
+     },
+     {
+      "type": "CVE",
+      "value": "CVE-2024-3400"
+     }
+    ],
+    "references": [
+     "https://example.com/advisory"
+    ],
+    "published_at": "2024-04-12T00:00:00Z",
+    "updated_at": "2024-04-13T00:00:00Z",
+    "github_reviewed_at": "2024-04-12T00:00:00Z",
+    "nvd_published_at": null,
+    "withdrawn_at": null,
+    "vulnerabilities": [
+     {
+      "package": {
+       "ecosystem": "npm",
+       "name": "example-pkg"
+      },
+      "vulnerable_version_range": "< 1.2.3",
+      "patched_versions": "1.2.3",
+      "vulnerable_functions": []
+     }
+    ],
+    "cvss": {
+     "score": 9.8,
+     "vector_string": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    },
+    "cwes": [
+     {
+      "cwe_id": "CWE-77",
+      "name": "Command Injection"
+     }
+    ],
+    "cvss_severities": {
+     "cvss_v3": {
+      "score": 9.8,
+      "vector_string": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+     }
+    }
+   }
+  ],
+  "expect_obs": true
+ },
+ {
+  "name": "ghsa_advisory_detail",
+  "provider": "ghsa",
+  "operation": "advisory_detail",
+  "entity": null,
+  "options": {
+   "ghsa_id": "GHSA-xxxx-yyyy-zzzz"
+  },
+  "payload": {
+   "ghsa_id": "GHSA-xxxx-yyyy-zzzz",
+   "cve_id": "CVE-2024-3400",
+   "url": "https://api.github.com/advisories/GHSA-xxxx-yyyy-zzzz",
+   "html_url": "https://github.com/advisories/GHSA-xxxx-yyyy-zzzz",
+   "summary": "Test advisory",
+   "description": "Test description",
+   "type": "reviewed",
+   "severity": "critical",
+   "repository_advisory_url": null,
+   "source_code_location": "https://github.com/example/repo",
+   "identifiers": [
+    {
+     "type": "GHSA",
+     "value": "GHSA-xxxx-yyyy-zzzz"
+    },
+    {
+     "type": "CVE",
+     "value": "CVE-2024-3400"
+    }
+   ],
+   "references": [
+    "https://example.com/advisory"
+   ],
+   "published_at": "2024-04-12T00:00:00Z",
+   "updated_at": "2024-04-13T00:00:00Z",
+   "github_reviewed_at": "2024-04-12T00:00:00Z",
+   "nvd_published_at": null,
+   "withdrawn_at": null,
+   "vulnerabilities": [
+    {
+     "package": {
+      "ecosystem": "npm",
+      "name": "example-pkg"
+     },
+     "vulnerable_version_range": "< 1.2.3",
+     "patched_versions": "1.2.3",
+     "vulnerable_functions": []
+    }
+   ],
+   "cvss": {
+    "score": 9.8,
+    "vector_string": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+   },
+   "cwes": [
+    {
+     "cwe_id": "CWE-77",
+     "name": "Command Injection"
+    }
+   ],
+   "cvss_severities": {
+    "cvss_v3": {
+     "score": 9.8,
+     "vector_string": "CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:H/A:H"
+    }
+   }
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "msrc_updates",
+  "provider": "msrc",
+  "operation": "updates",
+  "entity": null,
+  "options": {},
+  "payload": {
+   "@odata.context": "https://api.msrc.microsoft.com/cvrf/v3.0/$metadata#Updates",
+   "value": [
+    {
+     "ID": "2026-Dec",
+     "Alias": "2026-Dec",
+     "DocumentTitle": "December 2026 Security Updates",
+     "Severity": null,
+     "InitialReleaseDate": "2026-12-09T00:00:00Z",
+     "CurrentReleaseDate": "2026-12-09T00:00:00Z",
+     "CvrfUrl": "https://api.msrc.microsoft.com/cvrf/v3.0/cvrf/2026-Dec"
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "msrc_cvrf_detail",
+  "provider": "msrc",
+  "operation": "cvrf_detail",
+  "entity": null,
+  "options": {
+   "alias": "2026-Dec"
+  },
+  "payload": {
+   "Document": {
+    "DocumentID": "2026-Dec",
+    "Title": "December 2026 Security Updates"
+   },
+   "Vulnerability": [
+    {
+     "CVE": "CVE-2026-12345",
+     "ID": "CVE-2026-12345",
+     "Title": "Test Microsoft Vulnerability",
+     "Notes": [
+      {
+       "Title": "Description",
+       "Type": "Description",
+       "Value": "Test note"
+      }
+     ],
+     "Threats": [
+      {
+       "Type": 0,
+       "Description": {
+        "Value": "Critical"
+       }
+      }
+     ],
+     "CVSSScoreSets": [
+      {
+       "BaseScore": 9.8
+      }
+     ],
+     "ProductStatuses": [
+      {
+       "ProductID": "1"
+      }
+     ]
+    }
+   ]
+  },
+  "expect_obs": true
+ },
+ {
+  "name": "openphish_feed",
+  "provider": "openphish",
+  "operation": "feed",
+  "entity": null,
+  "options": {},
+  "payload": "https://example-phish.test/login\nhttp://example-phish2.test/verify\nnot-a-valid-url\n",
+  "expect_obs": true
+ },
+ {
+  "name": "phishtank_feed",
+  "provider": "phishtank",
+  "operation": "feed",
+  "entity": null,
+  "options": {},
+  "payload": "phish_id,url,phish_detail_url,submission_time,verified,verification_time,online,target\n1,http://phishtank-example.test/login,http://phishtank.com/phish_detail.aspx?phrase=1,2026-12-19T00:00:00Z,yes,2026-12-19T01:00:00Z,yes,Example Bank\n",
+  "expect_obs": true
+ },
+ {
+  "name": "offensive_ai_filtered",
+  "provider": "offensive_ai_intel",
+  "operation": "overview",
+  "entity": null,
+  "options": {
+   "constraints": {
+    "geography": [
+     "Germany"
+    ],
+    "temporal": {
+     "year": 2025
+    },
+    "sector": [
+     "Finance"
+    ]
+   }
+  },
+  "payload": "<!doctype html><html><head><title>Dashboard</title></head><body><script type=\"application/json\">{\"rows\": [{\"date\": \"2026-12-08\", \"year\": \"2026\", \"month\": \"2026-12\", \"category\": \"agentic\", \"evidence\": \"observed\", \"country\": [\"US\"], \"sector\": [\"Healthcare\"], \"industry\": [\"Healthcare\"], \"actor\": [\"Test Actor\"], \"tool\": [\"Claude Code\"]}, {\"date\": \"2025-05-01\", \"year\": \"2025\", \"month\": \"2025-05\", \"category\": \"assisted\", \"evidence\": \"unverified\", \"country\": [\"DE\"], \"sector\": [\"Finance\"], \"industry\": [\"Banking\"], \"actor\": [\"Other\"], \"tool\": [\"LLM\"]}], \"categories\": {\"assisted\": \"AI-Assisted Attack\", \"agentic\": \"Agentic Offensive Operation\", \"autonomous\": \"Autonomous Attack\", \"uncategorized\": \"Uncategorized\"}, \"evidence\": {\"observed\": \"Observed in the wild\", \"reported\": \"Reported activity\", \"research\": \"Security research\", \"poc\": \"Proof of concept\", \"unverified\": \"Unverified claim\"}, \"flagBase\": \"/offensive-ai-intel/flags/\", \"countryNames\": {\"US\": \"United States\", \"DE\": \"Germany\"}}</script></body></html>",
+  "expect_obs": true
+ },
+ {
+  "name": "telegram_public_channel_preview",
+  "provider": "telegram_public",
+  "operation": "channel_preview",
+  "entity": null,
+  "options": {
+   "channel": "CyberSecurityUpdates"
+  },
+  "payload": "<!doctype html><html><head><meta property=\"og:title\" content=\"CyberSecurityUpdates\"></head><body><div class=\"tgme_widget_message_wrap\" data-token=\"SYNTHETIC_SECRET_VALUE\"><div class=\"tgme_widget_message\" data-post=\"CyberSecurityUpdates/1001\"><time datetime=\"2026-12-19T10:00:00+00:00\">10:00</time><span class=\"tgme_widget_message_views\">1.2K</span><div class=\"tgme_widget_message_text js-message_text\">Threat report: example campaign uses <b>test</b> loader</div></div></div><div class=\"tgme_widget_message_wrap\"><div class=\"tgme_widget_message\" data-post=\"CyberSecurityUpdates/1002\"><time datetime=\"2026-12-19T11:00:00+00:00\">11:00</time><span class=\"tgme_widget_message_views\">500</span><div class=\"tgme_widget_message_text js-message_text\">Second public post</div></div></div></body></html>",
+  "expect_obs": true
+ },
+ {
+  "name": "discord_authorized_channel_messages",
+  "provider": "discord_authorized",
+  "operation": "channel_messages",
+  "entity": null,
+  "options": {
+   "channel_id": "123456789012345678",
+   "limit": 2
+  },
+  "payload": [
+   {
+    "id": "111",
+    "channel_id": "123456789012345678",
+    "timestamp": "2026-12-19T10:00:00+00:00",
+    "edited_timestamp": null,
+    "author": {
+     "id": "42",
+     "username": "analyst",
+     "bot": false
+    },
+    "content": "Suspicious infrastructure discussion",
+    "attachments": [],
+    "embeds": []
+   },
+   {
+    "id": "110",
+    "channel_id": "123456789012345678",
+    "timestamp": "2026-12-19T09:00:00+00:00",
+    "edited_timestamp": "2026-12-19T09:05:00+00:00",
+    "author": {
+     "id": "43",
+     "username": "botuser",
+     "bot": true
+    },
+    "content": "Automated alert",
+    "attachments": [
+     {
+      "id": "a1"
+     }
+    ],
+    "embeds": []
+   }
+  ],
+  "expect_obs": true
+ },
+ {
+  "name": "discord_authorized_channel_metadata",
+  "provider": "discord_authorized",
+  "operation": "channel_metadata",
+  "entity": null,
+  "options": {
+   "channel_id": "123456789012345678"
+  },
+  "payload": {
+   "id": "123456789012345678",
+   "name": "threat-intel",
+   "type": 0,
+   "guild_id": "999",
+   "topic": "Authorized research channel",
+   "nsfw": false
+  },
+  "expect_obs": true
+ }
+]

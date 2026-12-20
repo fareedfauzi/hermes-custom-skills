@@ -1,0 +1,22 @@
+{
+  "schema_version": "hermes-ti.report-content/1.0",
+  "title": "",
+  "subtitle": "",
+  "audience": "technical",
+  "report_type": "technical-report",
+  "classification": "TLP:AMBER",
+  "executive_summary": "",
+  "key_judgments": [],
+  "section_narratives": {},
+  "analyst_findings": [],
+  "indicator_classifications": [],
+  "attack_mappings": [],
+  "risk_implications": [],
+  "operational_implications": [],
+  "recommendations": [],
+  "collection_recommendations": [],
+  "methodology_notes": [],
+  "limitations": [],
+  "assumptions": [],
+  "notes": []
+}

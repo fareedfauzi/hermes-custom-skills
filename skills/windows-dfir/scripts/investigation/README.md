@@ -1,0 +1,9 @@
+# Investigation Layer (Phase 5D/5E/5F)
+
+- `state.py` — investigation state v2 (`windows-dfir-phase5d-investigation-state.v2`): atomic revisioned JSON saves, stale-revision rejection, hypotheses, independence-aware support, contradictions, evidence gaps, checkpoints/resume, explicit stop reasons; no automatic `confirmed_finding`.
+- `hunts.py` — validated hunt registry loader (23 hunts in `../../hunts/registry.json`), bounded hunt plans, prioritized selection; all lead-only/no auto-confirm.
+- `pivots.py` — allowlisted offline pivot kinds (`artifact_query`, `timeline_query`, `record_lookup`, `evidence_gap`, `hypothesis_refinement`); rejects arbitrary SQL/command/shell/live/executable keys.
+- `lifecycle.py` — Phase 5E `AdaptiveInvestigation`: bounded 16-step offline lifecycle over existing intelligence APIs, budgets (cycles/queries/results/time), allowlisted pivots, interruption checkpoint/resume, explicit stop reasons, structured summary, untrusted-evidence boundary. Evidence content is never executed.
+- `reasoning.py` — Phase 5F forensic reasoning: 14-question catalog, artifact-specific limitations, independent-root corroboration, contradictions/gaps, bounded pivots, optional `model_fn` hook whose output stays unreviewed and cannot confirm findings.
+- `orchestration.py` — Phase 5F playbook-to-engine orchestrator: profiles quick_triage/standard/comprehensive/targeted, visible omitted/manual/blocked steps, no WELA/manual selection, offline pipeline through indexing/correlation/reconciliation/reasoning/report with bounded state under `cases/<case_id>/investigation/phase5f_orchestration/`.
+- Selftests: `tests/phase5d-fh-selftest.py` (29/29), `tests/phase5e-selftest.py` (adaptive lifecycle checks), `tests/phase5f-selftest.py` (54/54). State files live under `cases/<case_id>/investigation/`.

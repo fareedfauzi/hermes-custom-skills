@@ -1,0 +1,58 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://windows-dfir.local/schemas/phase5d-entity.schema.json",
+  "title": "Phase 5D entity index response",
+  "description": "Bounded entity lookup response. Entity values are technical identifiers/normalized tokens, not human attribution.",
+  "type": "object",
+  "required": ["ok"],
+  "properties": {
+    "ok": {"type": "boolean"},
+    "error": {
+      "type": "object",
+      "required": ["code", "message"],
+      "properties": {"code": {"type": "string"}, "message": {"type": "string"}},
+      "additionalProperties": false
+    },
+    "result": {
+      "type": "object",
+      "required": ["count", "records", "next_cursor", "bounded_limit"],
+      "properties": {
+        "count": {"type": "integer", "minimum": 0, "maximum": 1000},
+        "records": {
+          "type": "array",
+          "maxItems": 1000,
+          "items": {
+            "type": "object",
+            "required": ["ingestion_id", "record_id", "record_ref", "matched_entity"],
+            "properties": {
+              "ingestion_id": {"type": "string"},
+              "record_id": {"type": "string"},
+              "record_ref": {
+                "type": "object",
+                "required": ["ingestion_id", "record_id"],
+                "properties": {
+                  "ingestion_id": {"type": "string"},
+                  "record_id": {"type": "string"}
+                }
+              },
+              "matched_entity": {
+                "type": "object",
+                "required": ["type", "value_normalized"],
+                "properties": {
+                  "type": {"enum": ["host", "user", "process_guid", "pid", "path", "hash", "ip", "domain", "url"]},
+                  "value_normalized": {"type": "string", "minLength": 1}
+                },
+                "additionalProperties": true
+              }
+            },
+            "additionalProperties": true
+          }
+        },
+        "next_cursor": {"type": ["string", "null"]},
+        "bounded_limit": {"type": "integer", "minimum": 1, "maximum": 1000}
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}

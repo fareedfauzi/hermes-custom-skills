@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "investigation.schema.json",
+  "title": "Windows DFIR investigation workflow state",
+  "type": "object",
+  "required": ["schema_version", "investigation_id", "case_id", "playbook_id", "objective", "status", "steps", "notes", "hypotheses", "history", "created_at", "updated_at"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "investigation_id": {"type": "string", "pattern": "^INV-\\d{8}-\\d{6}-[a-f0-9]{6}$"},
+    "case_id": {"type": "string", "minLength": 1},
+    "playbook_id": {"type": "string", "minLength": 1},
+    "playbook_number": {"type": "integer", "minimum": 1, "maximum": 26},
+    "objective": {"type": "string"},
+    "actor": {"type": "string"},
+    "status": {"enum": ["in_progress", "partial", "blocked", "completed"]},
+    "parent_investigation_id": {"type": ["string", "null"]},
+    "pivot_reason": {"type": ["string", "null"]},
+    "pivot_from_playbook": {"type": ["string", "null"]},
+    "steps": {"type": "array", "items": {"type": "object", "required": ["id", "kind", "required", "when", "status"], "properties": {"id": {"type": "string"}, "kind": {"enum": ["tool", "query", "manual", "blocked"]}, "status": {"enum": ["pending", "completed", "skipped", "blocked", "running"]}, "required": {"type": "boolean"}, "when": {"type": "string"}}, "additionalProperties": true}},
+    "manual_recommendations": {"type": "array", "items": {"type": "object", "additionalProperties": true}},
+    "availability": {"type": "object", "additionalProperties": true},
+    "evidence_inventory": {"type": "array", "items": {"type": "object", "additionalProperties": true}},
+    "completion": {"type": "object", "additionalProperties": true},
+    "notes": {"type": "array", "items": {"type": "object", "additionalProperties": true}},
+    "hypotheses": {"type": "array", "items": {"type": "object", "required": ["hypothesis_id", "statement", "status"], "properties": {"hypothesis_id": {"type": "string"}, "statement": {"type": "string"}, "status": {"enum": ["unverified_hypothesis", "supported_by_evidence", "refuted_by_evidence", "needs_more_evidence"]}}, "additionalProperties": true}},
+    "history": {"type": "array", "items": {"type": "object", "additionalProperties": true}},
+    "pivots": {"type": "array", "items": {"type": "object", "additionalProperties": true}},
+    "pivots_taken": {"type": "array", "items": {"type": "object", "additionalProperties": true}},
+    "created_at": {"type": "string"},
+    "updated_at": {"type": "string"}
+  },
+  "additionalProperties": true
+}

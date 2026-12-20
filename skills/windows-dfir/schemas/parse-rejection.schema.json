@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "parse-rejection.schema.json",
+  "title": "Windows DFIR parser row rejection",
+  "type": "object",
+  "required": ["source_sha256", "source_relative_path", "source_locator", "raw_sha256", "raw_excerpt", "error_code", "error_message", "field_name"],
+  "properties": {
+    "source_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "source_relative_path": {"type": "string", "minLength": 1},
+    "source_locator": {"type": "object", "required": ["kind"], "additionalProperties": true},
+    "raw_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "raw_excerpt": {"type": "string", "maxLength": 4096},
+    "error_code": {"type": "string", "minLength": 1, "enum": ["CSV_COLUMN_COUNT", "JSONL_DECODE", "REQUIRED_FIELD_MISSING", "INVALID_INTEGER", "INVALID_IP", "INVALID_TIMESTAMP", "ROW_TOO_LARGE", "UNKNOWN_RECORD_VARIANT", "UNSUPPORTED_SOURCE_SCHEMA", "PARSER_SOURCE_FAILED", "NORMALIZATION_REJECTED", "DUPLICATE_RECORD_ID", "PARSER_REJECTION"]},
+    "error_message": {"type": "string", "minLength": 1},
+    "field_name": {"type": ["string", "null"]}
+  },
+  "additionalProperties": false
+}

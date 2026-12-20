@@ -1,0 +1,38 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Case History Event",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "event_id",
+    "case_id",
+    "timestamp",
+    "event",
+    "actor"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "event_id": {
+      "type": "string",
+      "pattern": "^EV-\\d{4,}$"
+    },
+    "case_id": {
+      "type": "string"
+    },
+    "timestamp": {
+      "type": "string"
+    },
+    "event": {
+      "type": "string"
+    },
+    "actor": {
+      "type": "string"
+    },
+    "details": {
+      "type": "object"
+    }
+  },
+  "additionalProperties": true
+}

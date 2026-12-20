@@ -1,0 +1,5135 @@
+{
+  "schema_version": "1.0",
+  "generated": "2026-12-15",
+  "source": "Phase 4D tool validation matrix and Phase 4E knowledge coverage; paths are installed metadata, not execution proof",
+  "tool_count": 108,
+  "artifact_count": 137,
+  "tools": [
+    {
+      "tool_id": "kape",
+      "name": "KAPE",
+      "category": "01-Evidence-Collection-and-Triage",
+      "card": "references/tools/01-Evidence-Collection-and-Triage/KAPE.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD/GUI",
+      "inventory_version": "1.3.0.2",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\KAPE\\kape.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\KAPE\\kape.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.3.0.2",
+          "product_version": "1.3.0.2"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\KAPE",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "velociraptor",
+      "name": "Velociraptor",
+      "category": "01-Evidence-Collection-and-Triage",
+      "card": "references/tools/01-Evidence-Collection-and-Triage/Velociraptor.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD/WEB GUI",
+      "inventory_version": "0.77.4",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Velociraptor\\velociraptor.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Velociraptor\\velociraptor.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "0.77.4.0",
+          "product_version": "0.77.4.0"
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "ftk-imager",
+      "name": "FTK Imager",
+      "category": "01-Evidence-Collection-and-Triage",
+      "card": "references/tools/01-Evidence-Collection-and-Triage/FTK-Imager.md",
+      "readiness": "NEEDS_COMMAND_DOCUMENTATION",
+      "phase4d_verification_level": "path/version verified only (CLI command documentation missing; GUI not launched)",
+      "interface": "CMD/GUI",
+      "inventory_version": "4.7.1.2",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\FTK Imager\\FTK Imager.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\FTK Imager\\FTK Imager.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "4.7.1.2",
+          "product_version": "4.7.1.2"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\FTK Imager",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use The Sleuth Kit read-only CLI, MFTECmd/RBCmd/OSFMount (mounting requires approval) for supported image parsing.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "winpmem",
+      "name": "WinPmem",
+      "category": "01-Evidence-Collection-and-Triage",
+      "card": "references/tools/01-Evidence-Collection-and-Triage/WinPmem.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "1.6.2",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Inquisitor\\bin\\winpmem_1.6.2.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Inquisitor\\bin\\winpmem_1.6.2.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "dumpit",
+      "name": "DumpIt",
+      "category": "01-Evidence-Collection-and-Triage",
+      "card": "references/tools/01-Evidence-Collection-and-Triage/DumpIt.md",
+      "readiness": "EXCLUDED_BY_USER",
+      "phase4d_verification_level": "excluded — no executable/path or commands verified",
+      "interface": "CMD",
+      "inventory_version": "UNKNOWN",
+      "verified_paths": [],
+      "paths": [],
+      "manual_only": false,
+      "execution_status": "EXCLUDED",
+      "adapter_available": false,
+      "verification_classification": "NOT_IMPLEMENTED",
+      "user_excluded": true,
+      "active": false,
+      "legacy_exclusion": true
+    },
+    {
+      "tool_id": "magnet-ram-capture",
+      "name": "Magnet RAM Capture",
+      "category": "01-Evidence-Collection-and-Triage",
+      "card": "references/tools/01-Evidence-Collection-and-Triage/Magnet-RAM-Capture.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "GUI",
+      "inventory_version": "1.2.0",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\MRCv120.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\MRCv120.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.02",
+          "product_version": "1.02"
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use WinPmem/DumpIt only for separately approved live acquisition; analyze an existing memory dump with Volatility 3/MemProcFS (offline).",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "magnet-response",
+      "name": "Magnet RESPONSE",
+      "category": "01-Evidence-Collection-and-Triage",
+      "card": "references/tools/01-Evidence-Collection-and-Triage/Magnet-RESPONSE.md",
+      "readiness": "EXCLUDED_BY_USER",
+      "phase4d_verification_level": "excluded — no executable/path or commands verified",
+      "interface": "CMD",
+      "inventory_version": "UNKNOWN",
+      "verified_paths": [],
+      "paths": [],
+      "manual_only": false,
+      "execution_status": "EXCLUDED",
+      "adapter_available": false,
+      "verification_classification": "NOT_IMPLEMENTED",
+      "user_excluded": true,
+      "active": false,
+      "legacy_exclusion": true
+    },
+    {
+      "tool_id": "dfir-orc",
+      "name": "DFIR ORC",
+      "category": "01-Evidence-Collection-and-Triage",
+      "card": "references/tools/01-Evidence-Collection-and-Triage/DFIR-ORC.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "v10.4.1",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\DFIR-ORC\\DFIR-ORC_x64.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\DFIR-ORC\\DFIR-ORC_x64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "v10.4.1-x64-xp",
+          "product_version": "v10.4.1-x64-xp"
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "triager",
+      "name": "Triager",
+      "category": "01-Evidence-Collection-and-Triage",
+      "card": "references/tools/01-Evidence-Collection-and-Triage/Triager.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "0.0.3",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Triager\\Triager.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Triager\\Triager.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        },
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Triager",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "sysinternalssuite",
+      "name": "SysinternalsSuite",
+      "category": "01-Evidence-Collection-and-Triage",
+      "card": "references/tools/01-Evidence-Collection-and-Triage/SysinternalsSuite.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "path-verified only (no invocation verified)",
+      "interface": "CMD/GUI",
+      "inventory_version": "bundled suite",
+      "verified_paths": [],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "NOT_IMPLEMENTED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "inquisitor",
+      "name": "Inquisitor",
+      "category": "01-Evidence-Collection-and-Triage",
+      "card": "references/tools/01-Evidence-Collection-and-Triage/Inquisitor.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "source-inspected (script parameter block/help comment read; script not executed)",
+      "interface": "CMD",
+      "inventory_version": "UNKNOWN",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Inquisitor\\inquisitor.ps1"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Inquisitor\\inquisitor.ps1",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        },
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Inquisitor",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "NOT_IMPLEMENTED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "autopsy",
+      "name": "Autopsy",
+      "category": "02-Disk-Forensics",
+      "card": "references/tools/02-Disk-Forensics/Autopsy.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "GUI",
+      "inventory_version": "4.22.1 (also 4.21.0 installed)",
+      "verified_paths": [
+        "C:\\Program Files\\Autopsy-4.22.1\\bin\\autopsy64.exe"
+      ],
+      "paths": [
+        {
+          "path": "C:\\Program Files\\Autopsy-4.22.1\\bin\\autopsy64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        },
+        {
+          "path": "C:\\Program Files\\Autopsy-4.22.1",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use The Sleuth Kit, MFTECmd, Plaso, EvtxECmd, RECmd/RegRipper for automated offline parsing; Autopsy manual when GUI ingest/timeline pivoting is useful.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "the-sleuth-kit",
+      "name": "The Sleuth Kit",
+      "category": "02-Disk-Forensics",
+      "card": "references/tools/02-Disk-Forensics/The-Sleuth-Kit.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "4.15.0",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\02-Disk-Forensics\\The-Sleuth-Kit\\bin\\mmls.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\02-Disk-Forensics\\The-Sleuth-Kit\\bin\\mmls.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "bulk-extractor",
+      "name": "bulk_extractor",
+      "category": "02-Disk-Forensics",
+      "card": "references/tools/02-Disk-Forensics/bulk_extractor.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "2.2.0",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\02-Disk-Forensics\\bulk_extractor\\bulk_extractor64.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\02-Disk-Forensics\\bulk_extractor\\bulk_extractor64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "arsenal-image-mounter",
+      "name": "Arsenal Image Mounter",
+      "category": "02-Disk-Forensics",
+      "card": "references/tools/02-Disk-Forensics/Arsenal-Image-Mounter.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD/GUI",
+      "inventory_version": "3.10.257",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\02-Disk-Forensics\\Arsenal-Image-Mounter\\ArsenalImageMounter.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\02-Disk-Forensics\\Arsenal-Image-Mounter\\ArsenalImageMounter.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "3.10.257",
+          "product_version": "3.10"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\02-Disk-Forensics\\Arsenal-Image-Mounter",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Read images read-only with The Sleuth Kit (no mount) for filesystem extraction; use OSFMount only with explicit approval.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "osfmount",
+      "name": "OSFMount",
+      "category": "02-Disk-Forensics",
+      "card": "references/tools/02-Disk-Forensics/OSFMount.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD/GUI",
+      "inventory_version": "3.3.1000.0",
+      "verified_paths": [],
+      "paths": [
+        {
+          "path": "C:\\Program Files\\OSFMount",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "hxd",
+      "name": "HxD",
+      "category": "02-Disk-Forensics",
+      "card": "references/tools/02-Disk-Forensics/HxD.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "GUI",
+      "inventory_version": "2.5",
+      "verified_paths": [
+        "C:\\Program Files\\HxD\\HxD.exe"
+      ],
+      "paths": [
+        {
+          "path": "C:\\Program Files\\HxD\\HxD.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "2.5.0.0",
+          "product_version": "2.5.0.0"
+        },
+        {
+          "path": "C:\\Program Files\\HxD",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use TrID, ExifTool, Strings, 7-Zip, hashdeep or Python read-only inspection for file identification/metadata; use HxD manual for byte-level editing/viewing (never edit originals).",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "testdisk",
+      "name": "TestDisk",
+      "category": "02-Disk-Forensics",
+      "card": "references/tools/02-Disk-Forensics/TestDisk.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "bundled (Autopsy 4.22.1)",
+      "verified_paths": [
+        "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\photorec_exec\\bin\\testdisk_win.exe"
+      ],
+      "paths": [
+        {
+          "path": "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\photorec_exec\\bin\\testdisk_win.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "7.1",
+          "product_version": "7.1"
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "photorec",
+      "name": "PhotoRec",
+      "category": "02-Disk-Forensics",
+      "card": "references/tools/02-Disk-Forensics/PhotoRec.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD/GUI",
+      "inventory_version": "bundled (Autopsy 4.22.1)",
+      "verified_paths": [
+        "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\photorec_exec\\bin\\photorec_win.exe"
+      ],
+      "paths": [
+        {
+          "path": "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\photorec_exec\\bin\\photorec_win.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "7.1",
+          "product_version": "7.1"
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "memprocfs",
+      "name": "MemProcFS",
+      "category": "03-Memory-Analysis",
+      "card": "references/tools/03-Memory-Analysis/MemProcFS.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD/Virtual Filesystem",
+      "inventory_version": "5.18.1.240",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\03-Memory-Analysis\\MemProcFS\\MemProcFS.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\03-Memory-Analysis\\MemProcFS\\MemProcFS.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "5.18.1.240",
+          "product_version": "5.18.1.240"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\03-Memory-Analysis\\MemProcFS",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "phase5c1_status": "processing_validated_with_benign_fixture",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "memprocfs-analyzer",
+      "name": "MemProcFS-Analyzer",
+      "category": "03-Memory-Analysis",
+      "card": "references/tools/03-Memory-Analysis/MemProcFS-Analyzer.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "source-inspected (script parameter block/help comment read; script not executed)",
+      "interface": "CMD",
+      "inventory_version": "1.3.0",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\03-Memory-Analysis\\MemProcFS-Analyzer\\MemProcFS-Analyzer.ps1"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\03-Memory-Analysis\\MemProcFS-Analyzer\\MemProcFS-Analyzer.ps1",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "NOT_IMPLEMENTED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "volatility-3",
+      "name": "Volatility 3",
+      "category": "03-Memory-Analysis",
+      "card": "references/tools/03-Memory-Analysis/Volatility-3.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "2.26.2",
+      "verified_paths": [
+        "C:\\Users\\<USER>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\vol.exe"
+      ],
+      "paths": [
+        {
+          "path": "C:\\Users\\<USER>\\AppData\\Local\\Programs\\Python\\Python311\\Scripts\\vol.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "phase5c2_validation": {},
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "volatility-workbench",
+      "name": "Volatility Workbench",
+      "category": "03-Memory-Analysis",
+      "card": "references/tools/03-Memory-Analysis/Volatility-Workbench.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "GUI",
+      "inventory_version": "3.0.1006.0",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\03-Memory-Analysis\\VolatilityWorkbench\\VolatilityWorkbench.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\03-Memory-Analysis\\VolatilityWorkbench\\VolatilityWorkbench.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "3.0.1006.0",
+          "product_version": "3.0.1006.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\03-Memory-Analysis\\VolatilityWorkbench",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use Volatility 3 CLI adapter for offline memory plugins (windows.pslist/pstree/cmdline/netscan/malfind) when a memory dump is available.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "strings",
+      "name": "Strings",
+      "category": "03-Memory-Analysis",
+      "card": "references/tools/03-Memory-Analysis/Strings.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "synthetic-processing-validated + invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "Sysinternals (bundled); GNU binutils (msys64)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\strings64.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\strings64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "2.54",
+          "product_version": "2.54"
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "mftecmd",
+      "name": "MFTECmd",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/MFTECmd.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "1.2.2.1",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\MFTECmd.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\MFTECmd.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.2.2.1",
+          "product_version": "1.2.2.1"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "pecmd",
+      "name": "PECmd",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/PECmd.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "bundled (2023 suite)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\PECmd.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\PECmd.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.5.0.0",
+          "product_version": "1.5.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "amcacheparser",
+      "name": "AmcacheParser",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/AmcacheParser.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "bundled (2023 suite)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\AmcacheParser.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\AmcacheParser.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.5.1.0",
+          "product_version": "1.5.1.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "appcompatcacheparser",
+      "name": "AppCompatCacheParser",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/AppCompatCacheParser.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "bundled (2023 suite)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\AppCompatCacheParser.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\AppCompatCacheParser.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.5.0.0",
+          "product_version": "1.5.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "recmd",
+      "name": "RECmd",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/RECmd.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "bundled (2023 suite)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\RECmd\\RECmd.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\RECmd\\RECmd.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "2.0.0.0",
+          "product_version": "2.0.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "rbcmd",
+      "name": "RBCmd",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/RBCmd.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "bundled (2023 suite)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\RBCmd.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\RBCmd.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.5.0.0",
+          "product_version": "1.5.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "lecmd",
+      "name": "LECmd",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/LECmd.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "bundled (2023 suite)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\LECmd.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\LECmd.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.5.0.0",
+          "product_version": "1.5.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "jlecmd",
+      "name": "JLECmd",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/JLECmd.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "bundled (2023 suite)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\JLECmd.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\JLECmd.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.5.0.0",
+          "product_version": "1.5.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "sqlecmd",
+      "name": "SQLECmd",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/SQLECmd.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "bundled (2023 suite)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\SQLECmd\\SQLECmd.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\SQLECmd\\SQLECmd.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.0.0.0",
+          "product_version": "1.0.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "phase5c1_status": "processing_validated_with_benign_fixture",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "sbecmd",
+      "name": "SBECmd",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/SBECmd.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "bundled (2023 suite)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\SBECmd.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\SBECmd.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "2.0.0.0",
+          "product_version": "2.0.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "directory",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "srumecmd",
+      "name": "SrumECmd",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/SrumECmd.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "bundled (2023 suite)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\SrumECmd.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\SrumECmd.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "0.5.1.0",
+          "product_version": "0.5.1.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "phase5c2_validation": {},
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "wxtcmd",
+      "name": "WxTCmd",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/WxTCmd.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "bundled (2023 suite)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\WxTCmd.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\WxTCmd.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "0.6.0.0",
+          "product_version": "0.6.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "phase5c2_validation": {},
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "rla",
+      "name": "RLA",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/RLA.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "bundled (2023 suite)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\rla.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\rla.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "2.0.0.0",
+          "product_version": "2.0.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "regripper",
+      "name": "RegRipper",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/RegRipper.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD/GUI",
+      "inventory_version": "3.0 (master, 2024 build)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\RegRipper3.0-master\\rr.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\RegRipper3.0-master\\rr.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.0.0.0",
+          "product_version": ""
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\RegRipper3.0-master",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "registry-explorer",
+      "name": "Registry Explorer",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/Registry-Explorer.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "GUI",
+      "inventory_version": "bundled (2023 suite)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\RegistryExplorer\\RegistryExplorer.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\RegistryExplorer\\RegistryExplorer.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.6.0.0",
+          "product_version": "1.6.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use RECmd, RegRipper, RLA and AppCompatCacheParser adapters on offline hives; use Registry Explorer manual for visual tree/bookmarks.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "shellbags-explorer",
+      "name": "ShellBags Explorer",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/ShellBags-Explorer.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "GUI",
+      "inventory_version": "bundled (2023 suite)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\ShellBagsExplorer\\ShellBagsExplorer.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\ShellBagsExplorer\\ShellBagsExplorer.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.4.0.0",
+          "product_version": "1.4.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use RECmd batch/Registry Explorer or SBECmd CLI where supported; use ShellBags Explorer manual for visual BagMRU hierarchy.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "juntei",
+      "name": "Juntei",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/Juntei.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "1.3.1",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Juntei\\juntei-1.3.1-win-x64.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Juntei\\juntei-1.3.1-win-x64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.3.1",
+          "product_version": "1.3.1"
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "phase5c1_status": "processing_validated_with_benign_fixture",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "appcompatprocessor",
+      "name": "AppCompatProcessor",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/AppCompatProcessor.md",
+      "readiness": "NEEDS_DEPENDENCY_RESOLUTION",
+      "phase4d_verification_level": "dependency-blocked (no command verified; Phase 3 git/legacy dependency failure)",
+      "interface": "CMD",
+      "inventory_version": "master (2026-12-15)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\AppCompatProcessor\\AppCompatProcessor.py"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\AppCompatProcessor\\AppCompatProcessor.py",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\AppCompatProcessor",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "DEPENDENCY_BLOCKED",
+      "adapter_available": false,
+      "verification_classification": "NOT_IMPLEMENTED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "bmc-tools",
+      "name": "bmc-tools",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/bmc-tools.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified (help via Python 3.11)",
+      "interface": "CMD",
+      "inventory_version": "3.05 (script 2026-08-04)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\bmc-tools\\bmc-tools.py"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\bmc-tools\\bmc-tools.py",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "browsinghistoryview",
+      "name": "BrowsingHistoryView",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/BrowsingHistoryView.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "CMD/GUI",
+      "inventory_version": "2.62",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\BrowsingHistoryView\\BrowsingHistoryView.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\BrowsingHistoryView\\BrowsingHistoryView.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "2.62",
+          "product_version": "2.62"
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use Hindsight adapter for Chrome/Chromium/Edge/Firefox profile data or SQLECmd where supported; use BrowsingHistoryView manual for multi-browser visual search.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "hindsight",
+      "name": "Hindsight",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/Hindsight.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD/GUI",
+      "inventory_version": "v2026.11",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Hindsight\\hindsight.exe",
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Hindsight\\hindsight_gui.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Hindsight\\hindsight.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "2026.11",
+          "product_version": "2026.11"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Hindsight\\hindsight_gui.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "2026.11",
+          "product_version": "2026.11"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Hindsight",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "profile",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "db-browser-for-sqlite",
+      "name": "DB Browser for SQLite",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/DB-Browser-for-SQLite.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "GUI",
+      "inventory_version": "3.13.1",
+      "verified_paths": [
+        "C:\\Program Files\\DB Browser for SQLite\\DB Browser for SQLite.exe"
+      ],
+      "paths": [
+        {
+          "path": "C:\\Program Files\\DB Browser for SQLite\\DB Browser for SQLite.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "3.13.1.",
+          "product_version": "3.13.1."
+        },
+        {
+          "path": "C:\\Program Files\\DB Browser for SQLite",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use Hindsight/SQLECmd for supported browser/application schemas; use read-only SQLite queries via Python sqlite3 on copies; manual for schema browsing.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "esedatabaseview",
+      "name": "ESEDatabaseView",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/ESEDatabaseView.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "GUI",
+      "inventory_version": "bundled",
+      "verified_paths": [
+        "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\ESEDatabaseView\\ESEDatabaseView.exe",
+        "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Inquisitor\\bin\\esedatabaseview\\ESEDatabaseView.exe"
+      ],
+      "paths": [
+        {
+          "path": "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\ESEDatabaseView\\ESEDatabaseView.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.62",
+          "product_version": "1.62"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Inquisitor\\bin\\esedatabaseview\\ESEDatabaseView.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.62",
+          "product_version": "1.62"
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use SrumECmd for SRUDB.dat and ESEDatabaseView manual for other ESE tables; use Plaso where ESE parsing is supported.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "thumbcache-viewer",
+      "name": "Thumbcache Viewer",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/Thumbcache-Viewer.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "CMD/GUI",
+      "inventory_version": "bundled",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Inquisitor\\bin\\thumbcache_viewer_64\\thumbcache_viewer.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\Inquisitor\\bin\\thumbcache_viewer_64\\thumbcache_viewer.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1, 0, 3, 6",
+          "product_version": "1, 0, 3, 6"
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use Strings/bulk_extractor or exported cache files for programmatic leads where applicable; manual for visual thumbnail inspection.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "usbdeview",
+      "name": "USBDeview",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/USBDeview.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "CMD/GUI",
+      "inventory_version": "3.10",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\USBDeview\\USBDeview.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\USBDeview\\USBDeview.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "3.10",
+          "product_version": "3.10"
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use RECmd/RegRipper USB/system hives and SBECmd/registry fixtures for offline device history; manual for live/registry-loaded device listing (live requires approval).",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "dissect",
+      "name": "Dissect",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/Dissect.md",
+      "readiness": "UNKNOWN",
+      "phase4d_verification_level": "dependency-blocked / unverified (Python import probe ran but version attribute missing; no CLI found)",
+      "interface": "CMD/Python Library",
+      "inventory_version": "dissect.cstruct 3.14",
+      "verified_paths": [],
+      "paths": [
+        {
+          "path": "C:\\Users\\<USER>\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\dissect",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "UNKNOWN",
+      "adapter_available": false,
+      "verification_classification": "NOT_IMPLEMENTED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "onenoteanalyzer",
+      "name": "OneNoteAnalyzer",
+      "category": "04-Windows-Forensic-Artifact-Analysis",
+      "card": "references/tools/04-Windows-Forensic-Artifact-Analysis/OneNoteAnalyzer.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "GUI/CLI",
+      "inventory_version": "UNKNOWN",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\OneNoteAnalyzer.lnk"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\OneNoteAnalyzer.lnk",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use ExifTool/7-Zip/Strings or manual OneNote extraction for metadata; OneNoteAnalyzer manual for notebook content.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "evtxecmd",
+      "name": "EvtxECmd",
+      "category": "05-Windows-Event-Log-Analysis",
+      "card": "references/tools/05-Windows-Event-Log-Analysis/EvtxECmd.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "1.5.0.0",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\EvtxECmd\\EvtxECmd.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\EvtxECmd\\EvtxECmd.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.5.0.0",
+          "product_version": "1.5.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "hayabusa",
+      "name": "Hayabusa",
+      "category": "05-Windows-Event-Log-Analysis",
+      "card": "references/tools/05-Windows-Event-Log-Analysis/Hayabusa.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "3.10.0",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\hayabusa-3.10.0-win-x64\\hayabusa-3.10.0-win-x64.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\hayabusa-3.10.0-win-x64\\hayabusa-3.10.0-win-x64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        },
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\hayabusa-3.10.0-win-x64",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "takajo",
+      "name": "Takajo",
+      "category": "05-Windows-Event-Log-Analysis",
+      "card": "references/tools/05-Windows-Event-Log-Analysis/Takajo.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "2.17.0",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\Takajo\\takajo-2.17.0-win-x64.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\Takajo\\takajo-2.17.0-win-x64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "chainsaw",
+      "name": "Chainsaw",
+      "category": "05-Windows-Event-Log-Analysis",
+      "card": "references/tools/05-Windows-Event-Log-Analysis/Chainsaw.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "2.18.1",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\Chainsaw\\chainsaw.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\Chainsaw\\chainsaw.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "apt-hunter",
+      "name": "APT-Hunter",
+      "category": "05-Windows-Event-Log-Analysis",
+      "card": "references/tools/05-Windows-Event-Log-Analysis/APT-Hunter.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "V4.0",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\APT-Hunter\\APT-Hunter.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\APT-Hunter\\APT-Hunter.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "directory",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "zircolite",
+      "name": "Zircolite",
+      "category": "05-Windows-Event-Log-Analysis",
+      "card": "references/tools/05-Windows-Event-Log-Analysis/Zircolite.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "4.11.0",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\Zircolite\\Zircolite.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\Zircolite\\Zircolite.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "parser_id": "zircolite_detections_v1",
+      "parser_status": "fixture_validated",
+      "validation_level": "processing_validated",
+      "tools_version_tested": "4.11.0",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "wela",
+      "name": "WELA",
+      "category": "05-Windows-Event-Log-Analysis",
+      "card": "references/tools/05-Windows-Event-Log-Analysis/WELA.md",
+      "readiness": "EXCLUDED_BY_USER",
+      "phase4d_verification_level": "source-inspected (script parameter block/help comment read; script not executed)",
+      "interface": "CMD",
+      "inventory_version": "3.1.0",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\WELA\\WELA.ps1"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\WELA\\WELA.ps1",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "USER_EXCLUDED",
+      "adapter_available": false,
+      "verification_classification": "NOT_IMPLEMENTED",
+      "user_excluded": true,
+      "active": false,
+      "excluded_reason": "WELA explicitly excluded from the DFIR toolset in Phase 5C; historical record retained, not a manual tool",
+      "excluded_phase": "5C"
+    },
+    {
+      "tool_id": "fulleventlogview",
+      "name": "FullEventLogView",
+      "category": "05-Windows-Event-Log-Analysis",
+      "card": "references/tools/05-Windows-Event-Log-Analysis/FullEventLogView.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "CMD/GUI",
+      "inventory_version": "1.81",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\FullEventLogView\\FullEventLogView.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\05-Windows-Event-Log-Analysis\\FullEventLogView\\FullEventLogView.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.81",
+          "product_version": "1.81"
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use EvtxECmd, Hayabusa, Chainsaw, Takajo or APT-Hunter adapters for offline EVTX parsing/hunting; manual for visual filtering.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "event-log-explorer",
+      "name": "Event Log Explorer",
+      "category": "05-Windows-Event-Log-Analysis",
+      "card": "references/tools/05-Windows-Event-Log-Analysis/Event-Log-Explorer.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "GUI",
+      "inventory_version": "5.1",
+      "verified_paths": [
+        "C:\\Program Files (x86)\\Event Log Explorer\\elex.exe"
+      ],
+      "paths": [
+        {
+          "path": "C:\\Program Files (x86)\\Event Log Explorer\\elex.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "5.1.5.4395",
+          "product_version": "5.1.0.0"
+        },
+        {
+          "path": "C:\\Program Files (x86)\\Event Log Explorer",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use EvtxECmd/Hayabusa/Chainsaw adapters for offline EVTX; manual for visual timeline/filter exploration.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "autoruns",
+      "name": "Autoruns",
+      "category": "06-Persistence",
+      "card": "references/tools/06-Persistence/Autoruns.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "GUI",
+      "inventory_version": "Sysinternals (bundled)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\Autoruns64.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\Autoruns64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "14.09",
+          "product_version": "14.09"
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use RECmd/RegRipper/PersistenceSniper offline equivalents where available (PersistenceSniper is live/admin-only); manual for live/offline hive visual inspection.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "autorunsc",
+      "name": "Autorunsc",
+      "category": "06-Persistence",
+      "card": "references/tools/06-Persistence/Autorunsc.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "Sysinternals (bundled)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\autorunsc64.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\autorunsc64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "14.09",
+          "product_version": "14.09"
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "registry-hunter",
+      "name": "Registry Hunter",
+      "category": "06-Persistence",
+      "card": "references/tools/06-Persistence/Registry-Hunter.md",
+      "readiness": "STAGED_ONLY",
+      "phase4d_verification_level": "invocation-verified (help only; STAGED_ONLY not operationally validated)",
+      "interface": "CMD (standalone) / Velociraptor artifact (expected)",
+      "inventory_version": "v0.7.5 (exe); repo main 2026-12-15",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\06-Persistence\\Registry-Hunter\\reg_hunter.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\06-Persistence\\Registry-Hunter\\reg_hunter.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        },
+        {
+          "path": "D:\\DFIR-Tools\\06-Persistence\\Registry-Hunter",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "STAGED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "persistencesniper",
+      "name": "PersistenceSniper",
+      "category": "06-Persistence",
+      "card": "references/tools/06-Persistence/PersistenceSniper.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "source-inspected (script parameter block/help comment read; script not executed)",
+      "interface": "PowerShell",
+      "inventory_version": "1.17.1 (PowerShell module); folder copy PersistenceSniper-main",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\06-Persistence\\PersistenceSniper-main\\PersistenceSniper\\PersistenceSniper.psm1"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\06-Persistence\\PersistenceSniper-main\\PersistenceSniper\\PersistenceSniper.psm1",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        },
+        {
+          "path": "D:\\DFIR-Tools\\06-Persistence\\PersistenceSniper-main",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "NOT_IMPLEMENTED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "wmi-explorer",
+      "name": "WMI Explorer",
+      "category": "06-Persistence",
+      "card": "references/tools/06-Persistence/WMI-Explorer.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "GUI",
+      "inventory_version": "2.0.0.2",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\06-Persistence\\WMI-Explorer\\WmiExplorer.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\06-Persistence\\WMI-Explorer\\WmiExplorer.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "2.0.0.2",
+          "product_version": "2.0.0.2"
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use offline WMI repository parsing tools/manual investigation; do not run live WMI queries without approval.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "plaso-log2timeline",
+      "name": "Plaso / log2timeline",
+      "category": "07-Forensic-Timeline-Analysis",
+      "card": "references/tools/07-Forensic-Timeline-Analysis/Plaso-log2timeline.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "bundled 2018 build (plaso-20180818-amd64)",
+      "verified_paths": [
+        "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\plaso\\plaso-20180818-amd64\\log2timeline.exe"
+      ],
+      "paths": [
+        {
+          "path": "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\plaso\\plaso-20180818-amd64\\log2timeline.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        },
+        {
+          "path": "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\plaso\\plaso-20180818-amd64",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "phase5c1_status": "psort JSONL export adapter/parser processing-validated; raw storage remains opaque",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "timeline-explorer",
+      "name": "Timeline Explorer",
+      "category": "07-Forensic-Timeline-Analysis",
+      "card": "references/tools/07-Forensic-Timeline-Analysis/Timeline-Explorer.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "GUI",
+      "inventory_version": "bundled in Zimmerman suite",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\TimelineExplorer\\TimelineExplorer.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman\\TimelineExplorer\\TimelineExplorer.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.3.0.0",
+          "product_version": "1.3.0.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\04-Windows-Forensic-Artifact-Analysis\\Zimmerman",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use Plaso/log2timeline for timeline generation (adapter) and analyze CSV/JSON with scripts; manual for visual sorting/filtering.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "irflow-timeline-windows",
+      "name": "IRFlow Timeline Windows",
+      "category": "07-Forensic-Timeline-Analysis",
+      "card": "references/tools/07-Forensic-Timeline-Analysis/IRFlow-Timeline-Windows.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "GUI",
+      "inventory_version": "1.0.16",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\07-Forensic-Timeline-Analysis\\IRFlow-Timeline-Windows\\IRFlow Timeline.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\07-Forensic-Timeline-Analysis\\IRFlow-Timeline-Windows\\IRFlow Timeline.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "43.3.0",
+          "product_version": "43.3.0"
+        },
+        {
+          "path": "D:\\DFIR-Tools\\07-Forensic-Timeline-Analysis\\IRFlow-Timeline-Windows",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use Plaso log2timeline adapter for timeline generation; use Hayabusa/EvtxECmd exports and manual visual analysis for pivoting.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "srum-dump",
+      "name": "srum-dump",
+      "category": "07-Forensic-Timeline-Analysis",
+      "card": "references/tools/07-Forensic-Timeline-Analysis/srum-dump.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "bundled script/exe",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\07-Forensic-Timeline-Analysis\\srum-dump\\srum_dump.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\07-Forensic-Timeline-Analysis\\srum-dump\\srum_dump.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        },
+        {
+          "path": "D:\\DFIR-Tools\\07-Forensic-Timeline-Analysis\\srum-dump",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "thor-lite",
+      "name": "THOR Lite",
+      "category": "08-Compromise-Assessment",
+      "card": "references/tools/08-Compromise-Assessment/THOR-Lite.md",
+      "readiness": "DUPLICATE",
+      "phase4d_verification_level": "path/version verified only (duplicate status; not executed)",
+      "interface": "CMD",
+      "inventory_version": "10.7.17 (Lite pack); full THOR 10.7.17 also present",
+      "verified_paths": [],
+      "paths": [],
+      "manual_only": false,
+      "execution_status": "DUPLICATE",
+      "adapter_available": false,
+      "verification_classification": "NOT_IMPLEMENTED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "loki",
+      "name": "Loki",
+      "category": "08-Compromise-Assessment",
+      "card": "references/tools/08-Compromise-Assessment/Loki.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "0.51.0",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\08-Compromise-Assessment\\Loki\\loki.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\08-Compromise-Assessment\\Loki\\loki.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "hollowshunter",
+      "name": "HollowsHunter",
+      "category": "08-Compromise-Assessment",
+      "card": "references/tools/08-Compromise-Assessment/HollowsHunter.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "0.4.1.1",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\08-Compromise-Assessment\\HollowsHunter\\hollows_hunter.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\08-Compromise-Assessment\\HollowsHunter\\hollows_hunter.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "0.4.1.1",
+          "product_version": "0.4.1.1"
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "moneta",
+      "name": "Moneta",
+      "category": "08-Compromise-Assessment",
+      "card": "references/tools/08-Compromise-Assessment/Moneta.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "1.0",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\08-Compromise-Assessment\\Moneta\\Moneta64.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\08-Compromise-Assessment\\Moneta\\Moneta64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "pe-sieve",
+      "name": "PE-sieve",
+      "category": "08-Compromise-Assessment",
+      "card": "references/tools/08-Compromise-Assessment/PE-sieve.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "0.4.1.1",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\08-Compromise-Assessment\\PE-sieve\\pe-sieve.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\08-Compromise-Assessment\\PE-sieve\\pe-sieve.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "0.4.1.1",
+          "product_version": "0.4.1.1"
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "yara",
+      "name": "YARA",
+      "category": "08-Compromise-Assessment",
+      "card": "references/tools/08-Compromise-Assessment/YARA.md",
+      "readiness": "NEEDS_DEPENDENCY_RESOLUTION",
+      "phase4d_verification_level": "invocation-verified (Python package import/version probe only; no CLI entry verified)",
+      "interface": "CMD",
+      "inventory_version": "yara-python 4.5.4 / plyara 2.2.8 / yarac64.exe (Autopsy)",
+      "verified_paths": [
+        "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\yara\\yarac64.exe"
+      ],
+      "paths": [
+        {
+          "path": "C:\\Program Files\\Autopsy-4.22.1\\autopsy\\yara\\yarac64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "DEPENDENCY_BLOCKED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "yara-x",
+      "name": "YARA-X",
+      "category": "08-Compromise-Assessment",
+      "card": "references/tools/08-Compromise-Assessment/YARA-X.md",
+      "readiness": "NEEDS_DEPENDENCY_RESOLUTION",
+      "phase4d_verification_level": "invocation-verified (Python package import/version probe only; no CLI entry verified)",
+      "interface": "CMD",
+      "inventory_version": "1.22.1",
+      "verified_paths": [],
+      "paths": [
+        {
+          "path": "C:\\Users\\<USER>\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\yara_x",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "DEPENDENCY_BLOCKED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "process-explorer",
+      "name": "Process Explorer",
+      "category": "08-Compromise-Assessment",
+      "card": "references/tools/08-Compromise-Assessment/Process-Explorer.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "GUI",
+      "inventory_version": "Sysinternals (bundled)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\procexp64.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\procexp64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "17.02",
+          "product_version": "17.02"
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use offline Volatility 3/MemProcFS metadata or live Process Explorer only with approval; use PE-sieve/HollowsHunter/Moneta adapters where available.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "process-monitor",
+      "name": "Process Monitor",
+      "category": "08-Compromise-Assessment",
+      "card": "references/tools/08-Compromise-Assessment/Process-Monitor.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "GUI",
+      "inventory_version": "Sysinternals (bundled)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\Procmon64.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\Procmon64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "3.93",
+          "product_version": "3.93"
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use offline filesystem/registry/event artifacts and Plaso; do not run live Procmon without explicit approval.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "tcpview",
+      "name": "TCPView",
+      "category": "08-Compromise-Assessment",
+      "card": "references/tools/08-Compromise-Assessment/TCPView.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "GUI",
+      "inventory_version": "Sysinternals (bundled)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\tcpview64.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\01-Evidence-Collection-and-Triage\\SysinternalsSuite\\tcpview64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "4.17",
+          "product_version": "4.17"
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use TShark adapter for PCAP analysis or offline memory/socket records; live TCPView only with approval.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "iwatobi",
+      "name": "Iwatobi",
+      "category": "09-Linux-Forensics",
+      "card": "references/tools/09-Linux-Forensics/Iwatobi.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "1.0.0",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\09-Linux-Forensics\\Iwatobi\\iwatobi-1.0.0-win-x64.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\09-Linux-Forensics\\Iwatobi\\iwatobi-1.0.0-win-x64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "uac",
+      "name": "UAC",
+      "category": "09-Linux-Forensics",
+      "card": "references/tools/09-Linux-Forensics/UAC.md",
+      "readiness": "EXCLUDED_BY_USER",
+      "phase4d_verification_level": "excluded — no executable/path or commands verified",
+      "interface": "CMD/Linux",
+      "inventory_version": "UNKNOWN",
+      "verified_paths": [],
+      "paths": [],
+      "manual_only": false,
+      "execution_status": "EXCLUDED",
+      "adapter_available": false,
+      "verification_classification": "NOT_IMPLEMENTED",
+      "user_excluded": true,
+      "active": false,
+      "legacy_exclusion": true
+    },
+    {
+      "tool_id": "avml",
+      "name": "AVML",
+      "category": "09-Linux-Forensics",
+      "card": "references/tools/09-Linux-Forensics/AVML.md",
+      "readiness": "EXCLUDED_BY_USER",
+      "phase4d_verification_level": "excluded — no executable/path or commands verified",
+      "interface": "CMD/Linux",
+      "inventory_version": "UNKNOWN",
+      "verified_paths": [],
+      "paths": [],
+      "manual_only": false,
+      "execution_status": "EXCLUDED",
+      "adapter_available": false,
+      "verification_classification": "NOT_IMPLEMENTED",
+      "user_excluded": true,
+      "active": false,
+      "legacy_exclusion": true
+    },
+    {
+      "tool_id": "lime",
+      "name": "LiME",
+      "category": "09-Linux-Forensics",
+      "card": "references/tools/09-Linux-Forensics/LiME.md",
+      "readiness": "EXCLUDED_BY_USER",
+      "phase4d_verification_level": "excluded — no executable/path or commands verified",
+      "interface": "CMD/Linux",
+      "inventory_version": "UNKNOWN",
+      "verified_paths": [],
+      "paths": [],
+      "manual_only": false,
+      "execution_status": "EXCLUDED",
+      "adapter_available": false,
+      "verification_classification": "NOT_IMPLEMENTED",
+      "user_excluded": true,
+      "active": false,
+      "legacy_exclusion": true
+    },
+    {
+      "tool_id": "suzaku",
+      "name": "Suzaku",
+      "category": "10-Cloud-Forensics",
+      "card": "references/tools/10-Cloud-Forensics/Suzaku.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "3.1.1",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\10-Cloud-Forensics\\Suzaku\\suzaku-3.1.1-win-x64.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\10-Cloud-Forensics\\Suzaku\\suzaku-3.1.1-win-x64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "senrigan",
+      "name": "Senrigan",
+      "category": "10-Cloud-Forensics",
+      "card": "references/tools/10-Cloud-Forensics/Senrigan.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "documented-only (Phase 3 container status; not re-run in 4D)",
+      "interface": "WEB GUI/Docker",
+      "inventory_version": "v1.1.0 repo main (images built locally)",
+      "verified_paths": [],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\10-Cloud-Forensics\\Senrigan",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "NOT_IMPLEMENTED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "microsoft-extractor-suite",
+      "name": "Microsoft-Extractor-Suite",
+      "category": "10-Cloud-Forensics",
+      "card": "references/tools/10-Cloud-Forensics/Microsoft-Extractor-Suite.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "module path-verified only (no cmdlet/cloud call run)",
+      "interface": "PowerShell",
+      "inventory_version": "4.1.0",
+      "verified_paths": [],
+      "paths": [
+        {
+          "path": "C:\\Users\\<USER>\\Documents\\WindowsPowerShell\\Modules\\Microsoft-Extractor-Suite\\4.1.0",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "NOT_IMPLEMENTED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "hawk",
+      "name": "Hawk",
+      "category": "10-Cloud-Forensics",
+      "card": "references/tools/10-Cloud-Forensics/Hawk.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "module path-verified only (no cmdlet/cloud call run)",
+      "interface": "PowerShell",
+      "inventory_version": "4.0",
+      "verified_paths": [],
+      "paths": [
+        {
+          "path": "C:\\Users\\<USER>\\Documents\\WindowsPowerShell\\Modules\\HAWK\\4.0",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "NOT_IMPLEMENTED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "untitled-goose-tool",
+      "name": "Untitled Goose Tool",
+      "category": "10-Cloud-Forensics",
+      "card": "references/tools/10-Cloud-Forensics/Untitled-Goose-Tool.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "2.0.4 (develop snapshot)",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\10-Cloud-Forensics\\Untitled-Goose-Tool\\.venv\\Scripts\\goosey.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\10-Cloud-Forensics\\Untitled-Goose-Tool\\.venv\\Scripts\\goosey.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "cyberchef",
+      "name": "CyberChef",
+      "category": "11-Investigation-and-Case-Management",
+      "card": "references/tools/11-Investigation-and-Case-Management/CyberChef.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "WEB GUI/Offline",
+      "inventory_version": "11.7.0",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\11-Investigation-and-Case-Management\\CyberChef\\CyberChef_v11.7.0.html"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\11-Investigation-and-Case-Management\\CyberChef\\CyberChef_v11.7.0.html",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use hashdeep, ExifTool, TrID, Strings, 7-Zip, oletools/PDFiD adapters for deterministic file processing; manual CyberChef for ad-hoc decoding/transforms.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "wireshark",
+      "name": "Wireshark",
+      "category": "12-Network-Forensics",
+      "card": "references/tools/12-Network-Forensics/Wireshark.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "GUI",
+      "inventory_version": "4.6.3",
+      "verified_paths": [
+        "C:\\Program Files\\Wireshark\\Wireshark.exe"
+      ],
+      "paths": [
+        {
+          "path": "C:\\Program Files\\Wireshark\\Wireshark.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "4.6.3",
+          "product_version": "4.6.3"
+        },
+        {
+          "path": "C:\\Program Files\\Wireshark",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use TShark adapter for field extraction/filtering; Wireshark manual for visual packet inspection/decryption workflows.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "tshark",
+      "name": "TShark",
+      "category": "12-Network-Forensics",
+      "card": "references/tools/12-Network-Forensics/TShark.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "4.6.3",
+      "verified_paths": [
+        "C:\\Program Files\\Wireshark\\tshark.exe"
+      ],
+      "paths": [
+        {
+          "path": "C:\\Program Files\\Wireshark\\tshark.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "4.6.3",
+          "product_version": "4.6.3"
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "networkminer",
+      "name": "NetworkMiner",
+      "category": "12-Network-Forensics",
+      "card": "references/tools/12-Network-Forensics/NetworkMiner.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "GUI",
+      "inventory_version": "3.2.0",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\12-Network-Forensics\\NetworkMiner\\NetworkMiner.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\12-Network-Forensics\\NetworkMiner\\NetworkMiner.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "3.2.0",
+          "product_version": "3.2.0"
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use TShark for packet fields and PCAP/Zeek/firewall logs; manual NetworkMiner for GUI host/object reconstruction.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "zui",
+      "name": "Zui",
+      "category": "12-Network-Forensics",
+      "card": "references/tools/12-Network-Forensics/Zui.md",
+      "readiness": "DEFERRED",
+      "phase4d_verification_level": "deferred — no installed path verified; no commands",
+      "interface": "GUI",
+      "inventory_version": "1.18.0",
+      "verified_paths": [],
+      "paths": [],
+      "manual_only": false,
+      "execution_status": "DEFERRED",
+      "adapter_available": false,
+      "verification_classification": "NOT_IMPLEMENTED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "zodiarc",
+      "name": "Zodiarc",
+      "category": "12-Network-Forensics",
+      "card": "references/tools/12-Network-Forensics/Zodiarc.md",
+      "readiness": "NEEDS_MANUAL_GUI",
+      "phase4d_verification_level": "path/version verified only (GUI; not launched)",
+      "interface": "GUI",
+      "inventory_version": "v1.0.0",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\12-Network-Forensics\\Zodiarc\\zodiarc.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\12-Network-Forensics\\Zodiarc\\zodiarc.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        },
+        {
+          "path": "D:\\DFIR-Tools\\12-Network-Forensics\\Zodiarc",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": true,
+      "execution_status": "MANUAL_ONLY",
+      "adapter_available": false,
+      "verification_classification": "MANUAL_ONLY",
+      "manual_only_alternatives": "Use TShark for PCAP, EvtxECmd/Chainsaw for logs and Hindsight for browser data; manual Zodiarc only if user accepts GUI risk.",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "oletools",
+      "name": "oletools",
+      "category": "14-Email-and-Document-Forensics",
+      "card": "references/tools/14-Email-and-Document-Forensics/oletools.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "0.60.2",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\14-Email-and-Document-Forensics\\oletools\\.venv\\Scripts\\olevba.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\14-Email-and-Document-Forensics\\oletools\\.venv\\Scripts\\olevba.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "oledump",
+      "name": "oledump",
+      "category": "14-Email-and-Document-Forensics",
+      "card": "references/tools/14-Email-and-Document-Forensics/oledump.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "0.0.85",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\14-Email-and-Document-Forensics\\oledump\\oledump.py"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\14-Email-and-Document-Forensics\\oledump\\oledump.py",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "phase5c2_validation": {},
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "pdfid",
+      "name": "PDFiD",
+      "category": "14-Email-and-Document-Forensics",
+      "card": "references/tools/14-Email-and-Document-Forensics/PDFiD.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "0.2.10",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\14-Email-and-Document-Forensics\\PDFiD\\pdfid.py"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\14-Email-and-Document-Forensics\\PDFiD\\pdfid.py",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "pdf-parser",
+      "name": "pdf-parser",
+      "category": "14-Email-and-Document-Forensics",
+      "card": "references/tools/14-Email-and-Document-Forensics/pdf-parser.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "0.7.14",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\14-Email-and-Document-Forensics\\pdf-parser\\pdf-parser.py"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\14-Email-and-Document-Forensics\\pdf-parser\\pdf-parser.py",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "libpff",
+      "name": "libpff",
+      "category": "14-Email-and-Document-Forensics",
+      "card": "references/tools/14-Email-and-Document-Forensics/libpff.md",
+      "readiness": "EXCLUDED_BY_USER",
+      "phase4d_verification_level": "excluded — no executable/path or commands verified",
+      "interface": "CMD",
+      "inventory_version": "UNKNOWN",
+      "verified_paths": [],
+      "paths": [],
+      "manual_only": false,
+      "execution_status": "EXCLUDED",
+      "adapter_available": false,
+      "verification_classification": "NOT_IMPLEMENTED",
+      "user_excluded": true,
+      "active": false,
+      "legacy_exclusion": true
+    },
+    {
+      "tool_id": "exiftool",
+      "name": "ExifTool",
+      "category": "14-Email-and-Document-Forensics",
+      "card": "references/tools/14-Email-and-Document-Forensics/ExifTool.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "bundled with ShareX",
+      "verified_paths": [
+        "C:\\Program Files\\ShareX\\exiftool.exe"
+      ],
+      "paths": [
+        {
+          "path": "C:\\Program Files\\ShareX\\exiftool.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "1.6",
+          "product_version": "13.29"
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "trid",
+      "name": "TrID",
+      "category": "15-File-Analysis-and-Data-Recovery",
+      "card": "references/tools/15-File-Analysis-and-Data-Recovery/TrID.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "synthetic-processing-validated + invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "2.24",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\15-File-Analysis-and-Data-Recovery\\TrID\\trid.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\15-File-Analysis-and-Data-Recovery\\TrID\\trid.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "binwalk",
+      "name": "Binwalk",
+      "category": "15-File-Analysis-and-Data-Recovery",
+      "card": "references/tools/15-File-Analysis-and-Data-Recovery/Binwalk.md",
+      "readiness": "EXCLUDED_BY_USER",
+      "phase4d_verification_level": "excluded — no executable/path or commands verified",
+      "interface": "CMD",
+      "inventory_version": "UNKNOWN",
+      "verified_paths": [],
+      "paths": [],
+      "manual_only": false,
+      "execution_status": "EXCLUDED",
+      "adapter_available": false,
+      "verification_classification": "NOT_IMPLEMENTED",
+      "user_excluded": true,
+      "active": false,
+      "legacy_exclusion": true
+    },
+    {
+      "tool_id": "hashdeep",
+      "name": "hashdeep",
+      "category": "15-File-Analysis-and-Data-Recovery",
+      "card": "references/tools/15-File-Analysis-and-Data-Recovery/hashdeep.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "synthetic-processing-validated + invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "4.4",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\15-File-Analysis-and-Data-Recovery\\hashdeep\\hashdeep64.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\15-File-Analysis-and-Data-Recovery\\hashdeep\\hashdeep64.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "ssdeep",
+      "name": "ssdeep",
+      "category": "15-File-Analysis-and-Data-Recovery",
+      "card": "references/tools/15-File-Analysis-and-Data-Recovery/ssdeep.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "synthetic-processing-validated + invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "2.14.1",
+      "verified_paths": [
+        "D:\\DFIR-Tools\\15-File-Analysis-and-Data-Recovery\\ssdeep\\ssdeep.exe"
+      ],
+      "paths": [
+        {
+          "path": "D:\\DFIR-Tools\\15-File-Analysis-and-Data-Recovery\\ssdeep\\ssdeep.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "tlsh",
+      "name": "TLSH",
+      "category": "15-File-Analysis-and-Data-Recovery",
+      "card": "references/tools/15-File-Analysis-and-Data-Recovery/TLSH.md",
+      "readiness": "NEEDS_DEPENDENCY_RESOLUTION",
+      "phase4d_verification_level": "invocation-verified (Python package import/version probe only; no CLI entry verified)",
+      "interface": "CMD",
+      "inventory_version": "py-tlsh 5.0.0",
+      "verified_paths": [],
+      "paths": [
+        {
+          "path": "C:\\Users\\<USER>\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\tlsh",
+          "exists": false,
+          "kind": "",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "DEPENDENCY_BLOCKED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "ripgrep",
+      "name": "ripgrep",
+      "category": "17-Utilities-and-Dependencies",
+      "card": "references/tools/17-Utilities-and-Dependencies/ripgrep.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "synthetic-processing-validated + invocation-verified",
+      "interface": "CMD",
+      "inventory_version": "bundled (VS Code / Antigravity)",
+      "verified_paths": [
+        "C:\\Program Files\\Microsoft VS Code\\resources\\app\\node_modules\\@vscode\\ripgrep\\bin\\rg.exe",
+        "C:\\Users\\<USER>\\AppData\\Local\\Programs\\Antigravity IDE\\resources\\app\\node_modules\\@vscode\\ripgrep\\bin\\rg.exe"
+      ],
+      "paths": [
+        {
+          "path": "C:\\Program Files\\Microsoft VS Code\\resources\\app\\node_modules\\@vscode\\ripgrep\\bin\\rg.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        },
+        {
+          "path": "C:\\Users\\<USER>\\AppData\\Local\\Programs\\Antigravity IDE\\resources\\app\\node_modules\\@vscode\\ripgrep\\bin\\rg.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "7-zip",
+      "name": "7-Zip",
+      "category": "17-Utilities-and-Dependencies",
+      "card": "references/tools/17-Utilities-and-Dependencies/7-Zip.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "CMD/GUI",
+      "inventory_version": "25.01",
+      "verified_paths": [
+        "C:\\Program Files\\7-Zip\\7z.exe"
+      ],
+      "paths": [
+        {
+          "path": "C:\\Program Files\\7-Zip\\7z.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "25.01",
+          "product_version": "25.01"
+        },
+        {
+          "path": "C:\\Program Files\\7-Zip",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "PROCESSING_VALIDATED",
+      "adapter_available": true,
+      "verification_classification": "PROCESSING_VALIDATED",
+      "input_mode": "file",
+      "user_excluded": false,
+      "active": true
+    },
+    {
+      "tool_id": "splunk-community",
+      "name": "Splunk Community",
+      "category": "17-Utilities-and-Dependencies",
+      "card": "references/tools/17-Utilities-and-Dependencies/Splunk-Community.md",
+      "readiness": "READY_FOR_AUTOMATION",
+      "phase4d_verification_level": "invocation-verified",
+      "interface": "GUI/CLI",
+      "inventory_version": "Splunk Enterprise 10.4.0.0",
+      "verified_paths": [
+        "C:\\Program Files\\Splunk\\bin\\splunk.exe"
+      ],
+      "paths": [
+        {
+          "path": "C:\\Program Files\\Splunk\\bin\\splunk.exe",
+          "exists": true,
+          "kind": "file",
+          "file_version": "10.4.0",
+          "product_version": "10.4.0 (Build f798d4d49089)"
+        },
+        {
+          "path": "C:\\Program Files\\Splunk",
+          "exists": true,
+          "kind": "directory",
+          "file_version": "",
+          "product_version": ""
+        }
+      ],
+      "manual_only": false,
+      "execution_status": "NOT_IMPLEMENTED",
+      "adapter_available": false,
+      "verification_classification": "INVOCATION_VERIFIED",
+      "user_excluded": false,
+      "active": true
+    }
+  ],
+  "artifacts": [
+    {
+      "artifact_id": "ART-ORIG-001",
+      "name": "$MFT",
+      "group": "Filesystem",
+      "card": "artifacts/filesystem/dollar-mft.md",
+      "source": "original",
+      "primary_tool": "MFTECmd",
+      "alternative_tool": "Autopsy / The Sleuth Kit",
+      "tool_ids": [
+        "mftecmd",
+        "autopsy",
+        "the-sleuth-kit"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-002",
+      "name": "$UsnJrnl",
+      "group": "Filesystem",
+      "card": "artifacts/filesystem/dollar-usnjrnl.md",
+      "source": "original",
+      "primary_tool": "MFTECmd",
+      "alternative_tool": "Juntei / Autopsy",
+      "tool_ids": [
+        "mftecmd",
+        "juntei",
+        "autopsy"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-003",
+      "name": "$LogFile",
+      "group": "Filesystem",
+      "card": "artifacts/filesystem/dollar-logfile.md",
+      "source": "original",
+      "primary_tool": "Autopsy / The Sleuth Kit",
+      "alternative_tool": "MFTECmd (version dependent)",
+      "tool_ids": [
+        "autopsy",
+        "the-sleuth-kit",
+        "mftecmd"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-004",
+      "name": "NTFS timestamps / $STANDARD_INFORMATION vs $FILE_NAME",
+      "group": "Filesystem",
+      "card": "artifacts/filesystem/ntfs-timestamps-dollar-standard-information-vs-dollar-file-name.md",
+      "source": "original",
+      "primary_tool": "MFTECmd",
+      "alternative_tool": "Plaso / Timeline Explorer",
+      "tool_ids": [
+        "mftecmd",
+        "timeline-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-005",
+      "name": "Alternate Data Streams (ADS)",
+      "group": "Filesystem",
+      "card": "artifacts/filesystem/alternate-data-streams-ads.md",
+      "source": "original",
+      "primary_tool": "The Sleuth Kit (fls/icat)",
+      "alternative_tool": "Autopsy / Arsenal Image Mounter + manual",
+      "tool_ids": [
+        "autopsy"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-006",
+      "name": "Recycle Bin ($I/$R)",
+      "group": "Filesystem",
+      "card": "artifacts/filesystem/recycle-bin-dollar-i-dollar-r.md",
+      "source": "original",
+      "primary_tool": "RBCmd",
+      "alternative_tool": "Autopsy / TSK",
+      "tool_ids": [
+        "rbcmd",
+        "autopsy"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-007",
+      "name": "Volume Shadow Copies",
+      "group": "Filesystem",
+      "card": "artifacts/filesystem/volume-shadow-copies.md",
+      "source": "original",
+      "primary_tool": "Arsenal Image Mounter / OSFMount (mount)",
+      "alternative_tool": "The Sleuth Kit / Autopsy",
+      "tool_ids": [
+        "arsenal-image-mounter",
+        "osfmount",
+        "the-sleuth-kit",
+        "autopsy"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-008",
+      "name": "Deleted files / file carving",
+      "group": "Filesystem",
+      "card": "artifacts/filesystem/deleted-files-file-carving.md",
+      "source": "original",
+      "primary_tool": "PhotoRec / TSK",
+      "alternative_tool": "Autopsy / bulk_extractor",
+      "tool_ids": [
+        "photorec",
+        "autopsy",
+        "bulk-extractor"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-009",
+      "name": "File metadata",
+      "group": "Filesystem",
+      "card": "artifacts/filesystem/file-metadata.md",
+      "source": "original",
+      "primary_tool": "ExifTool / MFTECmd",
+      "alternative_tool": "Autopsy / PowerShell Get-Item",
+      "tool_ids": [
+        "exiftool",
+        "mftecmd",
+        "autopsy"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-010",
+      "name": "File hashes",
+      "group": "Filesystem",
+      "card": "artifacts/filesystem/file-hashes.md",
+      "source": "original",
+      "primary_tool": "hashdeep / Get-FileHash",
+      "alternative_tool": "ssdeep / TLSH (py-tlsh)",
+      "tool_ids": [
+        "hashdeep",
+        "ssdeep",
+        "tlsh"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-011",
+      "name": "Prefetch",
+      "group": "Execution",
+      "card": "artifacts/execution/prefetch.md",
+      "source": "original",
+      "primary_tool": "PECmd",
+      "alternative_tool": "Autopsy / IRFlow Timeline (import)",
+      "tool_ids": [
+        "pecmd",
+        "autopsy"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-012",
+      "name": "Amcache",
+      "group": "Execution",
+      "card": "artifacts/execution/amcache.md",
+      "source": "original",
+      "primary_tool": "AmcacheParser",
+      "alternative_tool": "Registry Explorer / RECmd",
+      "tool_ids": [
+        "amcacheparser",
+        "registry-explorer",
+        "recmd"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-013",
+      "name": "Shimcache / AppCompatCache",
+      "group": "Execution",
+      "card": "artifacts/execution/shimcache-appcompatcache.md",
+      "source": "original",
+      "primary_tool": "AppCompatCacheParser",
+      "alternative_tool": "RECmd / AppCompatProcessor (blocked)",
+      "tool_ids": [
+        "appcompatcacheparser",
+        "recmd",
+        "appcompatprocessor"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-014",
+      "name": "UserAssist",
+      "group": "Execution",
+      "card": "artifacts/execution/userassist.md",
+      "source": "original",
+      "primary_tool": "Registry Explorer / RegRipper",
+      "alternative_tool": "RECmd",
+      "tool_ids": [
+        "registry-explorer",
+        "regripper",
+        "recmd"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-015",
+      "name": "BAM / DAM",
+      "group": "Execution",
+      "card": "artifacts/execution/bam-dam.md",
+      "source": "original",
+      "primary_tool": "RECmd / RegRipper",
+      "alternative_tool": "Registry Explorer",
+      "tool_ids": [
+        "recmd",
+        "regripper",
+        "registry-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-016",
+      "name": "SRUM",
+      "group": "Execution",
+      "card": "artifacts/execution/srum.md",
+      "source": "original",
+      "primary_tool": "SrumECmd / srum-dump",
+      "alternative_tool": "Autopsy",
+      "tool_ids": [
+        "srumecmd",
+        "srum-dump",
+        "autopsy"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-017",
+      "name": "Jump Lists",
+      "group": "Execution",
+      "card": "artifacts/execution/jump-lists.md",
+      "source": "original",
+      "primary_tool": "JLECmd",
+      "alternative_tool": "Autopsy",
+      "tool_ids": [
+        "jlecmd",
+        "autopsy"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-018",
+      "name": "LNK files",
+      "group": "Execution",
+      "card": "artifacts/execution/lnk-files.md",
+      "source": "original",
+      "primary_tool": "LECmd",
+      "alternative_tool": "Autopsy",
+      "tool_ids": [
+        "lecmd",
+        "autopsy"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-019",
+      "name": "RecentDocs",
+      "group": "Execution",
+      "card": "artifacts/execution/recentdocs.md",
+      "source": "original",
+      "primary_tool": "RECmd / Registry Explorer",
+      "alternative_tool": "RegRipper",
+      "tool_ids": [
+        "recmd",
+        "registry-explorer",
+        "regripper"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-020",
+      "name": "MUICache",
+      "group": "Execution",
+      "card": "artifacts/execution/muicache.md",
+      "source": "original",
+      "primary_tool": "RegRipper / RECmd",
+      "alternative_tool": "Registry Explorer",
+      "tool_ids": [
+        "regripper",
+        "recmd",
+        "registry-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-021",
+      "name": "PCA (Program Compatibility Assistant) artifacts",
+      "group": "Execution",
+      "card": "artifacts/execution/pca-program-compatibility-assistant-artifacts.md",
+      "source": "original",
+      "primary_tool": "RECmd / RegRipper",
+      "alternative_tool": "Registry Explorer",
+      "tool_ids": [
+        "recmd",
+        "regripper",
+        "registry-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-022",
+      "name": "Registry hives (SYSTEM/SOFTWARE/SAM/SECURITY/NTUSER.DAT/UsrClass.dat)",
+      "group": "Registry",
+      "card": "artifacts/registry/registry-hives-system-software-sam-security-ntuser-dat-usrclass-dat.md",
+      "source": "original",
+      "primary_tool": "RECmd / Registry Explorer",
+      "alternative_tool": "RegRipper / Autopsy",
+      "tool_ids": [
+        "recmd",
+        "registry-explorer",
+        "regripper",
+        "autopsy"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-023",
+      "name": "Registry transaction logs",
+      "group": "Registry",
+      "card": "artifacts/registry/registry-transaction-logs.md",
+      "source": "original",
+      "primary_tool": "Registry Explorer",
+      "alternative_tool": "RECmd / RegRipper",
+      "tool_ids": [
+        "registry-explorer",
+        "recmd",
+        "regripper"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-024",
+      "name": "Run / RunOnce keys",
+      "group": "Registry",
+      "card": "artifacts/registry/run-runonce-keys.md",
+      "source": "original",
+      "primary_tool": "RECmd / RegRipper",
+      "alternative_tool": "Registry Explorer / Autorunsc",
+      "tool_ids": [
+        "recmd",
+        "regripper",
+        "registry-explorer",
+        "autorunsc"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-025",
+      "name": "Services",
+      "group": "Registry",
+      "card": "artifacts/registry/services.md",
+      "source": "original",
+      "primary_tool": "RECmd / RegRipper",
+      "alternative_tool": "Registry Explorer",
+      "tool_ids": [
+        "recmd",
+        "regripper",
+        "registry-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-026",
+      "name": "Scheduled task registrations",
+      "group": "Registry",
+      "card": "artifacts/registry/scheduled-task-registrations.md",
+      "source": "original",
+      "primary_tool": "Registry Explorer / Task Scheduler files",
+      "alternative_tool": "Autopsy",
+      "tool_ids": [
+        "registry-explorer",
+        "autopsy"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-027",
+      "name": "WMI persistence",
+      "group": "Registry",
+      "card": "artifacts/registry/wmi-persistence.md",
+      "source": "original",
+      "primary_tool": "WMI Explorer (live)",
+      "alternative_tool": "PersistenceSniper / registry analysis",
+      "tool_ids": [
+        "wmi-explorer",
+        "persistencesniper"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-028",
+      "name": "COM hijacking indicators",
+      "group": "Registry",
+      "card": "artifacts/registry/com-hijacking-indicators.md",
+      "source": "original",
+      "primary_tool": "Registry Explorer / RECmd",
+      "alternative_tool": "RegRipper",
+      "tool_ids": [
+        "registry-explorer",
+        "recmd",
+        "regripper"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-029",
+      "name": "Other persistence locations",
+      "group": "Registry",
+      "card": "artifacts/registry/other-persistence-locations.md",
+      "source": "original",
+      "primary_tool": "PersistenceSniper / Autorunsc",
+      "alternative_tool": "Registry Hunter / Registry Explorer",
+      "tool_ids": [
+        "persistencesniper",
+        "autorunsc",
+        "registry-hunter",
+        "registry-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-030",
+      "name": "Security EVTX channel",
+      "group": "Windows Event Logs",
+      "card": "artifacts/windows-event-logs/security-evtx-channel.md",
+      "source": "original",
+      "primary_tool": "EvtxECmd",
+      "alternative_tool": "Hayabusa / Chainsaw / Zircolite / APT-Hunter / Takajo / FullEventLogView / Event Log Explorer",
+      "tool_ids": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "zircolite",
+        "apt-hunter",
+        "takajo",
+        "fulleventlogview",
+        "event-log-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-031",
+      "name": "System EVTX channel",
+      "group": "Windows Event Logs",
+      "card": "artifacts/windows-event-logs/system-evtx-channel.md",
+      "source": "original",
+      "primary_tool": "EvtxECmd",
+      "alternative_tool": "Hayabusa / Chainsaw / Zircolite / APT-Hunter / Takajo / FullEventLogView / Event Log Explorer",
+      "tool_ids": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "zircolite",
+        "apt-hunter",
+        "takajo",
+        "fulleventlogview",
+        "event-log-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-032",
+      "name": "Application EVTX channel",
+      "group": "Windows Event Logs",
+      "card": "artifacts/windows-event-logs/application-evtx-channel.md",
+      "source": "original",
+      "primary_tool": "EvtxECmd",
+      "alternative_tool": "Hayabusa / Chainsaw / Zircolite / APT-Hunter / Takajo / FullEventLogView / Event Log Explorer",
+      "tool_ids": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "zircolite",
+        "apt-hunter",
+        "takajo",
+        "fulleventlogview",
+        "event-log-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-033",
+      "name": "Sysmon EVTX channel",
+      "group": "Windows Event Logs",
+      "card": "artifacts/windows-event-logs/sysmon-evtx-channel.md",
+      "source": "original",
+      "primary_tool": "EvtxECmd",
+      "alternative_tool": "Hayabusa / Chainsaw / Zircolite / APT-Hunter / Takajo / FullEventLogView / Event Log Explorer",
+      "tool_ids": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "zircolite",
+        "apt-hunter",
+        "takajo",
+        "fulleventlogview",
+        "event-log-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-034",
+      "name": "PowerShell EVTX channel",
+      "group": "Windows Event Logs",
+      "card": "artifacts/windows-event-logs/powershell-evtx-channel.md",
+      "source": "original",
+      "primary_tool": "EvtxECmd",
+      "alternative_tool": "Hayabusa / Chainsaw / Zircolite / APT-Hunter / Takajo / FullEventLogView / Event Log Explorer",
+      "tool_ids": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "zircolite",
+        "apt-hunter",
+        "takajo",
+        "fulleventlogview",
+        "event-log-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-035",
+      "name": "Windows Defender EVTX channel",
+      "group": "Windows Event Logs",
+      "card": "artifacts/windows-event-logs/windows-defender-evtx-channel.md",
+      "source": "original",
+      "primary_tool": "EvtxECmd",
+      "alternative_tool": "Hayabusa / Chainsaw / Zircolite / APT-Hunter / Takajo / FullEventLogView / Event Log Explorer",
+      "tool_ids": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "zircolite",
+        "apt-hunter",
+        "takajo",
+        "fulleventlogview",
+        "event-log-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-036",
+      "name": "Task Scheduler EVTX channel",
+      "group": "Windows Event Logs",
+      "card": "artifacts/windows-event-logs/task-scheduler-evtx-channel.md",
+      "source": "original",
+      "primary_tool": "EvtxECmd",
+      "alternative_tool": "Hayabusa / Chainsaw / Zircolite / APT-Hunter / Takajo / FullEventLogView / Event Log Explorer",
+      "tool_ids": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "zircolite",
+        "apt-hunter",
+        "takajo",
+        "fulleventlogview",
+        "event-log-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-037",
+      "name": "WMI Activity EVTX channel",
+      "group": "Windows Event Logs",
+      "card": "artifacts/windows-event-logs/wmi-activity-evtx-channel.md",
+      "source": "original",
+      "primary_tool": "EvtxECmd",
+      "alternative_tool": "Hayabusa / Chainsaw / Zircolite / APT-Hunter / Takajo / FullEventLogView / Event Log Explorer",
+      "tool_ids": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "zircolite",
+        "apt-hunter",
+        "takajo",
+        "fulleventlogview",
+        "event-log-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-038",
+      "name": "Terminal Services EVTX channel",
+      "group": "Windows Event Logs",
+      "card": "artifacts/windows-event-logs/terminal-services-evtx-channel.md",
+      "source": "original",
+      "primary_tool": "EvtxECmd",
+      "alternative_tool": "Hayabusa / Chainsaw / Zircolite / APT-Hunter / Takajo / FullEventLogView / Event Log Explorer",
+      "tool_ids": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "zircolite",
+        "apt-hunter",
+        "takajo",
+        "fulleventlogview",
+        "event-log-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-039",
+      "name": "RDP EVTX channel",
+      "group": "Windows Event Logs",
+      "card": "artifacts/windows-event-logs/rdp-evtx-channel.md",
+      "source": "original",
+      "primary_tool": "EvtxECmd",
+      "alternative_tool": "Hayabusa / Chainsaw / Zircolite / APT-Hunter / Takajo / FullEventLogView / Event Log Explorer",
+      "tool_ids": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "zircolite",
+        "apt-hunter",
+        "takajo",
+        "fulleventlogview",
+        "event-log-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-040",
+      "name": "Windows Firewall EVTX channel",
+      "group": "Windows Event Logs",
+      "card": "artifacts/windows-event-logs/windows-firewall-evtx-channel.md",
+      "source": "original",
+      "primary_tool": "EvtxECmd",
+      "alternative_tool": "Hayabusa / Chainsaw / Zircolite / APT-Hunter / Takajo / FullEventLogView / Event Log Explorer",
+      "tool_ids": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "zircolite",
+        "apt-hunter",
+        "takajo",
+        "fulleventlogview",
+        "event-log-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-041",
+      "name": "SMB EVTX channel",
+      "group": "Windows Event Logs",
+      "card": "artifacts/windows-event-logs/smb-evtx-channel.md",
+      "source": "original",
+      "primary_tool": "EvtxECmd",
+      "alternative_tool": "Hayabusa / Chainsaw / Zircolite / APT-Hunter / Takajo / FullEventLogView / Event Log Explorer",
+      "tool_ids": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "zircolite",
+        "apt-hunter",
+        "takajo",
+        "fulleventlogview",
+        "event-log-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-042",
+      "name": "WinRM EVTX channel",
+      "group": "Windows Event Logs",
+      "card": "artifacts/windows-event-logs/winrm-evtx-channel.md",
+      "source": "original",
+      "primary_tool": "EvtxECmd",
+      "alternative_tool": "Hayabusa / Chainsaw / Zircolite / APT-Hunter / Takajo / FullEventLogView / Event Log Explorer",
+      "tool_ids": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "zircolite",
+        "apt-hunter",
+        "takajo",
+        "fulleventlogview",
+        "event-log-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-043",
+      "name": "BITS EVTX channel",
+      "group": "Windows Event Logs",
+      "card": "artifacts/windows-event-logs/bits-evtx-channel.md",
+      "source": "original",
+      "primary_tool": "EvtxECmd",
+      "alternative_tool": "Hayabusa / Chainsaw / Zircolite / APT-Hunter / Takajo / FullEventLogView / Event Log Explorer",
+      "tool_ids": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "zircolite",
+        "apt-hunter",
+        "takajo",
+        "fulleventlogview",
+        "event-log-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-044",
+      "name": "DNS Client EVTX channel",
+      "group": "Windows Event Logs",
+      "card": "artifacts/windows-event-logs/dns-client-evtx-channel.md",
+      "source": "original",
+      "primary_tool": "EvtxECmd",
+      "alternative_tool": "Hayabusa / Chainsaw / Zircolite / APT-Hunter / Takajo / FullEventLogView / Event Log Explorer",
+      "tool_ids": [
+        "evtxecmd",
+        "hayabusa",
+        "chainsaw",
+        "zircolite",
+        "apt-hunter",
+        "takajo",
+        "fulleventlogview",
+        "event-log-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-045",
+      "name": "Chrome history & downloads",
+      "group": "Browser",
+      "card": "artifacts/browser/chrome-history-and-downloads.md",
+      "source": "original",
+      "primary_tool": "Hindsight",
+      "alternative_tool": "BrowsingHistoryView / SQLECmd",
+      "tool_ids": [
+        "hindsight",
+        "browsinghistoryview",
+        "sqlecmd"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-046",
+      "name": "Chrome cookies",
+      "group": "Browser",
+      "card": "artifacts/browser/chrome-cookies.md",
+      "source": "original",
+      "primary_tool": "Hindsight",
+      "alternative_tool": "SQLECmd / manual SQLite",
+      "tool_ids": [
+        "hindsight",
+        "sqlecmd"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-047",
+      "name": "Chrome cache",
+      "group": "Browser",
+      "card": "artifacts/browser/chrome-cache.md",
+      "source": "original",
+      "primary_tool": "Hindsight",
+      "alternative_tool": "bmc-tools (Chromium)",
+      "tool_ids": [
+        "hindsight",
+        "bmc-tools"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-048",
+      "name": "Chrome sessions",
+      "group": "Browser",
+      "card": "artifacts/browser/chrome-sessions.md",
+      "source": "original",
+      "primary_tool": "Hindsight",
+      "alternative_tool": "UNKNOWN",
+      "tool_ids": [
+        "hindsight"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-049",
+      "name": "Chrome extensions",
+      "group": "Browser",
+      "card": "artifacts/browser/chrome-extensions.md",
+      "source": "original",
+      "primary_tool": "Hindsight",
+      "alternative_tool": "manual path review",
+      "tool_ids": [
+        "hindsight"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-050",
+      "name": "Chrome browser storage",
+      "group": "Browser",
+      "card": "artifacts/browser/chrome-browser-storage.md",
+      "source": "original",
+      "primary_tool": "Hindsight / SQLECmd",
+      "alternative_tool": "manual",
+      "tool_ids": [
+        "hindsight",
+        "sqlecmd"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-051",
+      "name": "Edge history & downloads",
+      "group": "Browser",
+      "card": "artifacts/browser/edge-history-and-downloads.md",
+      "source": "original",
+      "primary_tool": "Hindsight",
+      "alternative_tool": "BrowsingHistoryView / SQLECmd",
+      "tool_ids": [
+        "hindsight",
+        "browsinghistoryview",
+        "sqlecmd"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-052",
+      "name": "Edge cookies",
+      "group": "Browser",
+      "card": "artifacts/browser/edge-cookies.md",
+      "source": "original",
+      "primary_tool": "Hindsight",
+      "alternative_tool": "SQLECmd / manual SQLite",
+      "tool_ids": [
+        "hindsight",
+        "sqlecmd"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-053",
+      "name": "Edge cache",
+      "group": "Browser",
+      "card": "artifacts/browser/edge-cache.md",
+      "source": "original",
+      "primary_tool": "Hindsight",
+      "alternative_tool": "bmc-tools (Chromium)",
+      "tool_ids": [
+        "hindsight",
+        "bmc-tools"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-054",
+      "name": "Edge sessions",
+      "group": "Browser",
+      "card": "artifacts/browser/edge-sessions.md",
+      "source": "original",
+      "primary_tool": "Hindsight",
+      "alternative_tool": "UNKNOWN",
+      "tool_ids": [
+        "hindsight"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-055",
+      "name": "Edge extensions",
+      "group": "Browser",
+      "card": "artifacts/browser/edge-extensions.md",
+      "source": "original",
+      "primary_tool": "Hindsight",
+      "alternative_tool": "manual path review",
+      "tool_ids": [
+        "hindsight"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-056",
+      "name": "Edge browser storage",
+      "group": "Browser",
+      "card": "artifacts/browser/edge-browser-storage.md",
+      "source": "original",
+      "primary_tool": "Hindsight / SQLECmd",
+      "alternative_tool": "manual",
+      "tool_ids": [
+        "hindsight",
+        "sqlecmd"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-057",
+      "name": "Firefox history & downloads",
+      "group": "Browser",
+      "card": "artifacts/browser/firefox-history-and-downloads.md",
+      "source": "original",
+      "primary_tool": "Hindsight",
+      "alternative_tool": "BrowsingHistoryView / SQLECmd",
+      "tool_ids": [
+        "hindsight",
+        "browsinghistoryview",
+        "sqlecmd"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-058",
+      "name": "Firefox cookies",
+      "group": "Browser",
+      "card": "artifacts/browser/firefox-cookies.md",
+      "source": "original",
+      "primary_tool": "Hindsight",
+      "alternative_tool": "SQLECmd / manual SQLite",
+      "tool_ids": [
+        "hindsight",
+        "sqlecmd"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-059",
+      "name": "Firefox cache",
+      "group": "Browser",
+      "card": "artifacts/browser/firefox-cache.md",
+      "source": "original",
+      "primary_tool": "Hindsight",
+      "alternative_tool": "bmc-tools (Chromium)",
+      "tool_ids": [
+        "hindsight",
+        "bmc-tools"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-060",
+      "name": "Firefox sessions",
+      "group": "Browser",
+      "card": "artifacts/browser/firefox-sessions.md",
+      "source": "original",
+      "primary_tool": "Hindsight",
+      "alternative_tool": "UNKNOWN",
+      "tool_ids": [
+        "hindsight"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-061",
+      "name": "Firefox extensions",
+      "group": "Browser",
+      "card": "artifacts/browser/firefox-extensions.md",
+      "source": "original",
+      "primary_tool": "Hindsight",
+      "alternative_tool": "manual path review",
+      "tool_ids": [
+        "hindsight"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-062",
+      "name": "Firefox browser storage",
+      "group": "Browser",
+      "card": "artifacts/browser/firefox-browser-storage.md",
+      "source": "original",
+      "primary_tool": "Hindsight / SQLECmd",
+      "alternative_tool": "manual",
+      "tool_ids": [
+        "hindsight",
+        "sqlecmd"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-063",
+      "name": "ShellBags",
+      "group": "User Activity",
+      "card": "artifacts/user-activity/shellbags.md",
+      "source": "original",
+      "primary_tool": "SBECmd",
+      "alternative_tool": "ShellBags Explorer / Registry Explorer",
+      "tool_ids": [
+        "sbecmd",
+        "shellbags-explorer",
+        "registry-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-064",
+      "name": "USB device history",
+      "group": "User Activity",
+      "card": "artifacts/user-activity/usb-device-history.md",
+      "source": "original",
+      "primary_tool": "USBDeview / RECmd",
+      "alternative_tool": "PersistenceSniper? / registry manual",
+      "tool_ids": [
+        "usbdeview",
+        "recmd"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-065",
+      "name": "Network connections (system-wide)",
+      "group": "User Activity",
+      "card": "artifacts/user-activity/network-connections-system-wide.md",
+      "source": "original",
+      "primary_tool": "TShark? / PowerShell netstat live",
+      "alternative_tool": "SRUM/SrumECmd, Event logs (RDP/SMB)",
+      "tool_ids": [
+        "srumecmd"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-066",
+      "name": "Mounted volumes / drive mappings",
+      "group": "User Activity",
+      "card": "artifacts/user-activity/mounted-volumes-drive-mappings.md",
+      "source": "original",
+      "primary_tool": "Registry Explorer / RECmd",
+      "alternative_tool": "Autopsy/TSK",
+      "tool_ids": [
+        "registry-explorer",
+        "recmd",
+        "autopsy"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-067",
+      "name": "Recent files",
+      "group": "User Activity",
+      "card": "artifacts/user-activity/recent-files.md",
+      "source": "original",
+      "primary_tool": "LECmd / JLECmd",
+      "alternative_tool": "RECmd / Registry Explorer",
+      "tool_ids": [
+        "lecmd",
+        "jlecmd",
+        "recmd",
+        "registry-explorer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-068",
+      "name": "Windows Search database",
+      "group": "User Activity",
+      "card": "artifacts/user-activity/windows-search-database.md",
+      "source": "original",
+      "primary_tool": "WxTCmd",
+      "alternative_tool": "SQLECmd?",
+      "tool_ids": [
+        "wxtcmd"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-069",
+      "name": "Clipboard-related artifacts",
+      "group": "User Activity",
+      "card": "artifacts/user-activity/clipboard-related-artifacts.md",
+      "source": "original",
+      "primary_tool": "UNKNOWN",
+      "alternative_tool": "UNKNOWN",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-ORIG-070",
+      "name": "Process information & trees",
+      "group": "Memory",
+      "card": "artifacts/memory/process-information-and-trees.md",
+      "source": "original",
+      "primary_tool": "MemProcFS",
+      "alternative_tool": "Volatility 3 / MemProcFS-Analyzer",
+      "tool_ids": [
+        "memprocfs",
+        "volatility-3",
+        "memprocfs-analyzer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-071",
+      "name": "Command lines",
+      "group": "Memory",
+      "card": "artifacts/memory/command-lines.md",
+      "source": "original",
+      "primary_tool": "MemProcFS",
+      "alternative_tool": "Volatility 3 (windows.cmdline)",
+      "tool_ids": [
+        "memprocfs",
+        "volatility-3"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-072",
+      "name": "Loaded modules",
+      "group": "Memory",
+      "card": "artifacts/memory/loaded-modules.md",
+      "source": "original",
+      "primary_tool": "MemProcFS",
+      "alternative_tool": "Volatility 3 / HollowsHunter",
+      "tool_ids": [
+        "memprocfs",
+        "volatility-3",
+        "hollowshunter"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-073",
+      "name": "Network connections",
+      "group": "Memory",
+      "card": "artifacts/memory/network-connections.md",
+      "source": "original",
+      "primary_tool": "MemProcFS",
+      "alternative_tool": "Volatility 3 (windows.netscan)",
+      "tool_ids": [
+        "memprocfs",
+        "volatility-3"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-074",
+      "name": "Handles",
+      "group": "Memory",
+      "card": "artifacts/memory/handles.md",
+      "source": "original",
+      "primary_tool": "MemProcFS",
+      "alternative_tool": "Volatility 3 (windows.handles)",
+      "tool_ids": [
+        "memprocfs",
+        "volatility-3"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-075",
+      "name": "Registry in memory",
+      "group": "Memory",
+      "card": "artifacts/memory/registry-in-memory.md",
+      "source": "original",
+      "primary_tool": "MemProcFS",
+      "alternative_tool": "Volatility 3 hivelist/printkey",
+      "tool_ids": [
+        "memprocfs"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-076",
+      "name": "Injected memory regions",
+      "group": "Memory",
+      "card": "artifacts/memory/injected-memory-regions.md",
+      "source": "original",
+      "primary_tool": "PE-sieve / HollowsHunter",
+      "alternative_tool": "Moneta / MemProcFS",
+      "tool_ids": [
+        "pe-sieve",
+        "hollowshunter",
+        "moneta",
+        "memprocfs"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-077",
+      "name": "Suspicious executable memory",
+      "group": "Memory",
+      "card": "artifacts/memory/suspicious-executable-memory.md",
+      "source": "original",
+      "primary_tool": "HollowsHunter / PE-sieve",
+      "alternative_tool": "Moneta / Loki",
+      "tool_ids": [
+        "hollowshunter",
+        "pe-sieve",
+        "moneta",
+        "loki"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-078",
+      "name": "Extracted/dumped files",
+      "group": "Memory",
+      "card": "artifacts/memory/extracted-dumped-files.md",
+      "source": "original",
+      "primary_tool": "MemProcFS / PE-sieve",
+      "alternative_tool": "HollowsHunter / bulk_extractor",
+      "tool_ids": [
+        "memprocfs",
+        "pe-sieve",
+        "hollowshunter",
+        "bulk-extractor"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-079",
+      "name": "Memory-resident malware indicators",
+      "group": "Memory",
+      "card": "artifacts/memory/memory-resident-malware-indicators.md",
+      "source": "original",
+      "primary_tool": "HollowsHunter / Moneta",
+      "alternative_tool": "Loki / PE-sieve / YARA",
+      "tool_ids": [
+        "hollowshunter",
+        "moneta",
+        "loki",
+        "pe-sieve",
+        "yara"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-080",
+      "name": "PCAP/PCAPNG parsing",
+      "group": "Network",
+      "card": "artifacts/network/pcap-pcapng-parsing.md",
+      "source": "original",
+      "primary_tool": "TShark",
+      "alternative_tool": "Wireshark / NetworkMiner",
+      "tool_ids": [
+        "tshark",
+        "wireshark",
+        "networkminer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-081",
+      "name": "DNS analysis",
+      "group": "Network",
+      "card": "artifacts/network/dns-analysis.md",
+      "source": "original",
+      "primary_tool": "TShark",
+      "alternative_tool": "NetworkMiner",
+      "tool_ids": [
+        "tshark",
+        "networkminer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-082",
+      "name": "HTTP analysis",
+      "group": "Network",
+      "card": "artifacts/network/http-analysis.md",
+      "source": "original",
+      "primary_tool": "TShark",
+      "alternative_tool": "NetworkMiner / Zodiarc (web logs only)",
+      "tool_ids": [
+        "tshark",
+        "networkminer",
+        "zodiarc"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-083",
+      "name": "TLS metadata",
+      "group": "Network",
+      "card": "artifacts/network/tls-metadata.md",
+      "source": "original",
+      "primary_tool": "TShark",
+      "alternative_tool": "Wireshark",
+      "tool_ids": [
+        "tshark",
+        "wireshark"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-084",
+      "name": "SMB sessions",
+      "group": "Network",
+      "card": "artifacts/network/smb-sessions.md",
+      "source": "original",
+      "primary_tool": "TShark",
+      "alternative_tool": "NetworkMiner / EVTX SMB logs",
+      "tool_ids": [
+        "tshark",
+        "networkminer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-085",
+      "name": "RDP sessions",
+      "group": "Network",
+      "card": "artifacts/network/rdp-sessions.md",
+      "source": "original",
+      "primary_tool": "TShark / EVTX",
+      "alternative_tool": "Wireshark",
+      "tool_ids": [
+        "tshark",
+        "wireshark"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-086",
+      "name": "Network sessions/conversations",
+      "group": "Network",
+      "card": "artifacts/network/network-sessions-conversations.md",
+      "source": "original",
+      "primary_tool": "TShark / NetworkMiner",
+      "alternative_tool": "Wireshark statistics",
+      "tool_ids": [
+        "tshark",
+        "networkminer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-087",
+      "name": "Transferred files/reassembly",
+      "group": "Network",
+      "card": "artifacts/network/transferred-files-reassembly.md",
+      "source": "original",
+      "primary_tool": "TShark / NetworkMiner",
+      "alternative_tool": "Wireshark export objects",
+      "tool_ids": [
+        "tshark",
+        "networkminer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-088",
+      "name": "Web server access logs",
+      "group": "Network",
+      "card": "artifacts/network/web-server-access-logs.md",
+      "source": "original",
+      "primary_tool": "Zodiarc",
+      "alternative_tool": "TShark (only if PCAP)",
+      "tool_ids": [
+        "zodiarc",
+        "tshark"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-089",
+      "name": "Firewall logs",
+      "group": "Network",
+      "card": "artifacts/network/firewall-logs.md",
+      "source": "original",
+      "primary_tool": "UNKNOWN",
+      "alternative_tool": "EvtxECmd for Windows Firewall EVTX (if captured)",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-ORIG-090",
+      "name": "Proxy logs",
+      "group": "Network",
+      "card": "artifacts/network/proxy-logs.md",
+      "source": "original",
+      "primary_tool": "UNKNOWN",
+      "alternative_tool": "manual/UNKNOWN",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-ORIG-091",
+      "name": "Email attachments",
+      "group": "Email and Documents",
+      "card": "artifacts/email-and-documents/email-attachments.md",
+      "source": "original",
+      "primary_tool": "oletools / ExifTool",
+      "alternative_tool": "manual extraction / email-security skill",
+      "tool_ids": [
+        "oletools",
+        "exiftool"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-092",
+      "name": "Email headers",
+      "group": "Email and Documents",
+      "card": "artifacts/email-and-documents/email-headers.md",
+      "source": "original",
+      "primary_tool": "email-security skill (method) + manual",
+      "alternative_tool": "UNKNOWN tool parsing",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-ORIG-093",
+      "name": "OLE documents",
+      "group": "Email and Documents",
+      "card": "artifacts/email-and-documents/ole-documents.md",
+      "source": "original",
+      "primary_tool": "olevba / oledump",
+      "alternative_tool": "oletools",
+      "tool_ids": [
+        "oledump",
+        "oletools"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-094",
+      "name": "OOXML documents",
+      "group": "Email and Documents",
+      "card": "artifacts/email-and-documents/ooxml-documents.md",
+      "source": "original",
+      "primary_tool": "oletools (olevba etc.)",
+      "alternative_tool": "manual unzip/XML",
+      "tool_ids": [
+        "oletools"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-095",
+      "name": "PDF files",
+      "group": "Email and Documents",
+      "card": "artifacts/email-and-documents/pdf-files.md",
+      "source": "original",
+      "primary_tool": "PDFiD / pdf-parser",
+      "alternative_tool": "ExifTool metadata",
+      "tool_ids": [
+        "pdfid",
+        "pdf-parser"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-096",
+      "name": "OneNote files",
+      "group": "Email and Documents",
+      "card": "artifacts/email-and-documents/onenote-files.md",
+      "source": "original",
+      "primary_tool": "OneNoteAnalyzer",
+      "alternative_tool": "manual",
+      "tool_ids": [
+        "onenoteanalyzer"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-097",
+      "name": "Embedded objects",
+      "group": "Email and Documents",
+      "card": "artifacts/email-and-documents/embedded-objects.md",
+      "source": "original",
+      "primary_tool": "oletools / oledump",
+      "alternative_tool": "manual",
+      "tool_ids": [
+        "oletools",
+        "oledump"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-098",
+      "name": "Document metadata",
+      "group": "Email and Documents",
+      "card": "artifacts/email-and-documents/document-metadata.md",
+      "source": "original",
+      "primary_tool": "ExifTool",
+      "alternative_tool": "oletools",
+      "tool_ids": [
+        "exiftool",
+        "oletools"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-099",
+      "name": "Suspicious macros",
+      "group": "Email and Documents",
+      "card": "artifacts/email-and-documents/suspicious-macros.md",
+      "source": "original",
+      "primary_tool": "olevba / oledump",
+      "alternative_tool": "manual",
+      "tool_ids": [
+        "oledump"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-100",
+      "name": "Embedded scripts",
+      "group": "Email and Documents",
+      "card": "artifacts/email-and-documents/embedded-scripts.md",
+      "source": "original",
+      "primary_tool": "oledump / manual",
+      "alternative_tool": "oletools",
+      "tool_ids": [
+        "oledump",
+        "oletools"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-101",
+      "name": "Microsoft 365 audit logs",
+      "group": "Cloud and Identity",
+      "card": "artifacts/cloud-and-identity/microsoft-365-audit-logs.md",
+      "source": "original",
+      "primary_tool": "Hawk / Microsoft-Extractor-Suite",
+      "alternative_tool": "Senrigan (AWS only)",
+      "tool_ids": [
+        "hawk",
+        "microsoft-extractor-suite",
+        "senrigan"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-102",
+      "name": "Microsoft Entra ID logs",
+      "group": "Cloud and Identity",
+      "card": "artifacts/cloud-and-identity/microsoft-entra-id-logs.md",
+      "source": "original",
+      "primary_tool": "Hawk / Microsoft-Extractor-Suite",
+      "alternative_tool": "UNKNOWN",
+      "tool_ids": [
+        "hawk",
+        "microsoft-extractor-suite"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-103",
+      "name": "Azure activity logs",
+      "group": "Cloud and Identity",
+      "card": "artifacts/cloud-and-identity/azure-activity-logs.md",
+      "source": "original",
+      "primary_tool": "Microsoft-Extractor-Suite / Hawk",
+      "alternative_tool": "UNKNOWN",
+      "tool_ids": [
+        "microsoft-extractor-suite",
+        "hawk"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-104",
+      "name": "AWS CloudTrail",
+      "group": "Cloud and Identity",
+      "card": "artifacts/cloud-and-identity/aws-cloudtrail.md",
+      "source": "original",
+      "primary_tool": "Senrigan / Suzaku",
+      "alternative_tool": "Untitled Goose Tool",
+      "tool_ids": [
+        "senrigan",
+        "suzaku",
+        "untitled-goose-tool"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-105",
+      "name": "Cloud authentication activity",
+      "group": "Cloud and Identity",
+      "card": "artifacts/cloud-and-identity/cloud-authentication-activity.md",
+      "source": "original",
+      "primary_tool": "Suzaku / Hawk / MES",
+      "alternative_tool": "UNKNOWN",
+      "tool_ids": [
+        "suzaku",
+        "hawk"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-106",
+      "name": "Mailbox audit logs",
+      "group": "Cloud and Identity",
+      "card": "artifacts/cloud-and-identity/mailbox-audit-logs.md",
+      "source": "original",
+      "primary_tool": "Hawk / Microsoft-Extractor-Suite",
+      "alternative_tool": "email-security skill (methodology)",
+      "tool_ids": [
+        "hawk",
+        "microsoft-extractor-suite"
+      ]
+    },
+    {
+      "artifact_id": "ART-ORIG-107",
+      "name": "Cloud identity and access changes",
+      "group": "Cloud and Identity",
+      "card": "artifacts/cloud-and-identity/cloud-identity-and-access-changes.md",
+      "source": "original",
+      "primary_tool": "Hawk / MES / Suzaku",
+      "alternative_tool": "cloud-k8s (offensive only)",
+      "tool_ids": [
+        "hawk",
+        "suzaku"
+      ]
+    },
+    {
+      "artifact_id": "ART-NEW-001",
+      "name": "RDP bitmap cache",
+      "group": "Remote access",
+      "card": "artifacts/additional/applications/rdp-bitmap-cache.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-002",
+      "name": "Default.rdp and per-user RDP client configuration",
+      "group": "Remote access",
+      "card": "artifacts/additional/applications/default-rdp-and-per-user-rdp-client-configuration.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-003",
+      "name": "Windows User Access Logging (UAL)",
+      "group": "Server activity",
+      "card": "artifacts/additional/server-activity/windows-user-access-logging-ual.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-004",
+      "name": "PSReadLine command history",
+      "group": "PowerShell and execution",
+      "card": "artifacts/additional/powershell-and-execution/psreadline-command-history.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-005",
+      "name": "PowerShell execution-policy state",
+      "group": "PowerShell and execution",
+      "card": "artifacts/additional/powershell-and-execution/powershell-execution-policy-state.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-006",
+      "name": "Offline WMI repository",
+      "group": "WMI",
+      "card": "artifacts/additional/wmi/offline-wmi-repository.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-007",
+      "name": "PsExec-specific traces",
+      "group": "Remote execution",
+      "card": "artifacts/additional/remote-execution/psexec-specific-traces.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-008",
+      "name": "SQLite WAL and rollback-journal sidecars",
+      "group": "Application databases",
+      "card": "artifacts/additional/application-databases/sqlite-wal-and-rollback-journal-sidecars.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-009",
+      "name": "Alternate Windows memory sources",
+      "group": "Memory",
+      "card": "artifacts/additional/memory/alternate-windows-memory-sources.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-010",
+      "name": "Microsoft Defender DetectionHistory",
+      "group": "Security product telemetry",
+      "card": "artifacts/additional/security-product-telemetry/microsoft-defender-detectionhistory.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-011",
+      "name": "Microsoft Defender quarantine and support logs",
+      "group": "Security product telemetry",
+      "card": "artifacts/additional/security-product-telemetry/microsoft-defender-quarantine-and-support-logs.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-012",
+      "name": "AnyDesk traces and chat",
+      "group": "Remote access applications",
+      "card": "artifacts/additional/remote-access-applications/anydesk-traces-and-chat.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-013",
+      "name": "TeamViewer connection and application logs",
+      "group": "Remote access applications",
+      "card": "artifacts/additional/remote-access-applications/teamviewer-connection-and-application-logs.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-014",
+      "name": "WinSCP configuration",
+      "group": "File transfer applications",
+      "card": "artifacts/additional/file-transfer-applications/winscp-configuration.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-015",
+      "name": "FileZilla profile artifacts",
+      "group": "File transfer applications",
+      "card": "artifacts/additional/file-transfer-applications/filezilla-profile-artifacts.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-016",
+      "name": "TeraCopy activity artifacts",
+      "group": "File transfer applications",
+      "card": "artifacts/additional/file-transfer-applications/teracopy-activity-artifacts.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-017",
+      "name": "Signal Desktop database and attachments",
+      "group": "Communications applications",
+      "card": "artifacts/additional/communications-applications/signal-desktop-database-and-attachments.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-018",
+      "name": "Discord Desktop cache and LevelDB",
+      "group": "Communications applications",
+      "card": "artifacts/additional/communications-applications/discord-desktop-cache-and-leveldb.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-019",
+      "name": "Telegram Desktop data and download folder",
+      "group": "Communications applications",
+      "card": "artifacts/additional/communications-applications/telegram-desktop-data-and-download-folder.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-020",
+      "name": "Microsoft Teams desktop stores",
+      "group": "Communications applications",
+      "card": "artifacts/additional/communications-applications/microsoft-teams-desktop-stores.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-021",
+      "name": "Slack Desktop stores",
+      "group": "Communications applications",
+      "card": "artifacts/additional/communications-applications/slack-desktop-stores.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-022",
+      "name": "Thunderbird profile evidence set",
+      "group": "Email applications",
+      "card": "artifacts/additional/email-applications/thunderbird-profile-evidence-set.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-023",
+      "name": "Zoom client logs, data, and recordings",
+      "group": "Communications applications",
+      "card": "artifacts/additional/communications-applications/zoom-client-logs-data-and-recordings.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-024",
+      "name": "qBittorrent logs and backup state",
+      "group": "P2P applications",
+      "card": "artifacts/additional/p2p-applications/qbittorrent-logs-and-backup-state.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-025",
+      "name": "Dropbox client metadata databases",
+      "group": "Cloud storage clients",
+      "card": "artifacts/additional/applications/dropbox-client-metadata-databases.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-026",
+      "name": "OneDrive client logs and settings",
+      "group": "Cloud storage clients",
+      "card": "artifacts/additional/applications/onedrive-client-logs-and-settings.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-027",
+      "name": "Google Drive for desktop / DriveFS state",
+      "group": "Cloud storage clients",
+      "card": "artifacts/additional/applications/google-drive-for-desktop-drivefs-state.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-028",
+      "name": "Brave and Opera browser profile artifacts",
+      "group": "Browser",
+      "card": "artifacts/additional/browser/brave-and-opera-browser-profile-artifacts.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-029",
+      "name": "Zeek network metadata logs",
+      "group": "Network",
+      "card": "artifacts/additional/network/zeek-network-metadata-logs.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    },
+    {
+      "artifact_id": "ART-NEW-030",
+      "name": "PassiveDNS query/response logs",
+      "group": "Network",
+      "card": "artifacts/additional/network/passivedns-query-response-logs.md",
+      "source": "new",
+      "primary_tool": "",
+      "alternative_tool": "",
+      "tool_ids": []
+    }
+  ],
+  "execution_status_note": "execution_status updated Phase 4F.1/4F.2/5C/5C.1/5C.2; original readiness preserved in references/tool-index.md and validation matrix; active_tool_count excludes all 8 user-excluded records (WELA + 7 legacy exclusions)",
+  "phase": "5C.2",
+  "active_tool_count": 100,
+  "historical_tool_count": 108,
+  "excluded_tool_count": 8,
+  "user_excluded_tool_count": 8,
+  "legacy_excluded_count": 7,
+  "wela_user_excluded_count": 1,
+  "non_wela_tool_count": 107,
+  "non_user_excluded_tool_count": 100
+}

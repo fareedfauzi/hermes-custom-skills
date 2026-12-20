@@ -1,0 +1,121 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DFIR Evidence Record",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "evidence_id",
+    "case_id",
+    "host_id",
+    "name",
+    "evidence_type",
+    "source_path",
+    "storage_path",
+    "size_bytes",
+    "sha256",
+    "is_copy",
+    "integrity_status",
+    "registered_at",
+    "registered_by"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "evidence_id": {
+      "type": "string",
+      "pattern": "^E-\\d{3,}$"
+    },
+    "case_id": {
+      "type": "string"
+    },
+    "host_id": {
+      "type": "string"
+    },
+    "hostname": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "evidence_type": {
+      "type": "string"
+    },
+    "source_path": {
+      "type": "string"
+    },
+    "storage_path": {
+      "type": "string"
+    },
+    "size_bytes": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^[a-f0-9]{64}$"
+    },
+    "is_copy": {
+      "type": "boolean"
+    },
+    "copy_sha256": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "copy_note": {
+      "type": "string"
+    },
+    "duplicate_of": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "integrity_status": {
+      "enum": [
+        "ok",
+        "mismatch",
+        "missing",
+        "unknown"
+      ]
+    },
+    "last_verified_at": {
+      "type": "string"
+    },
+    "registered_at": {
+      "type": "string"
+    },
+    "registered_by": {
+      "type": "string"
+    },
+    "acquired_at": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "working_copy_path": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "working_copy_sha256": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "derived_from": {
+      "type": [
+        "object",
+        "null"
+      ],
+      "description": "Optional provenance chain for derived artifacts (parent evidence IDs, parent run, derivation tool and output hash).",
+      "additionalProperties": true
+    }
+  },
+  "additionalProperties": true
+}

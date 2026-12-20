@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Evidence Manifest",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "case_id",
+    "generated_at",
+    "hosts",
+    "evidence_count",
+    "evidence"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "case_id": {
+      "type": "string"
+    },
+    "case_title": {
+      "type": "string"
+    },
+    "case_status": {
+      "type": "string"
+    },
+    "generated_at": {
+      "type": "string"
+    },
+    "hosts": {
+      "type": "array"
+    },
+    "evidence_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "evidence": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "evidence_id",
+          "host_id",
+          "sha256"
+        ],
+        "properties": {
+          "evidence_id": {
+            "type": "string"
+          },
+          "host_id": {
+            "type": "string"
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "custody_event_count": {
+            "type": "integer"
+          },
+          "duplicate_of": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    }
+  },
+  "additionalProperties": true
+}

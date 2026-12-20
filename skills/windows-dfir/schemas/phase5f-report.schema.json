@@ -1,0 +1,37 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "windows-dfir-phase5f-report.v1",
+  "title": "Phase 5F canonical evidence-linked DFIR report",
+  "type": "object",
+  "required": ["schema", "report_id", "revision", "report_type", "state", "case_id", "title", "generated_at", "generated_by", "metadata", "sections", "canonical_state", "limitations"],
+  "properties": {
+    "schema": {"const": "windows-dfir-phase5f-report.v1"},
+    "schema_version": {"type": "string"},
+    "report_id": {"type": "string", "minLength": 1},
+    "revision": {"type": "integer", "minimum": 1},
+    "report_type": {"enum": ["executive_incident_summary", "full_technical", "host_specific", "finding_specific", "investigation_progress"]},
+    "state": {"enum": ["draft", "reviewed", "finalized"]},
+    "case_id": {"type": "string", "pattern": "^[A-Za-z0-9][A-Za-z0-9._-]{0,127}$"},
+    "title": {"type": "string"},
+    "synthetic": {"type": "boolean"},
+    "redacted": {"type": "boolean"},
+    "generated_at": {"type": "string"},
+    "generated_by": {"type": "string"},
+    "metadata": {"type": "object"},
+    "executive_summary": {"type": "object", "properties": {"summary": {"type": "string"}, "highlights": {"type": "array"}}},
+    "sections": {"type": "array", "minItems": 1, "items": {"type": "object", "required": ["section_id", "title", "status", "summary", "items", "evidence_refs"]}},
+    "canonical_state": {
+      "type": "object",
+      "required": ["schema", "case_id", "case_metadata", "evidence", "findings", "conclusions", "intelligence", "evidence_refs"],
+      "properties": {
+        "case_id": {"type": "string"},
+        "findings": {"type": "array", "items": {"type": "object", "required": ["finding_id", "status", "confidence", "evidence_refs"]}},
+        "conclusions": {"type": "array", "items": {"type": "object", "required": ["conclusion_id", "finding_id", "classification", "status", "evidence_refs"]}},
+        "evidence_refs": {"type": "object", "additionalProperties": {"type": "object", "required": ["ref_id", "kind", "case_id"]}}
+      }
+    },
+    "limitations": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "exports": {"type": "object"},
+    "verification_summary": {"type": "object"}
+  }
+}
